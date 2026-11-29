@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "rift-access",
+  "status": "active",
+  "gameIds": [
+    "rift-of-the-necrodancer"
+  ],
+  "name": "Rift Access",
+  "framework": "BepInEx 5 (C#)",
+  "homeUrl": "https://github.com/gomods1/RiftAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/gomods1/RiftAccess"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61050/rift-of-the-necrodancer-accessibility-mod-first-release/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/gomods1/RiftAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "rift-of-the-necrodancer",
+  "status": "active",
+  "name": "Rift of the NecroDancer",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2073250/Rift_of_the_NecroDancer/"
+    }
+  ],
+  "accessibility": {
+    "description": "Rift Access speaks menus, the track list, popups, dialogue, the pause menu, game over and results through NVDA, JAWS or Windows speech, with braille support, in all of the game's languages. Every monster plays a lane-panned, lane-pitched cue a beat before it must be hit, with distinct sounds for multi-hit monsters, hold notes, healing items, vibe power and low health. Boss attacks and counterattacks and every minigame move get directional cues, and the tutorials are rewritten for play by ear. Hard boss battles show no indicators, so they have no cues. Rarely, a monster collision changes a lane at the last moment and its cue moves slightly late.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "rift-access"
+  },
+  "resources": [
+    {
+      "name": "Rift Access documentation",
+      "url": "https://github.com/gomods1/RiftAccess"
+    }
+  ],
+  "releaseYear": "2025"
+}
