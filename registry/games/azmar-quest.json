@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "azmar-quest",
+  "status": "active",
+  "name": "Azmar Quest",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/3474140/Azmar_Quest_Text_Based_RPG/"
+    }
+  ],
+  "accessibility": {
+    "description": "Fully accessible with screen readers such as NVDA through a separate accessible interface, turned on in the game's settings.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "releaseYear": "2025"
+}
