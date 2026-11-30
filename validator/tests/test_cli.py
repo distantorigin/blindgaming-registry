@@ -504,3 +504,114 @@ def test_validate_reports_malformed_media_without_traceback(tmp_path, capsys):
     captured = capsys.readouterr()
     assert "ERROR registry/games/example-game.json /media/0:" in captured.out
     assert "Traceback" not in captured.out + captured.err
+
+
+def _git(root: Path, *arguments: str) -> str:
+    import subprocess
+
+    return subprocess.run(
+        ["git", "-C", str(root), *arguments],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
+
+
+def _committed_registry(tmp_path: Path) -> Path:
+    root = _registry_root(tmp_path)
+    _git(root, "init", "--quiet")
+    _git(root, "config", "user.email", "test@example.invalid")
+    _git(root, "config", "user.name", "CLI base test")
+    _git(root, "add", "registry")
+    _git(root, "commit", "--quiet", "-m", "active base")
+    return root
+
+
+def _archive_example_game(root: Path, *, reserve_identity: bool = True) -> None:
+    path = root / "registry" / "games" / "example-game.json"
+    record = json.loads(path.read_text(encoding="utf-8"))
+    record.update(
+        status="archived",
+        archivedAt="2026-08-16",
+        archiveReason="Superseded after review.",
+    )
+    if reserve_identity:
+        record["reservedStores"] = {"steam": ["1234560"]}
+    path.write_bytes(canonical_record_bytes(record, "game"))
+
+
+def test_validate_in_a_checkout_compares_against_head_by_default(tmp_path, capsys, monkeypatch):
+    root = _committed_registry(tmp_path)
+    _archive_example_game(root)
+    monkeypatch.chdir(root)
+
+    assert main(["validate"]) == 0
+
+    captured = capsys.readouterr()
+    assert captured.out == ""
+    assert captured.err.startswith("validating against HEAD (")
+
+
+def test_validate_no_base_runs_the_bootstrap_rules(tmp_path, capsys, monkeypatch):
+    root = _committed_registry(tmp_path)
+    _archive_example_game(root)
+    monkeypatch.chdir(root)
+
+    assert main(["validate", "--no-base"]) == 1
+
+    captured = capsys.readouterr()
+    assert captured.err == ""
+    assert "bootstrap records must be active" in captured.out
+
+
+def test_validate_prefers_the_merge_base_with_the_upstream_branch(tmp_path, capsys):
+    root = _committed_registry(tmp_path)
+    _git(root, "update-ref", "refs/remotes/origin/main", "HEAD")
+    _archive_example_game(root, reserve_identity=False)
+    _git(root, "commit", "--quiet", "-am", "archive without reservation")
+
+    assert main(["validate", "--root", str(root)]) == 1
+
+    captured = capsys.readouterr()
+    assert captured.err.startswith("validating against merge base with origin/main (")
+    assert "archive transition must reserve store identity" in captured.out
+
+
+def test_validate_base_ref_selects_the_comparison_commit(tmp_path, capsys):
+    root = _committed_registry(tmp_path)
+    source = root / "registry" / "games" / "example-game.json"
+    record = json.loads(source.read_text(encoding="utf-8"))
+    record["id"] = "unrelated-puzzle-title"
+    record["name"] = "Unrelated Puzzle Title"
+    record["stores"][0]["url"] = "https://store.steampowered.com/app/7654321/Unrelated/"
+    record["accessibility"]["accessVia"] = "native"
+    record["accessibility"].pop("primaryModId")
+    extra = root / "registry" / "games" / "unrelated-puzzle-title.json"
+    extra.write_bytes(canonical_record_bytes(record, "game"))
+    _git(root, "add", "registry")
+    _git(root, "commit", "--quiet", "-m", "add a second game")
+    extra.unlink()
+    _git(root, "commit", "--quiet", "-am", "delete the second game")
+
+    assert main(["validate", "--root", str(root), "--base-ref", "HEAD"]) == 0
+    assert main(["validate", "--root", str(root), "--base-ref", "HEAD~1"]) == 1
+
+    captured = capsys.readouterr()
+    assert "published registry record files must not be deleted" in captured.out
+
+
+def test_validate_rejects_an_unknown_base_ref(tmp_path, capsys):
+    root = _committed_registry(tmp_path)
+
+    assert main(["validate", "--root", str(root), "--base-ref", "no-such-ref"]) == 2
+
+    captured = capsys.readouterr()
+    assert captured.out == "ERROR . : base ref does not resolve to a commit: no-such-ref\n"
+
+
+def test_validate_base_sources_are_mutually_exclusive(tmp_path, capsys):
+    root = _registry_root(tmp_path)
+
+    assert main(["validate", "--root", str(root), "--base", str(root), "--no-base"]) == 2
+
+    assert "not allowed with argument" in capsys.readouterr().out

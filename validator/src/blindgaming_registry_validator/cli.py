@@ -2,9 +2,12 @@ from __future__ import annotations
 
 import argparse
 import contextlib
+import io
 import json
 import os
+import subprocess
 import sys
+import tarfile
 import tempfile
 from collections.abc import Iterable, Mapping
 from pathlib import Path
@@ -68,6 +71,88 @@ def _missing_directory_diagnostic(label: str, path: Path) -> Diagnostic | None:
     if path.is_dir():
         return None
     return Diagnostic("error", ".", "", f"{label} directory does not exist: {path}")
+
+
+_DEFAULT_BASE_REFS = ("upstream/main", "origin/main")
+
+
+class _GitBaseError(Exception):
+    pass
+
+
+def _git(root: Path, *arguments: str) -> subprocess.CompletedProcess[bytes]:
+    return subprocess.run(
+        ["git", "-C", str(root), *arguments],
+        capture_output=True,
+        check=False,
+        timeout=60,
+    )
+
+
+def _git_output(root: Path, *arguments: str) -> str | None:
+    try:
+        result = _git(root, *arguments)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if result.returncode != 0:
+        return None
+    return result.stdout.decode("utf-8", "surrogateescape").strip()
+
+
+def _is_checkout_root(root: Path) -> bool:
+    toplevel = _git_output(root, "rev-parse", "--show-toplevel")
+    if not toplevel:
+        return False
+    try:
+        return Path(toplevel).resolve() == root.resolve()
+    except OSError:
+        return False
+
+
+def _resolve_base_commit(root: Path, ref: str | None) -> tuple[str, str] | None:
+    """Pick the commit to compare against, as (label, sha).
+
+    An explicit ref must resolve. Without one, use the merge base of HEAD with
+    the first default upstream branch that exists, then HEAD itself. Returns
+    None when the root is not a git checkout with any commits.
+    """
+    if ref is not None:
+        sha = _git_output(root, "rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}")
+        if not sha:
+            raise _GitBaseError(f"base ref does not resolve to a commit: {ref}")
+        return ref, sha
+    if not _is_checkout_root(root):
+        return None
+    for candidate in _DEFAULT_BASE_REFS:
+        if not _git_output(root, "rev-parse", "--verify", "--quiet", f"{candidate}^{{commit}}"):
+            continue
+        sha = _git_output(root, "merge-base", "HEAD", candidate)
+        if sha:
+            return f"merge base with {candidate}", sha
+    sha = _git_output(root, "rev-parse", "--verify", "--quiet", "HEAD^{commit}")
+    if sha:
+        return "HEAD", sha
+    return None
+
+
+def _extract_base_registry(root: Path, sha: str, destination: Path) -> None:
+    try:
+        listing = _git(root, "ls-tree", "--name-only", sha, "registry")
+    except (OSError, subprocess.SubprocessError) as error:
+        raise _GitBaseError(f"could not read base commit {sha}: {error}") from error
+    if listing.returncode != 0:
+        raise _GitBaseError(f"could not read base commit {sha}")
+    if not listing.stdout.strip():
+        return
+    try:
+        archive = _git(root, "archive", "--format=tar", sha, "registry")
+    except (OSError, subprocess.SubprocessError) as error:
+        raise _GitBaseError(f"could not export base commit {sha}: {error}") from error
+    if archive.returncode != 0:
+        message = archive.stderr.decode("utf-8", "replace").strip()
+        raise _GitBaseError(f"could not export base commit {sha}: {message}")
+    with tarfile.open(fileobj=io.BytesIO(archive.stdout), mode="r:") as bundle:
+        bundle.extractall(destination, filter="data")
 
 
 def _stage_format_bytes(path: Path, contents: bytes, suffix: str) -> Path:
@@ -277,7 +362,10 @@ def _parser() -> argparse.ArgumentParser:
 
     validate = subcommands.add_parser("validate")
     validate.add_argument("--root", default=Path("."), type=Path)
-    validate.add_argument("--base", type=Path)
+    base_source = validate.add_mutually_exclusive_group()
+    base_source.add_argument("--base", type=Path)
+    base_source.add_argument("--base-ref")
+    base_source.add_argument("--no-base", action="store_true")
     validate.add_argument("--allow-mass-change", action="store_true")
 
     format_command = subcommands.add_parser("format")
@@ -308,11 +396,29 @@ def main(argv: list[str] | None = None) -> int:
             _print_diagnostics((missing,))
             return 2
         try:
-            report = validate_snapshot(
-                parsed.root,
-                base_root=parsed.base,
-                allow_mass_change=parsed.allow_mass_change,
-            )
+            with contextlib.ExitStack() as stack:
+                base_root = parsed.base
+                if base_root is None and not parsed.no_base:
+                    resolved = _resolve_base_commit(parsed.root, parsed.base_ref)
+                    if resolved is not None:
+                        label, sha = resolved
+                        base_root = Path(stack.enter_context(
+                            tempfile.TemporaryDirectory(prefix="blindgaming-registry-base-")
+                        ))
+                        _extract_base_registry(parsed.root, sha, base_root)
+                        print(
+                            f"validating against {label} ({sha[:12]}); "
+                            "pass --no-base to skip history checks",
+                            file=sys.stderr,
+                        )
+                report = validate_snapshot(
+                    parsed.root,
+                    base_root=base_root,
+                    allow_mass_change=parsed.allow_mass_change,
+                )
+        except _GitBaseError as error:
+            _print_diagnostics((Diagnostic("error", ".", "", str(error)),))
+            return 2
         except OSError as error:
             _print_diagnostics((Diagnostic("error", ".", "", str(error)),))
             return 2

@@ -451,6 +451,11 @@ uv run blindgaming-registry validate
 uv run blindgaming-registry format --check
 ```
 
+In a git checkout, `validate` compares your changes against the merge base with
+`upstream/main` or `origin/main` (or `HEAD` when neither exists), like CI does, so
+archive and history rules apply. Use `--base-ref <ref>` to pick another commit,
+`--base <dir>` for an extracted copy, or `--no-base` to skip history checks.
+
 For schema, validator, or large registry changes, see the
 [maintainer checks](.github/MAINTAINING.md). Routine updates may change up to
 `max(100, ceil(existing game and mod records * 0.10))` records. Larger changes
