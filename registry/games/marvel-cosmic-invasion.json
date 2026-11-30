@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "marvel-cosmic-invasion",
+  "status": "active",
+  "name": "MARVEL Cosmic Invasion",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2753970/MARVEL_Cosmic_Invasion/"
+    }
+  ],
+  "accessibility": {
+    "description": "MCI-Access speaks menus, descriptions, popups, screen text, speech bubbles, cutscene subtitles, and hero and mission select through a screen reader, OneCore or SAPI, in the game's language. An echo radar pulses from the nearest enemy's direction, faster as it gets closer, with pitch showing whether it is off your line, on your line but out of reach, or in reach in front of you, plus a separate boss tone. Tones mark damage, healing, low health, full focus, new and defeated enemies, the go arrow, screen edges and items, and traps, hazards and incoming projectiles are announced with direction. Hotkeys report status, the nearest enemy and where to go next, and an optional assist reduces or removes damage. The mod is a pre-release, tested on the Windows Steam version.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "mci-access"
+  },
+  "resources": [
+    {
+      "name": "MCI-Access documentation",
+      "url": "https://github.com/grybyx/MCI-Access"
+    }
+  ],
+  "releaseYear": "2025"
+}

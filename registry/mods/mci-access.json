@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mci-access",
+  "status": "active",
+  "gameIds": [
+    "marvel-cosmic-invasion"
+  ],
+  "name": "MCI-Access",
+  "framework": "HarmonyX via AppDomainManager (C#)",
+  "homeUrl": "https://github.com/grybyx/MCI-Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/grybyx/MCI-Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/grybyx/MCI-Access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/blindretrogamer",
+      "requiresPayment": false
+    }
+  ]
+}
