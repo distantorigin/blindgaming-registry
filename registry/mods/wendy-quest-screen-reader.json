@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "wendy-quest-screen-reader",
+  "status": "active",
+  "gameIds": [
+    "wendyquest-legend-of-the-four-corner-stones"
+  ],
+  "name": "Wendy Quest Screen Reader",
+  "framework": "Game-specific",
+  "homeUrl": "https://github.com/bladestorm360/WendyQuestAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/bladestorm360/WendyQuestAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/bladestorm360/WendyQuestAccess/releases/latest",
+      "requiresPayment": false
+    }
+  ]
+}

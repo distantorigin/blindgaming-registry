@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "wendyquest-legend-of-the-four-corner-stones",
+  "status": "active",
+  "name": "WendyQuest: Legend of the Four Corner Stones",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/3339970/WendyQuest_Legend_of_the_Four_Corner_Stones/"
+    }
+  ],
+  "accessibility": {
+    "description": "Wendy Quest Screen Reader reads menus, dialogue, items, shops and battles through NVDA, with destination browsing, directions, optional autowalk and spatial sound cues for getting around. Optional helpers cover battle timing and some puzzles. It needs the English Steam version and NVDA in focus mode. Some scenes and routes are still unconfirmed, and autowalk occasionally loses game input.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "wendy-quest-screen-reader"
+  },
+  "resources": [
+    {
+      "name": "Wendy Quest Screen Reader documentation",
+      "url": "https://github.com/bladestorm360/WendyQuestAccess"
+    }
+  ],
+  "releaseYear": "2026"
+}
