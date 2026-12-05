@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "MCI-Access speaks menus, descriptions, popups, screen text, speech bubbles, cutscene subtitles, and hero and mission select through a screen reader, OneCore or SAPI, in the game's language. An echo radar pulses from the nearest enemy's direction, faster as it gets closer, with pitch showing whether it is off your line, on your line but out of reach, or in reach in front of you, plus a separate boss tone. Tones mark damage, healing, low health, full focus, new and defeated enemies, the go arrow, screen edges and items, and traps, hazards and incoming projectiles are announced with direction. Hotkeys report status, the nearest enemy and where to go next, and an optional assist reduces or removes damage. The mod is a pre-release, tested on the Windows Steam version.",
+    "description": "MCI-Access reads menus, screen text, speech bubbles and subtitles through a screen reader or the Windows voice. An echo radar tracks the nearest enemy's direction and distance, and tones warn of damage, items, traps and incoming projectiles. Optional damage protection is available. The mod is a pre-release.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
