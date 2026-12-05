@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "stackland-access",
+  "status": "active",
+  "gameIds": [
+    "stacklands"
+  ],
+  "name": "Stackland Access",
+  "framework": "Stacklands mod loader (C#)",
+  "homeUrl": "https://github.com/kaminosekai54/StacklandAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/kaminosekai54/StacklandAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/kaminosekai54/StacklandAccess/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Steam Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3813252816",
+      "requiresPayment": false
+    }
+  ]
+}

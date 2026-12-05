@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "stacklands",
+  "status": "active",
+  "name": "Stacklands",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1948280/Stacklands/"
+    }
+  ],
+  "accessibility": {
+    "description": "Stackland Access makes the base game playable by keyboard, with the board, cards, recipes, combat and menus read by a screen reader or the Windows voice. Letter keys jump between card categories, and a recipe key lists what you can make and sets it up. DLC content such as Cities hasn't been tested.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "stackland-access"
+  },
+  "resources": [
+    {
+      "name": "Stackland Access documentation",
+      "url": "https://github.com/kaminosekai54/StacklandAccess"
+    },
+    {
+      "name": "Stackland Access card list",
+      "url": "https://kaminosekai54.github.io/StacklandAccess/"
+    }
+  ],
+  "releaseYear": "2022"
+}
