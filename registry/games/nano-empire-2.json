@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nano-empire-2",
+  "status": "active",
+  "name": "Nano Empire 2",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/nano-empire-2/id6759690153"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer describes the text adventure as fully accessible with VoiceOver and reports no focus problems in testing.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://applevis.com/comment/220959"
+    }
+  ],
+  "releaseYear": "2026"
+}
