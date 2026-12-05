@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "quiet-grind-idle-rpg",
+  "status": "active",
+  "name": "Quiet Grind: Idle RPG",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/id6795253167"
+    }
+  ],
+  "accessibility": {
+    "description": "Designed for VoiceOver using standard controls, on iPhone, iPad, Mac and Apple Watch. AppleVis users report it fully accessible.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis accessibility review and player discussion",
+      "url": "https://www.applevis.com/apps/ios/games/quiet-grind-idle-rpg"
+    }
+  ],
+  "releaseYear": "2026"
+}
