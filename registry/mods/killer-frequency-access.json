@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "killer-frequency-access",
+  "status": "active",
+  "gameIds": [
+    "killer-frequency"
+  ],
+  "name": "Killer Frequency Access",
+  "framework": "MelonLoader (C#)",
+  "homeUrl": "https://github.com/ObjectInSpace/killer-frequency-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ObjectInSpace/killer-frequency-access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/ObjectInSpace/killer-frequency-access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "PayPal",
+      "url": "https://paypal.me/justsendyourcash",
+      "requiresPayment": false
+    }
+  ]
+}

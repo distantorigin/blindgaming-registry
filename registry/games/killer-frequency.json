@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "killer-frequency",
+  "status": "active",
+  "name": "Killer Frequency",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1903620/Killer_Frequency/"
+    }
+  ],
+  "accessibility": {
+    "description": "Killer Frequency Access reads subtitles, conversations, menus and item text through a screen reader or the Windows voice, and describes the pictures, maps and clippings you inspect. Tones mark objects and conversation answers coming into range. An object list covers rooms and their contents and can auto-walk you to anything selected.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "killer-frequency-access"
+  },
+  "resources": [
+    {
+      "name": "Killer Frequency Access documentation",
+      "url": "https://github.com/ObjectInSpace/killer-frequency-access"
+    }
+  ],
+  "releaseYear": "2023"
+}
