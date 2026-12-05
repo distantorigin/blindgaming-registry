@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "corner-grocer-market-sim",
+  "status": "active",
+  "name": "Corner Grocer: Market Sim",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/id6822858444"
+    }
+  ],
+  "accessibility": {
+    "description": "Built to be played with VoiceOver, with the same rules for blind and sighted players. AppleVis users report it fully accessible and easy to navigate.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis accessibility review and player discussion",
+      "url": "https://applevis.com/apps/ios/games/corner-grocer-market-sim"
+    }
+  ],
+  "releaseYear": "2026"
+}
