@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sally-face-access",
+  "status": "active",
+  "gameIds": [
+    "sally-face"
+  ],
+  "name": "Sally Face Access",
+  "framework": "MelonLoader (C#)",
+  "homeUrl": "https://github.com/president-lion/sally_face_access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/president-lion/sally_face_access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/president-lion/sally_face_access/releases/latest",
+      "requiresPayment": false
+    }
+  ]
+}
