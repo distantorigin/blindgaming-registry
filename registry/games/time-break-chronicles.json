@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "time-break-chronicles",
+  "status": "active",
+  "name": "Time Break Chronicles",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1393500/Time_Break_Chronicles/"
+    }
+  ],
+  "accessibility": {
+    "description": "Chronophone reads menus, dialogue, scenes, the mission map and battles through a screen reader or the Windows voice, with hotkeys for detail panels, history, party and enemy status and the turn order. You can explore the mission map route by route and mark nodes to plan a path. The mod is in beta: a full campaign hasn't been tested, a few rare mechanics are only partly covered, and fast battle speeds can outrun the speech.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "chronophone"
+  },
+  "resources": [
+    {
+      "name": "Chronophone documentation",
+      "url": "https://github.com/EarthboundPromoter/Chronophone"
+    }
+  ],
+  "releaseYear": "2020"
+}

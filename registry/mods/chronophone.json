@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "chronophone",
+  "status": "active",
+  "gameIds": [
+    "time-break-chronicles"
+  ],
+  "name": "Chronophone",
+  "framework": "Native lime.dll proxy with MinHook (Prism)",
+  "homeUrl": "https://github.com/EarthboundPromoter/Chronophone",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/EarthboundPromoter/Chronophone"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61192/time-break-chronicles-deep-jrpg-with-100-distinct-characters/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/EarthboundPromoter/Chronophone/releases/latest",
+      "requiresPayment": false
+    }
+  ]
+}
