@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "the-king-of-fighters-xv",
+  "status": "active",
+  "name": "THE KING OF FIGHTERS XV",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1498570/THE_KING_OF_FIGHTERS_XV/"
+    }
+  ],
+  "accessibility": {
+    "description": "KOF15Access reads menus, dialogs, subtitles and character select through a Windows SAPI voice; it doesn't use a screen reader. In battle, a locator tone tracks the opponent's distance, height and health, with tones and announcements for hits, combos, meters and rounds. The mod is a beta made for offline play; online play is untested and at your own risk.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "kof15access"
+  },
+  "resources": [
+    {
+      "name": "KOF15Access documentation",
+      "url": "https://github.com/grybyx/KOF15Access"
+    }
+  ],
+  "releaseYear": "2022"
+}

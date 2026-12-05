@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "kof15access",
+  "status": "active",
+  "gameIds": [
+    "the-king-of-fighters-xv"
+  ],
+  "name": "KOF15Access",
+  "framework": "Native xinput1_3.dll proxy with SAPI speech server",
+  "homeUrl": "https://github.com/grybyx/KOF15Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/grybyx/KOF15Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/grybyx/KOF15Access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/blindretrogamer",
+      "requiresPayment": false
+    }
+  ]
+}
