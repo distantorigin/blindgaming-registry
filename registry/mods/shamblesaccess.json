@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "shamblesaccess",
+  "status": "active",
+  "gameIds": [
+    "shambles-sons-of-apocalypse"
+  ],
+  "name": "ShamblesAccess",
+  "framework": "BepInEx 6 (IL2CPP)",
+  "homeUrl": "https://github.com/dianguangxiake/ShamblesAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/dianguangxiake/ShamblesAccess"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61157/shamblesaccess-v120-accessibility-mod-for-shambles/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/dianguangxiake/ShamblesAccess/releases/latest",
+      "requiresPayment": false
+    }
+  ]
+}

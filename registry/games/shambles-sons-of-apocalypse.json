@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "shambles-sons-of-apocalypse",
+  "status": "active",
+  "name": "Shambles: Sons of Apocalypse",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2289630/Shambles_Sons_of_Apocalypse/"
+    }
+  ],
+  "accessibility": {
+    "description": "ShamblesAccess reads the game through a screen reader or SAPI and adds keyboard navigation throughout, with battle hotkeys for the deck, graveyard, enemy intents and targeting. Minigames such as lockpicking and the bunker keypad work by keyboard with speech. It speaks all five of the game's languages.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "shamblesaccess"
+  },
+  "resources": [
+    {
+      "name": "ShamblesAccess documentation",
+      "url": "https://github.com/dianguangxiake/ShamblesAccess"
+    }
+  ],
+  "releaseYear": "2025"
+}
