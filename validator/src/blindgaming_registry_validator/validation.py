@@ -24,6 +24,7 @@ from .models import (
     GameRecord,
     GuideRecord,
     ModRecord,
+    ProjectRecord,
     Snapshot,
     StoreEntry,
     ValidationReport,
@@ -96,10 +97,92 @@ def _archive_date_diagnostic(path: str, value: str | None) -> Diagnostic | None:
     return None
 
 
+def _way_to_play_diagnostics(path: str, game: GameRecord) -> list[Diagnostic]:
+    diagnostics: list[Diagnostic] = []
+    seen: set[tuple[str, str, str | None, str | None]] = set()
+    for index, way in enumerate(game.ways_to_play):
+        pointer = f"/playMethods/{index}"
+        if way.method == "port" and way.project_id is None:
+            diagnostics.append(
+                _diagnostic(path, f"{pointer}/projectId", "a port needs its project")
+            )
+        identity = (
+            way.method,
+            way.system,
+            way.project_id,
+            way.patch.url if way.patch else None,
+        )
+        if identity in seen:
+            diagnostics.append(_diagnostic(path, pointer, "duplicate play method"))
+        seen.add(identity)
+        if way.patch is not None:
+            diagnostic = _text_diagnostic(path, f"{pointer}/patch/name", way.patch.name)
+            if diagnostic is not None:
+                diagnostics.append(diagnostic)
+            error = url_policy_error(way.patch.url)
+            if error is not None:
+                diagnostics.append(_diagnostic(path, f"{pointer}/patch/url", error))
+    return diagnostics
+
+
+def _way_to_play_project_diagnostics(
+    game: GameRecord, projects_by_id: Mapping[str, ProjectRecord]
+) -> list[Diagnostic]:
+    path = _path("game", game.id)
+    diagnostics: list[Diagnostic] = []
+    for index, way in enumerate(game.ways_to_play):
+        if way.project_id is None:
+            continue
+        project = projects_by_id.get(way.project_id)
+        if project is None:
+            message = f"project {way.project_id!r} does not exist"
+        elif project.kind != way.method:
+            message = (
+                f"project {way.project_id!r} is an emulator, not a port"
+                if project.kind == "emulator"
+                else f"project {way.project_id!r} is a port, not an emulator"
+            )
+        elif game.status == "active" and project.status != "active":
+            message = f"project {way.project_id!r} must be active"
+        else:
+            continue
+        diagnostics.append(
+            _diagnostic(path, f"/playMethods/{index}/projectId", message)
+        )
+    return diagnostics
+
+
+def _way_to_play_mod_diagnostics(
+    game: GameRecord, mods_by_id: Mapping[str, ModRecord]
+) -> list[Diagnostic]:
+    path = _path("game", game.id)
+    diagnostics: list[Diagnostic] = []
+    for index, way in enumerate(game.ways_to_play):
+        for position, mod_id in enumerate(way.mod_ids):
+            mod = mods_by_id.get(mod_id)
+            if mod is None:
+                message = f"mod {mod_id!r} does not exist"
+            elif game.id not in mod.game_ids:
+                message = f"mod {mod_id!r} does not cover game {game.id!r}"
+            elif game.status == "active" and mod.status != "active":
+                message = f"mod {mod_id!r} must be active"
+            else:
+                continue
+            diagnostics.append(
+                _diagnostic(path, f"/playMethods/{index}/modIds/{position}", message)
+            )
+    return diagnostics
+
+
 def _validate_game(game: GameRecord) -> list[Diagnostic]:
     path = _path("game", game.id)
     diagnostics: list[Diagnostic] = []
-    if not game.canonical_store:
+    if not game.stores:
+        if not game.ways_to_play:
+            diagnostics.append(
+                _diagnostic(path, "/stores", "a game needs a store or a play method")
+            )
+    elif not game.canonical_store:
         diagnostics.append(
             _diagnostic(
                 path,
@@ -119,17 +202,47 @@ def _validate_game(game: GameRecord) -> list[Diagnostic]:
             )
         else:
             seen_stores.add(entry.store)
+        if entry.play_access is not None and not game.ways_to_play:
+            diagnostics.append(
+                _diagnostic(
+                    path,
+                    f"/stores/{index}/playAccess",
+                    "playAccess applies only to games with play methods",
+                )
+            )
+        elif entry.play_access is None and game.ways_to_play:
+            # Saying nothing would read as "works as sold" on an ordinary
+            # game, so a game with ways to play states it for every listing.
+            diagnostics.append(
+                _diagnostic(
+                    path,
+                    f"/stores/{index}",
+                    "a game with play methods must set playAccess on every store",
+                )
+            )
         if game.status == "active" and game.accessibility.access_via == "mod":
             platform = STORE_PLATFORM.get(entry.store)
             if platform is not None and platform != "pc":
-                diagnostics.append(
-                    _diagnostic(
-                        path,
-                        f"/stores/{index}/store",
-                        f"a mod-access game cannot list a {platform} store; "
-                        "mods do not apply there",
+                # With a way to play, the listing may stay as a plain link to
+                # the original, as long as it is not marked as working.
+                if not game.ways_to_play:
+                    diagnostics.append(
+                        _diagnostic(
+                            path,
+                            f"/stores/{index}/store",
+                            f"a mod-access game cannot list a {platform} store; "
+                            "mods do not apply there",
+                        )
                     )
-                )
+                elif entry.play_access not in (None, "original-only"):
+                    diagnostics.append(
+                        _diagnostic(
+                            path,
+                            f"/stores/{index}/playAccess",
+                            f"a mod-access game must mark a {platform} store original-only; "
+                            "mods do not apply there",
+                        )
+                    )
         diagnostics.extend(
             _listing_diagnostics(path, f"/stores/{index}", entry)
         )
@@ -179,6 +292,7 @@ def _validate_game(game: GameRecord) -> list[Diagnostic]:
             diagnostic = _text_diagnostic(path, f"{pointer}/note", media.note)
             if diagnostic is not None:
                 diagnostics.append(diagnostic)
+    diagnostics.extend(_way_to_play_diagnostics(path, game))
     archive_date_diagnostic = _archive_date_diagnostic(path, game.archived_at)
     if archive_date_diagnostic is not None:
         diagnostics.append(archive_date_diagnostic)
@@ -287,6 +401,25 @@ def _validate_mod(mod: ModRecord) -> list[Diagnostic]:
     return diagnostics
 
 
+def _validate_project(project: ProjectRecord) -> list[Diagnostic]:
+    path = _path("project", project.id)
+    diagnostics: list[Diagnostic] = []
+    text_values = [("/name", project.name)]
+    if project.archive_reason is not None:
+        text_values.append(("/archiveReason", project.archive_reason))
+    for pointer, value in text_values:
+        diagnostic = _text_diagnostic(path, pointer, value)
+        if diagnostic is not None:
+            diagnostics.append(diagnostic)
+    error = url_policy_error(project.home_url, allow_query=True)
+    if error is not None:
+        diagnostics.append(_diagnostic(path, "/homeUrl", error))
+    archive_date_diagnostic = _archive_date_diagnostic(path, project.archived_at)
+    if archive_date_diagnostic is not None:
+        diagnostics.append(archive_date_diagnostic)
+    return diagnostics
+
+
 _GUIDE_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 _GUIDE_ID_MAX_LENGTH = 80
 _GUIDE_TITLE_MAX_LENGTH = 200
@@ -374,7 +507,7 @@ def _schema_diagnostics(snapshot: Snapshot) -> list[Diagnostic]:
 
 def _replacement_diagnostics(
     kind: str,
-    records: tuple[GameRecord, ...] | tuple[ModRecord, ...],
+    records: tuple[GameRecord, ...] | tuple[ModRecord, ...] | tuple[ProjectRecord, ...],
 ) -> list[Diagnostic]:
     diagnostics: list[Diagnostic] = []
     by_id = {record.id: record for record in records}
@@ -448,7 +581,7 @@ def _store_identities(game: GameRecord) -> str:
     listings = game.stores
     return ", ".join(
         sorted(f"{listing.store}:{listing.store_key}" for listing in listings)
-    )
+    ) or "no store"
 
 
 def _title_similarity_diagnostics(
@@ -788,6 +921,11 @@ def _semantic_diagnostics(
                     )
                 )
 
+    projects_by_id = {project.id: project for project in snapshot.projects}
+    for game in snapshot.games:
+        diagnostics.extend(_way_to_play_mod_diagnostics(game, mods_by_id))
+        diagnostics.extend(_way_to_play_project_diagnostics(game, projects_by_id))
+
     for game in snapshot.games:
         primary_id = game.accessibility.primary_mod_id
         if primary_id is None:
@@ -822,6 +960,7 @@ def _semantic_diagnostics(
 
     diagnostics.extend(_replacement_diagnostics("game", snapshot.games))
     diagnostics.extend(_replacement_diagnostics("mod", snapshot.mods))
+    diagnostics.extend(_replacement_diagnostics("project", snapshot.projects))
     diagnostics.extend(_reservation_history_diagnostics(snapshot, base_snapshot))
 
     mass_change_diagnostic, is_mass_change = _mass_change_status(
@@ -841,9 +980,13 @@ def _semantic_diagnostics(
         )
 
     if base_snapshot is None:
-        for record in (*snapshot.games, *snapshot.mods):
+        for record in (*snapshot.games, *snapshot.mods, *snapshot.projects):
             if record.status != "active":
-                kind = "game" if isinstance(record, GameRecord) else "mod"
+                kind = (
+                    "game" if isinstance(record, GameRecord)
+                    else "project" if isinstance(record, ProjectRecord)
+                    else "mod"
+                )
                 diagnostics.append(
                     _diagnostic(
                         _path(kind, record.id),
@@ -880,8 +1023,11 @@ def _semantic_diagnostics(
     base_ids = {
         *(('game', game.id) for game in base_snapshot.games),
         *(('mod', mod.id) for mod in base_snapshot.mods),
+        *(('project', project.id) for project in base_snapshot.projects),
     }
-    for kind, records in (("game", snapshot.games), ("mod", snapshot.mods)):
+    for kind, records in (
+        ("game", snapshot.games), ("mod", snapshot.mods), ("project", snapshot.projects),
+    ):
         for record in records:
             if (kind, record.id) not in base_ids and record.status != "active":
                 diagnostics.append(
@@ -1100,6 +1246,8 @@ def validate_snapshot(
         diagnostics.extend(_validate_guide(guide))
     for creator in snapshot.creators:
         diagnostics.extend(_validate_creator(creator))
+    for project in snapshot.projects:
+        diagnostics.extend(_validate_project(project))
     diagnostics.extend(
         _semantic_diagnostics(
             snapshot,

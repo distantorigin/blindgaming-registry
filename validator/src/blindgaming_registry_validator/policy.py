@@ -95,6 +95,38 @@ STORE_PLATFORM = {
     "appstore": "mobile",
     "googleplay": "mobile",
 }
+# Original systems a way to play can name, id to label, in display order. The
+# schema's playSystem enum lists the same ids. The site imports this table.
+PLAY_SYSTEMS = {
+    "nes": "NES",
+    "snes": "Super Nintendo",
+    "n64": "Nintendo 64",
+    "gamecube": "GameCube",
+    "wii": "Wii",
+    "wii-u": "Wii U",
+    "switch": "Nintendo Switch",
+    "game-boy": "Game Boy",
+    "game-boy-color": "Game Boy Color",
+    "game-boy-advance": "Game Boy Advance",
+    "ds": "Nintendo DS",
+    "3ds": "Nintendo 3DS",
+    "ps1": "PlayStation",
+    "ps2": "PlayStation 2",
+    "ps3": "PlayStation 3",
+    "psp": "PSP",
+    "ps-vita": "PS Vita",
+    "xbox": "Xbox",
+    "xbox-360": "Xbox 360",
+    "genesis": "Sega Genesis",
+    "saturn": "Sega Saturn",
+    "dreamcast": "Dreamcast",
+    "atari-2600": "Atari 2600",
+    "arcade": "Arcade",
+    "dos": "DOS",
+    "windows": "Windows",
+    "ios": "iOS",
+    "android": "Android",
+}
 _PLAY_PACKAGE = re.compile(r"[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+")
 
 

@@ -23,11 +23,14 @@ from .models import (
     Media,
     ModLink,
     ModRecord,
+    PlayLink,
+    ProjectRecord,
     ReleaseSource,
     Resource,
     Snapshot,
     StoreEntry,
     StoreIdentity,
+    WayToPlay,
 )
 
 
@@ -107,6 +110,7 @@ _SCHEMA_FILES = frozenset(
         "schemas/v1/creator.schema.json",
         "schemas/v1/game.schema.json",
         "schemas/v1/mod.schema.json",
+        "schemas/v1/project.schema.json",
     }
 )
 
@@ -221,6 +225,10 @@ def load_snapshot(root: Path) -> Snapshot:
             (_creator_record(record) for _, kind, record, _ in records if kind == "creator"),
             key=lambda record: record.id,
         )),
+        projects=tuple(sorted(
+            (_project_record(record) for _, kind, record, _ in records if kind == "project"),
+            key=lambda record: record.id,
+        )),
     )
 
 
@@ -282,6 +290,7 @@ def _is_allowed_directory(relative: str) -> bool:
         "registry/mods",
         "registry/guides",
         "registry/creators",
+        "registry/projects",
         "schemas",
         "schemas/v1",
         "validator",
@@ -296,6 +305,7 @@ def _is_allowed_directory(relative: str) -> bool:
         "validator/tests/fixtures/valid/registry/games",
         "validator/tests/fixtures/valid/registry/mods",
         "validator/tests/fixtures/valid/registry/creators",
+        "validator/tests/fixtures/valid/registry/projects",
         ".github",
         ".github/ISSUE_TEMPLATE",
         ".github/scripts",
@@ -311,6 +321,7 @@ def _is_allowed_file(relative: str) -> bool:
         "registry/mods/.gitkeep",
         "registry/guides/.gitkeep",
         "registry/creators/.gitkeep",
+        "registry/projects/.gitkeep",
     }:
         return True
     if _is_record_path(relative) or _is_guide_path(relative):
@@ -332,7 +343,7 @@ def _is_record_path(relative: str) -> bool:
     return (
         len(parts) == 3
         and parts[0] == "registry"
-        and parts[1] in {"games", "mods", "creators"}
+        and parts[1] in {"games", "mods", "creators", "projects"}
         and parts[2].endswith(".json")
     )
 
@@ -454,8 +465,27 @@ def _store_list(value: object) -> tuple[StoreEntry, ...]:
                 _string(_mapping(entry)["url"]),
             ),
             url=_string(_mapping(entry)["url"]),
+            play_access=_string(_mapping(entry)["playAccess"])
+            if "playAccess" in _mapping(entry)
+            else None,
         )
         for entry in _sequence(value)
+    )
+
+
+def _play_link(value: object) -> PlayLink:
+    source = _mapping(value)
+    return PlayLink(name=_string(source["name"]), url=_string(source["url"]))
+
+
+def _way_to_play(value: object) -> WayToPlay:
+    source = _mapping(value)
+    return WayToPlay(
+        method=_string(source["method"]),
+        system=_string(source["system"]),
+        project_id=_string(source["projectId"]) if "projectId" in source else None,
+        patch=_play_link(source["patch"]) if "patch" in source else None,
+        mod_ids=tuple(_string(v) for v in _sequence(source.get("modIds", []))),
     )
 
 
@@ -564,6 +594,7 @@ def _game_record(source: Mapping[str, object]) -> GameRecord:
         accessibility=_accessibility(source["accessibility"]),
         resources=_resource_list(source.get("resources", [])),
         media=_media_list(source.get("media", [])),
+        ways_to_play=tuple(_way_to_play(item) for item in _sequence(source.get("playMethods", []))),
         release_year=_string(source["releaseYear"]) if "releaseYear" in source else None,
         archived_at=_string(source["archivedAt"]) if "archivedAt" in source else None,
         archive_reason=_string(source["archiveReason"]) if "archiveReason" in source else None,
@@ -584,6 +615,20 @@ def _mod_record(source: Mapping[str, object]) -> ModRecord:
         release_source=_release_source(source["releaseSource"])
         if "releaseSource" in source
         else None,
+        archived_at=_string(source["archivedAt"]) if "archivedAt" in source else None,
+        archive_reason=_string(source["archiveReason"]) if "archiveReason" in source else None,
+        replaced_by=_string(source["replacedBy"]) if "replacedBy" in source else None,
+    )
+
+
+def _project_record(source: Mapping[str, object]) -> ProjectRecord:
+    return ProjectRecord(
+        schema_version=source["schemaVersion"] if isinstance(source["schemaVersion"], int) else 0,
+        id=_string(source["id"]),
+        status=_string(source["status"]),
+        name=_string(source["name"]),
+        kind=_string(source["kind"]),
+        home_url=_string(source["homeUrl"]),
         archived_at=_string(source["archivedAt"]) if "archivedAt" in source else None,
         archive_reason=_string(source["archiveReason"]) if "archiveReason" in source else None,
         replaced_by=_string(source["replacedBy"]) if "replacedBy" in source else None,

@@ -97,6 +97,9 @@
         },
         "url": {
           "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/httpsUrl"
+        },
+        "playAccess": {
+          "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/playAccess"
         }
       },
       "required": [
@@ -104,6 +107,98 @@
         "url"
       ],
       "additionalProperties": false
+    },
+    "playAccess": {
+      "description": "Whether the accessible route works with this purchase, on a game with play methods.",
+      "type": "string",
+      "enum": [
+        "as-sold",
+        "files-only",
+        "original-only"
+      ]
+    },
+    "playMethodKind": {
+      "type": "string",
+      "enum": [
+        "emulator",
+        "port"
+      ]
+    },
+    "playSystem": {
+      "description": "Original system, in display order.",
+      "type": "string",
+      "enum": [
+        "nes",
+        "snes",
+        "n64",
+        "gamecube",
+        "wii",
+        "wii-u",
+        "switch",
+        "game-boy",
+        "game-boy-color",
+        "game-boy-advance",
+        "ds",
+        "3ds",
+        "ps1",
+        "ps2",
+        "ps3",
+        "psp",
+        "ps-vita",
+        "xbox",
+        "xbox-360",
+        "genesis",
+        "saturn",
+        "dreamcast",
+        "atari-2600",
+        "arcade",
+        "dos",
+        "windows",
+        "ios",
+        "android"
+      ]
+    },
+    "playMethod": {
+      "description": "One way of playing a game outside a store: an emulator or a port.",
+      "type": "object",
+      "properties": {
+        "method": {
+          "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/playMethodKind"
+        },
+        "system": {
+          "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/playSystem"
+        },
+        "projectId": {
+          "description": "The emulator or port project this way runs in.",
+          "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/registryId"
+        },
+        "patch": {
+          "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/resourceEntry"
+        },
+        "modIds": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/registryId"
+          }
+        }
+      },
+      "required": [
+        "method",
+        "system"
+      ],
+      "additionalProperties": false
+    },
+    "playMethodList": {
+      "description": "Ways of playing outside a store.",
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 8,
+      "items": {
+        "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/playMethod"
+      }
     },
     "storeList": {
       "description": "Storefront listings. Exactly one entry is primary. At most one listing per store.",

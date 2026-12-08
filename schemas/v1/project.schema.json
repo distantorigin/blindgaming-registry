@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blindgaming.net/schemas/v1/project.schema.json",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "id": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/registryId"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "archived"
+      ]
+    },
+    "name": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/displayText",
+      "maxLength": 160
+    },
+    "kind": {
+      "description": "Whether games run in this project as an emulator or as a port.",
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/playMethodKind"
+    },
+    "homeUrl": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/httpsUrl"
+    },
+    "archivedAt": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/archiveDate"
+    },
+    "archiveReason": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/displayText",
+      "maxLength": 500
+    },
+    "replacedBy": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/registryId"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "status",
+    "name",
+    "kind",
+    "homeUrl"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "active"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "archivedAt"
+              ]
+            },
+            {
+              "required": [
+                "archiveReason"
+              ]
+            },
+            {
+              "required": [
+                "replacedBy"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "archivedAt",
+          "archiveReason"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

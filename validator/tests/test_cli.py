@@ -22,7 +22,7 @@ def _registry_root(tmp_path: Path) -> Path:
 def test_version_command_reports_the_version_1_public_contract(capsys):
     assert main(["version"]) == 0
 
-    assert capsys.readouterr().out == "blindgaming registry validator 1.2.1\n"
+    assert capsys.readouterr().out == "blindgaming registry validator 1.3.0\n"
 
 
 def test_validate_prints_plain_linear_warning_diagnostics_without_failing(tmp_path, capsys):

@@ -22,10 +22,20 @@
       "maxLength": 160
     },
     "stores": {
-      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/storeList"
+      "description": "Empty for a game with no store, otherwise a store list.",
+      "type": "array",
+      "if": {
+        "minItems": 1
+      },
+      "then": {
+        "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/storeList"
+      }
     },
     "reservedStores": {
       "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/reservedStoreMap"
+    },
+    "playMethods": {
+      "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/playMethodList"
     },
     "accessibility": {
       "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/accessibility"
@@ -94,7 +104,28 @@
       "else": {
         "required": [
           "archivedAt",
-          "archiveReason",
+          "archiveReason"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "archived"
+          },
+          "stores": {
+            "type": "array",
+            "minItems": 1
+          }
+        },
+        "required": [
+          "status",
+          "stores"
+        ]
+      },
+      "then": {
+        "required": [
           "reservedStores"
         ]
       }

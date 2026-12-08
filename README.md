@@ -29,7 +29,8 @@ uv sync --locked --extra test
 ```
 
 Save game records in `registry/games`, mod records in `registry/mods`, creator
-records in `registry/creators`, and Markdown guides in `registry/guides`.
+records in `registry/creators`, emulator and port records in
+`registry/projects`, and Markdown guides in `registry/guides`.
 You can create or edit these files by hand.
 
 Include the records needed to explain how the game is accessible:
@@ -65,6 +66,11 @@ include the game record, the mod record, and the cross-links between them.
 If editing records is impractical, open an issue with the game or mod name and
 the change you want. A maintainer can turn it into a record.
 
+For a game played in an emulator or through a port, read the listing rule in
+[Emulation and ports](#emulation-and-ports) first. The player brings their own
+copy, and no record links to a download that contains the game. The submission
+tool does not create these records yet, so write them by hand.
+
 ## Record rules
 
 The [JSON schemas](schemas/v1) define the complete record format:
@@ -77,10 +83,11 @@ The [JSON schemas](schemas/v1) define the complete record format:
 ```text
 registry/games/example-game.json -> "id": "example-game"
 registry/mods/example-accessibility-mod.json -> "id": "example-accessibility-mod"
+registry/projects/example-emulator.json -> "id": "example-emulator"
 ```
 
-Do not delete a published game or mod record to fix or remove it. Archive it
-instead. To remove a creator, first remove its media references from active and
+Do not delete a published game, mod, or project record to fix or remove it.
+Archive it instead. To remove a creator, first remove its media references from active and
 archived games.
 
 ## Record format
@@ -95,11 +102,14 @@ Required fields:
 - `id`: lowercase record ID, matching the filename
 - `status`: active or archived
 - `name`: the game title
-- `stores`: store pages for the game
+- `stores`: store pages for the game, or an empty list for a game with no
+  store that has a play method
 - `accessibility`: what we know about blind accessibility
 
 Optional fields you will see often:
 
+- `playMethods`: how to play the game in an emulator or through a port; see
+  [Emulation and ports](#emulation-and-ports)
 - `resources`: links about the game or its accessibility
 - `media`: recordings with creator attribution and optional context
 - `releaseYear`: four-digit year
@@ -111,8 +121,12 @@ Use `stores` for places someone can get the game. Each entry has:
 - `store`: steam, gog, humble, battlenet, psn, xbox, switch, appstore, or googleplay
 - `url`: the store page
 - `primary`: only on the main listing, always true
+- `playAccess`: only on games with play methods; see
+  [Emulation and ports](#emulation-and-ports)
 
-Use exactly one primary store. If the game has a Steam page, use Steam as the
+A game needs at least one store or at least one play method. A game with no
+store uses `"stores": []` and has no primary store. When a game lists stores,
+use exactly one primary store. If the game has a Steam page, use Steam as the
 primary store unless another listing is the better canonical source. For
 GOG-only, Humble-only, or console-only games, use the best available listing.
 The primary store controls display order and price checking priority.
@@ -168,7 +182,9 @@ it must be exactly `?id=<package>`.
 An active game whose accessibility comes from a mod (`accessVia: mod`) may
 list only `pc` stores. The registry currently supports mod-based accessibility only
 on PC; console and mobile store links would imply support that these records
-do not establish.
+do not establish. A game with play methods is the exception: it may use mod
+access whatever stores it lists, but its console and mobile listings must set
+`playAccess` to `original-only`.
 
 ### Accessibility
 
@@ -283,6 +299,195 @@ Ordinary resource URLs and creator profile URLs keep the existing URL policy.
 }
 ```
 
+### Emulation and ports
+
+A game can record play methods outside a store: in an emulator, or through a
+community port. Recompilations and engine reimplementations count as ports.
+
+#### What may be listed
+
+We list something if the player has to bring their own copy of the game, and we
+never link to the game itself.
+
+| Case | Listed |
+|---|---|
+| A mod used with an emulator | Yes: link the mod and emulator |
+| A port or recompilation built from the player's own ROM or disc | Yes: link the project |
+| A ROM hack or fan translation shared as a patch | Yes: link the patch |
+| A download with the game's files inside, including pre-patched ROMs | No |
+| A fan re-release of an unavailable game with its files included | No |
+
+This applies to every link in a record, including resources and mod downloads.
+Curators enforce it on review. The validator cannot detect it.
+
+#### Play methods
+
+`playMethods` is an optional list of up to 8 entries. A game can have several,
+for example one mod used in an emulator and another used with a recompilation.
+Entries keep the order you write them in. Each has:
+
+- `method`: `emulator` or `port`
+- `system`: the original system, from the list below
+- `projectId`: the ID of the emulator or port it runs in, from the project
+  records; required for a port, optional for an emulator. Leave it out of an
+  emulator entry when any emulator for the system will do. The project's `kind`
+  must match `method`.
+- `patch`: optional `name` and `url` of a patch, for ROM hacks and translations
+- `modIds`: optional IDs of the mods that work with this play method, from
+  1 to 32 with no repeats. Leave the field out rather than writing an empty
+  list. Each mod must list the game in its `gameIds`, and on an active game
+  each mod must be active.
+
+Two entries may not share the same method, system, project, and patch URL.
+Entries that differ only in their mods or link names are duplicates, so list
+all the mods for one play method in a single entry.
+
+Coverage and the accessibility description stay one per game and reflect the
+best play method. Use the description to explain differences. Use
+`accessVia: native` for a port with screen reader support built in, or a game
+that is playable without a mod.
+
+#### Stores on these games
+
+A game with a play method may have no store at all: `"stores": []`. An archived
+game with no store needs no `reservedStores`.
+
+When it does list stores, every listing sets `playAccess`:
+
+- `as-sold`: the version sold by this store is accessible
+- `files-only`: a play method uses the files from this purchase, such as a
+  Steam copy feeding an open source engine
+- `original-only`: the listing is only a link to the original. Buying it there
+  does not give you the accessible version, so the site shows no prices or
+  sales for it.
+
+Use `original-only` unless you know one of the others is true. On a game that
+uses mod access, console and mobile stores must use `original-only`.
+
+Adding `playMethods` to a game that already lists stores means setting
+`playAccess` on each of them. Use `as-sold` for a listing that still works as
+it did, or its prices and sales stop showing.
+
+#### Project records
+
+Project files live in `registry/projects/<id>.json`. A project is an emulator
+or a port that games are played in. Many games can share one project, so its
+name and link are written once.
+
+- `name`: the project's name
+- `kind`: `emulator` or `port`
+- `homeUrl`: the project's page
+
+A project is archived like a game or mod. An active game cannot use an
+archived project.
+
+<!-- registry-example: project -->
+```json
+{
+  "schemaVersion": 1,
+  "id": "example-emulator",
+  "status": "active",
+  "name": "Example Emulator",
+  "kind": "emulator",
+  "homeUrl": "https://example.com/example-emulator"
+}
+```
+
+<!-- registry-example: project -->
+```json
+{
+  "schemaVersion": 1,
+  "id": "example-port",
+  "status": "active",
+  "name": "Example Port",
+  "kind": "port",
+  "homeUrl": "https://example.com/example-port"
+}
+```
+
+#### System IDs
+
+| ID | System |
+|---|---|
+| `nes` | NES |
+| `snes` | Super Nintendo |
+| `n64` | Nintendo 64 |
+| `gamecube` | GameCube |
+| `wii` | Wii |
+| `wii-u` | Wii U |
+| `switch` | Nintendo Switch |
+| `game-boy` | Game Boy |
+| `game-boy-color` | Game Boy Color |
+| `game-boy-advance` | Game Boy Advance |
+| `ds` | Nintendo DS |
+| `3ds` | Nintendo 3DS |
+| `ps1` | PlayStation |
+| `ps2` | PlayStation 2 |
+| `ps3` | PlayStation 3 |
+| `psp` | PSP |
+| `ps-vita` | PS Vita |
+| `xbox` | Xbox |
+| `xbox-360` | Xbox 360 |
+| `genesis` | Sega Genesis |
+| `saturn` | Sega Saturn |
+| `dreamcast` | Dreamcast |
+| `atari-2600` | Atari 2600 |
+| `arcade` | Arcade |
+| `dos` | DOS |
+| `windows` | Windows |
+| `ios` | iOS |
+| `android` | Android |
+
+#### What counts as one game
+
+- Titles sold separately get separate records, including paired versions (Ruby
+  and Sapphire) and remakes. A community list entry such as "all GBA Pokemon
+  games" becomes one record for each game.
+- Regional releases and translations are play methods of the original.
+- A ROM hack with its own title and substantial new content gets its own
+  record, with the patch on its play method. Smaller patches are a play method
+  of the base game.
+
+#### Example emulated game
+
+<!-- registry-example: game -->
+```json
+{
+  "schemaVersion": 1,
+  "id": "example-emulated-game",
+  "status": "active",
+  "name": "Example Emulated Game",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "game-boy-advance",
+      "projectId": "example-emulator",
+      "modIds": [
+        "example-accessibility-mod"
+      ]
+    },
+    {
+      "method": "port",
+      "system": "game-boy-advance",
+      "projectId": "example-port",
+      "patch": {
+        "name": "Example translation patch",
+        "url": "https://example.com/example-translation-patch"
+      }
+    }
+  ],
+  "accessibility": {
+    "description": "Accessible in the emulator with the Example Accessibility Mod. The port has no screen reader support yet.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "primaryModId": "example-accessibility-mod"
+  },
+  "releaseYear": "2004"
+}
+```
+
 ### Creator records
 
 Creator files live in `registry/creators/<id>.json`. Each record requires
@@ -354,6 +559,7 @@ set it to true.
   "id": "example-accessibility-mod",
   "status": "active",
   "gameIds": [
+    "example-emulated-game",
     "example-game"
   ],
   "name": "Example Accessibility Mod",
@@ -385,9 +591,9 @@ Do not delete published records. To retire a record:
 5. Add `replacedBy` only if there is an active replacement record of the same
    kind.
 
-Archived games also need `reservedStores`. This preserves store identities that
-belonged to the archived game, so a later record cannot accidentally claim the
-same Steam app, PSN concept, Xbox product, and so on.
+Archived games with stores also need `reservedStores`. This preserves store
+identities that belonged to the archived game, so a later record cannot
+accidentally claim the same Steam app, PSN concept, Xbox product, and so on.
 
 ### Guide records
 

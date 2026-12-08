@@ -247,6 +247,56 @@ def test_media_format_orders_game_fields_entries_and_reports_media_pointer():
     assert canonical_format_pointer(record, "game") == "/media"
 
 
+def test_ways_to_play_format_in_contract_order_and_keep_the_written_order():
+    record = {
+        "accessibility": {},
+        "playMethods": [
+            {
+                "modIds": ["zulu", "alpha"],
+                "patch": {"url": "https://example.com/patch", "name": "Patch"},
+                "projectId": "example-port",
+                "system": "snes",
+                "method": "port",
+            },
+            {"system": "nes", "method": "emulator"},
+        ],
+        "reservedStores": {},
+        "stores": [{"playAccess": "as-sold", "url": "https://example.com", "primary": True,
+                    "store": "steam"}],
+    }
+
+    formatted = json.loads(canonical_record_bytes(record, "game"))
+
+    assert list(formatted) == ["stores", "reservedStores", "playMethods", "accessibility"]
+    assert list(formatted["stores"][0]) == ["store", "primary", "url", "playAccess"]
+    port, emulator = formatted["playMethods"]
+    assert list(port) == ["method", "system", "projectId", "patch", "modIds"]
+    assert list(port["patch"]) == ["name", "url"]
+    assert port["modIds"] == ["zulu", "alpha"]
+    assert list(emulator) == ["method", "system"]
+
+
+def test_projects_format_in_contract_order():
+    record = {
+        "homeUrl": "https://example.com/emulator",
+        "kind": "emulator",
+        "name": "Example Emulator",
+        "status": "active",
+        "id": "example-emulator",
+        "schemaVersion": 1,
+    }
+
+    formatted = json.loads(canonical_record_bytes(record, "project"))
+
+    assert list(formatted) == ["schemaVersion", "id", "status", "name", "kind", "homeUrl"]
+
+
+def test_records_without_ways_to_play_keep_their_canonical_bytes():
+    path = FIXTURE_ROOT / "registry" / "games" / "example-game.json"
+
+    assert canonical_record_bytes(json.loads(path.read_bytes()), "game") == path.read_bytes()
+
+
 def test_plain_resource_order_preserves_existing_canonical_bytes():
     record = {"resources": [
         {"name": "Alpha", "url": "https://example.com/z"},

@@ -22,27 +22,28 @@ VALIDATOR_DEVELOPMENT_PATTERN = re.compile(
 )
 
 
-def _documentation_examples() -> dict[str, dict[str, object]]:
+def _documentation_examples() -> dict[tuple[str, str], dict[str, object]]:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     pattern = re.compile(
-        r"<!-- registry-example: (game|mod|creator) -->\n```json\n(.*?)\n```",
+        r"<!-- registry-example: (game|mod|creator|project) -->\n```json\n(.*?)\n```",
         flags=re.DOTALL,
     )
-    examples: dict[str, dict[str, object]] = {}
+    examples: dict[tuple[str, str], dict[str, object]] = {}
     for kind, contents in pattern.findall(readme):
         parsed = json.loads(contents)
         assert isinstance(parsed, dict)
-        assert kind not in examples, f"duplicate {kind} documentation example"
-        examples[kind] = parsed
+        key = (kind, parsed["id"])
+        assert key not in examples, f"duplicate {kind} documentation example"
+        examples[key] = parsed
     return examples
 
 
 def test_documentation_json_examples_are_complete_canonical_registry_snapshot(tmp_path):
     examples = _documentation_examples()
-    assert set(examples) == {"game", "mod", "creator"}
+    assert {kind for kind, _ in examples} == {"game", "mod", "creator", "project"}
+    assert any(record.get("playMethods") for record in examples.values())
 
-    for kind, record in examples.items():
-        identifier = record["id"]
+    for (kind, identifier), record in examples.items():
         assert isinstance(identifier, str)
         destination = tmp_path / "registry" / f"{kind}s" / f"{identifier}.json"
         destination.parent.mkdir(parents=True, exist_ok=True)

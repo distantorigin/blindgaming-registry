@@ -10,6 +10,7 @@ from pathlib import Path
 import pytest
 
 from blindgaming_registry_validator.formatting import canonical_guide_bytes, canonical_record_bytes
+from blindgaming_registry_validator.models import PlayLink, ProjectRecord, WayToPlay
 from blindgaming_registry_validator.policy import classify_store_url
 from blindgaming_registry_validator.validation import validate_snapshot
 
@@ -1471,3 +1472,448 @@ def test_profile_removal_rejects_remaining_media_references(tmp_path, archived):
     report = validate_snapshot(current, base_root=base)
     assert not report.ok
     assert any(d.pointer == "/media/0/creatorProfileUrl" for d in report.diagnostics)
+
+
+def _way(method: str = "emulator", system: str = "nes", **extra: object) -> dict[str, object]:
+    return {"method": method, "system": system, **extra}
+
+
+def _storeless_game(identifier: str, *ways: dict[str, object]) -> dict[str, object]:
+    record = _game(identifier, "5000")
+    record["stores"] = []
+    record["playMethods"] = list(ways) or [_way()]
+    return record
+
+
+def test_a_store_less_game_with_a_way_to_play_validates(tmp_path):
+    _write(tmp_path, "game", _storeless_game("storeless-game"))
+
+    report = validate_snapshot(tmp_path)
+
+    assert _errors(report) == []
+    assert report.snapshot is not None
+    assert report.snapshot.games[0].canonical_store == ""
+    assert report.snapshot.games[0].stores == ()
+
+
+@pytest.mark.parametrize("ways", [None, []])
+def test_a_game_needs_a_store_or_a_way_to_play(tmp_path, ways):
+    game = _storeless_game("unplayable-game")
+    if ways is None:
+        del game["playMethods"]
+    else:
+        game["playMethods"] = ways
+    _write(tmp_path, "game", game)
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/unplayable-game.json",
+        "/stores",
+        "a game needs a store or a play method",
+    )]
+
+
+def test_a_game_with_stores_and_ways_still_requires_exactly_one_primary(tmp_path):
+    game = _game("unmarked-game", "5001")
+    game["stores"][0].pop("primary")
+    game["playMethods"] = [_way()]
+    _write(tmp_path, "game", game)
+
+    assert (
+        "registry/games/unmarked-game.json",
+        "/stores",
+        "exactly one store entry must be marked primary",
+    ) in _errors(validate_snapshot(tmp_path))
+
+
+def _project(identifier: str, kind: str = "emulator") -> dict[str, object]:
+    return {
+        "schemaVersion": 1,
+        "id": identifier,
+        "status": "active",
+        "name": identifier.replace("-", " ").title(),
+        "kind": kind,
+        "homeUrl": f"https://example.com/{identifier}",
+    }
+
+
+@pytest.mark.parametrize("access", ["as-sold", "files-only", "original-only"])
+def test_play_access_is_accepted_on_a_game_with_ways_to_play(tmp_path, access):
+    game = _game("flagged-game", "5002")
+    game["stores"][0]["playAccess"] = access
+    game["playMethods"] = [_way("port", "n64", projectId="example-port")]
+    _write(tmp_path, "game", game)
+    _write(tmp_path, "project", _project("example-port", "port"))
+
+    report = validate_snapshot(tmp_path)
+
+    assert _errors(report) == []
+    assert report.snapshot is not None
+    assert report.snapshot.games[0].stores[0].play_access == access
+
+
+def test_play_access_applies_only_to_games_with_ways_to_play(tmp_path):
+    game = _game("flagged-without-ways", "5003")
+    game["stores"][0]["playAccess"] = "as-sold"
+    _write(tmp_path, "game", game)
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/flagged-without-ways.json",
+        "/stores/0/playAccess",
+        "playAccess applies only to games with play methods",
+    )]
+
+
+def test_a_game_with_ways_to_play_states_play_access_for_every_store(tmp_path):
+    # Left out, it would read as "works as sold" on an ordinary game, so
+    # adding a way to an existing game must not change what a listing means.
+    game = _game("silent-listing", "5006")
+    game["playMethods"] = [_way()]
+    _write(tmp_path, "game", game)
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/silent-listing.json",
+        "/stores/0",
+        "a game with play methods must set playAccess on every store",
+    )]
+
+
+def test_a_port_needs_its_project(tmp_path):
+    _write(tmp_path, "game", _storeless_game("projectless-port", _way("port")))
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/projectless-port.json",
+        "/playMethods/0/projectId",
+        "a port needs its project",
+    )]
+
+
+@pytest.mark.parametrize(
+    ("project", "method", "message"),
+    [
+        (None, "emulator", "project 'way-project' does not exist"),
+        (("emulator", False), "port", "project 'way-project' is an emulator, not a port"),
+        (("port", False), "emulator", "project 'way-project' is a port, not an emulator"),
+        (("emulator", True), "emulator", "project 'way-project' must be active"),
+    ],
+    ids=["missing", "emulator-as-port", "port-as-emulator", "archived"],
+)
+def test_way_to_play_projects_must_exist_match_and_be_active(tmp_path, project, method, message):
+    _write(tmp_path, "game", _storeless_game(
+        "project-game", _way(method, projectId="way-project"),
+    ))
+    if project is not None:
+        kind, archived = project
+        record = _project("way-project", kind)
+        if archived:
+            _archive(record)
+        _write(tmp_path, "project", record)
+
+    assert (
+        "registry/games/project-game.json", "/playMethods/0/projectId", message,
+    ) in _errors(validate_snapshot(tmp_path))
+
+
+def test_an_archived_game_may_keep_an_archived_project(tmp_path):
+    game = _storeless_game("retired-port-game", _way("port", projectId="retired-port"))
+    _archive(game)
+    del game["reservedStores"]
+    project = _project("retired-port", "port")
+    _archive(project)
+    _write(tmp_path, "game", game)
+    _write(tmp_path, "project", project)
+
+    report = validate_snapshot(tmp_path, base_root=tmp_path)
+
+    assert report.ok, report.diagnostics
+
+
+def test_projects_follow_url_and_text_policy(tmp_path):
+    project = _project("linked-project")
+    project["name"] = "<b>Link</b>"
+    project["homeUrl"] = "https://example.com/thing?utm_source=newsletter"
+    _write(tmp_path, "project", project)
+
+    assert _errors(validate_snapshot(tmp_path)) == [
+        (
+            "registry/projects/linked-project.json",
+            "/homeUrl",
+            "URL tracking and affiliate parameters are forbidden",
+        ),
+        (
+            "registry/projects/linked-project.json",
+            "/name",
+            "display text must be plain text without raw HTML",
+        ),
+    ]
+
+
+def test_project_replacement_must_be_an_active_project(tmp_path):
+    project = _project("old-emulator")
+    _archive(project)
+    project["replacedBy"] = "missing-emulator"
+    _write(tmp_path, "project", project)
+
+    assert (
+        "registry/projects/old-emulator.json",
+        "/replacedBy",
+        "replacement 'missing-emulator' must reference an existing project",
+    ) in _errors(validate_snapshot(tmp_path, base_root=tmp_path))
+
+
+def test_new_projects_must_be_active(tmp_path):
+    base = tmp_path / "base"
+    current = tmp_path / "current"
+    base.mkdir()
+    project = _project("born-retired")
+    _archive(project)
+    _write(current, "project", project)
+
+    assert (
+        "registry/projects/born-retired.json", "/status", "new records must be active",
+    ) in _errors(validate_snapshot(current, base_root=base))
+
+
+def test_ways_to_play_load_into_the_snapshot(tmp_path):
+    game = _storeless_game("loaded-game", _way(
+        "port",
+        "game-boy",
+        projectId="example-port",
+        patch={"name": "Example Patch", "url": "https://example.com/patch"},
+        modIds=["loaded-game-mod"],
+    ), _way())
+    _write(tmp_path, "game", game)
+    _write(tmp_path, "mod", _mod("loaded-game-mod", "loaded-game"))
+    _write(tmp_path, "project", _project("example-port", "port"))
+
+    report = validate_snapshot(tmp_path)
+
+    assert _errors(report) == []
+    assert report.snapshot is not None
+    assert report.snapshot.games[0].ways_to_play == (
+        WayToPlay(
+            method="port",
+            system="game-boy",
+            project_id="example-port",
+            patch=PlayLink("Example Patch", "https://example.com/patch"),
+            mod_ids=("loaded-game-mod",),
+        ),
+        WayToPlay(method="emulator", system="nes"),
+    )
+    assert report.snapshot.projects == (ProjectRecord(
+        schema_version=1,
+        id="example-port",
+        status="active",
+        name="Example Port",
+        kind="port",
+        home_url="https://example.com/example-port",
+    ),)
+
+
+@pytest.mark.parametrize(
+    ("mod_game", "archived_mod", "message"),
+    [
+        (None, False, "mod 'way-mod' does not exist"),
+        ("other-game", False, "mod 'way-mod' does not cover game 'way-game'"),
+        ("way-game", True, "mod 'way-mod' must be active"),
+    ],
+    ids=["missing", "not-covering", "archived"],
+)
+def test_way_to_play_mods_must_be_active_mods_covering_the_game(
+    tmp_path, mod_game, archived_mod, message
+):
+    _write(tmp_path, "game", _storeless_game("way-game", _way(modIds=["way-mod"])))
+    _write(tmp_path, "game", _game("other-game", "5004"))
+    if mod_game is not None:
+        mod = _mod("way-mod", mod_game)
+        if archived_mod:
+            _archive(mod)
+        _write(tmp_path, "mod", mod)
+
+    assert (
+        "registry/games/way-game.json", "/playMethods/0/modIds/0", message,
+    ) in _errors(validate_snapshot(tmp_path))
+
+
+def test_an_archived_game_may_keep_an_archived_mod_on_a_way_to_play(tmp_path):
+    game = _storeless_game("retired-game", _way(modIds=["retired-mod"]))
+    _archive(game)
+    del game["reservedStores"]
+    mod = _mod("retired-mod", "retired-game")
+    _archive(mod)
+    _write(tmp_path, "game", game)
+    _write(tmp_path, "mod", mod)
+
+    report = validate_snapshot(tmp_path, base_root=tmp_path)
+
+    assert report.ok, report.diagnostics
+
+
+def _mod_access_way_game(identifier: str) -> dict[str, object]:
+    record = _mod_access_game(identifier, {
+        "store": "switch",
+        "url": "https://www.nintendo.com/us/store/products/way-game-switch/",
+    })
+    record["playMethods"] = [_way(modIds=[f"{identifier}-mod"])]
+    record["stores"][0]["playAccess"] = "files-only"
+    record["stores"][1]["playAccess"] = "original-only"
+    return record
+
+
+def test_a_mod_access_game_with_ways_may_list_a_console_store_as_original_only(tmp_path):
+    _write(tmp_path, "game", _mod_access_way_game("emulated-game"))
+    _write(tmp_path, "mod", _mod("emulated-game-mod", "emulated-game"))
+
+    assert _errors(validate_snapshot(tmp_path)) == []
+
+
+@pytest.mark.parametrize("access", ["as-sold", "files-only"])
+def test_a_mod_access_game_cannot_mark_a_console_store_as_working(tmp_path, access):
+    game = _mod_access_way_game("marked-game")
+    game["stores"][1]["playAccess"] = access
+    _write(tmp_path, "game", game)
+    _write(tmp_path, "mod", _mod("marked-game-mod", "marked-game"))
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/marked-game.json",
+        "/stores/1/playAccess",
+        "a mod-access game must mark a console store original-only; mods do not apply there",
+    )]
+
+
+def test_duplicate_ways_to_play_are_rejected(tmp_path):
+    _write(tmp_path, "game", _storeless_game(
+        "twice-game",
+        _way("port", projectId="example-port"),
+        _way(),
+        _way("port", projectId="example-port"),
+    ))
+    _write(tmp_path, "project", _project("example-port", "port"))
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/twice-game.json", "/playMethods/2", "duplicate play method",
+    )]
+
+
+def test_ways_differing_by_system_or_project_are_distinct(tmp_path):
+    _write(tmp_path, "game", _storeless_game(
+        "several-ways-game",
+        _way(),
+        _way(system="snes"),
+        _way(projectId="emulator-one"),
+        _way(projectId="emulator-two"),
+    ))
+    _write(tmp_path, "project", _project("emulator-one"))
+    _write(tmp_path, "project", _project("emulator-two"))
+
+    assert _errors(validate_snapshot(tmp_path)) == []
+
+
+_PATCH = {"name": "Translation", "url": "https://example.com/translation"}
+
+
+@pytest.mark.parametrize(
+    "ways",
+    [
+        [_way(projectId="example-emulator"),
+         _way(projectId="example-emulator", patch=_PATCH)],
+        [_way(), _way(patch=_PATCH)],
+        [
+            _way(projectId="example-emulator", patch=_PATCH),
+            _way(projectId="example-emulator",
+                 patch={**_PATCH, "url": "https://example.com/other"}),
+        ],
+    ],
+    ids=["plain-and-patched", "no-emulator-named", "two-patches"],
+)
+def test_ways_differing_only_by_patch_are_distinct(tmp_path, ways):
+    _write(tmp_path, "game", _storeless_game("patched-game", *ways))
+    _write(tmp_path, "project", _project("example-emulator"))
+
+    assert _errors(validate_snapshot(tmp_path)) == []
+
+
+@pytest.mark.parametrize(
+    "second",
+    [
+        _way(patch={**_PATCH, "name": "Renamed"}),
+        _way(patch=_PATCH, modIds=["repeat-mod"]),
+    ],
+    ids=["patch-name", "mod-ids"],
+)
+def test_ways_differing_only_by_mods_or_names_are_duplicates(tmp_path, second):
+    _write(tmp_path, "game", _storeless_game("repeat-game", _way(patch=_PATCH), second))
+    _write(tmp_path, "mod", _mod("repeat-mod", "repeat-game"))
+
+    assert _errors(validate_snapshot(tmp_path)) == [(
+        "registry/games/repeat-game.json", "/playMethods/1", "duplicate play method",
+    )]
+
+
+def test_archiving_a_game_that_dropped_its_stores_still_reserves_them(tmp_path):
+    base = tmp_path / "base"
+    current = tmp_path / "current"
+    game = _game("delisted-game", "5005")
+    _write(base, "game", game)
+    game["stores"] = []
+    game["playMethods"] = [_way()]
+    _archive(game)
+    del game["reservedStores"]
+    _write(current, "game", game)
+
+    assert _errors(validate_snapshot(current, base_root=base)) == [(
+        "registry/games/delisted-game.json",
+        "/reservedStores",
+        "archive transition must reserve store identity steam:5005",
+    )]
+
+    game["reservedStores"] = {"steam": ["5005"]}
+    _write(current, "game", game)
+
+    report = validate_snapshot(current, base_root=base)
+
+    assert report.ok, report.diagnostics
+
+
+def test_way_to_play_patches_follow_url_and_text_policy(tmp_path):
+    _write(tmp_path, "game", _storeless_game("linked-game", _way(patch={
+        "name": "<b>Link</b>",
+        "url": "https://example.com/thing?utm_source=newsletter",
+    })))
+
+    assert _errors(validate_snapshot(tmp_path)) == [
+        (
+            "registry/games/linked-game.json",
+            "/playMethods/0/patch/name",
+            "display text must be plain text without raw HTML",
+        ),
+        (
+            "registry/games/linked-game.json",
+            "/playMethods/0/patch/url",
+            "URL tracking and affiliate parameters are forbidden",
+        ),
+    ]
+
+
+def test_an_archived_store_less_game_needs_no_reserved_stores(tmp_path):
+    game = _storeless_game("retired-storeless-game")
+    _archive(game)
+    del game["reservedStores"]
+    _write(tmp_path, "game", game)
+
+    report = validate_snapshot(tmp_path, base_root=tmp_path)
+
+    assert report.ok, report.diagnostics
+
+
+def test_similar_titles_without_stores_are_described_plainly(tmp_path):
+    for identifier in ("twin-quest-a", "twin-quest-b"):
+        game = _storeless_game(identifier)
+        game["name"] = "Twin Quest"
+        _write(tmp_path, "game", game)
+
+    messages = [diagnostic.message for diagnostic in validate_snapshot(tmp_path).diagnostics]
+
+    assert messages == [
+        "title similarity warning: game twin-quest-a (no store) resembles game "
+        "twin-quest-b (no store)"
+    ]

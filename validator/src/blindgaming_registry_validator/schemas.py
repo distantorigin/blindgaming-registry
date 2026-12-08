@@ -19,6 +19,7 @@ _SCHEMA_IDS = {
     "creator": "https://blindgaming.net/schemas/v1/creator.schema.json",
     "game": "https://blindgaming.net/schemas/v1/game.schema.json",
     "mod": "https://blindgaming.net/schemas/v1/mod.schema.json",
+    "project": "https://blindgaming.net/schemas/v1/project.schema.json",
 }
 
 
@@ -80,7 +81,7 @@ def _bundle_common_definitions(
     return replace_common_references(bundled)
 
 
-def schema_for(kind: Literal["game", "mod", "creator"], version: int) -> Mapping[str, object]:
+def schema_for(kind: Literal["game", "mod", "creator", "project"], version: int) -> Mapping[str, object]:
     if version != REGISTRY_SCHEMA_VERSION:
         raise ValueError(f"unsupported registry schema version: {version}")
 
@@ -92,5 +93,5 @@ def schema_for(kind: Literal["game", "mod", "creator"], version: int) -> Mapping
     return _bundle_common_definitions(schema, documents["common"])
 
 
-def validator_for(kind: Literal["game", "mod", "creator"], version: int) -> RegistryDraft202012Validator:
+def validator_for(kind: Literal["game", "mod", "creator", "project"], version: int) -> RegistryDraft202012Validator:
     return RegistryDraft202012Validator(schema_for(kind, version))

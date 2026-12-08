@@ -29,6 +29,7 @@ _ROOT_PROPERTY_ORDER = {
         "name",
         "stores",
         "reservedStores",
+        "playMethods",
         "accessibility",
         "resources",
         "media",
@@ -51,9 +52,21 @@ _ROOT_PROPERTY_ORDER = {
         "archiveReason",
         "replacedBy",
     ),
+    "project": (
+        "schemaVersion",
+        "id",
+        "status",
+        "name",
+        "kind",
+        "homeUrl",
+        "archivedAt",
+        "archiveReason",
+        "replacedBy",
+    ),
 }
 _NESTED_PROPERTY_ORDER = {
-    "store-entry": ("store", "primary", "url"),
+    "store-entry": ("store", "primary", "url", "playAccess"),
+    "way-to-play": ("method", "system", "projectId", "patch", "modIds"),
     "accessibility": (
         "description",
         "coverage",
@@ -113,6 +126,12 @@ def _normalise_nested(key: str, value: object) -> object:
             store: sorted(_normalise(item) for item in _as_list(keys))
             for store, keys in sorted(_as_mapping(value).items())
         }
+    if key == "playMethods":
+        if not isinstance(value, list):
+            return _normalise(value)
+        return [_normalise(item, "way-to-play") for item in value]
+    if key == "patch":
+        return _normalise(value, "resource-entry")
     if key == "accessibility":
         return _normalise(value, "accessibility")
     if key in {"resources", "media"}:
@@ -170,7 +189,7 @@ def _as_list(value: object) -> list[object]:
     return value
 
 
-def canonical_record_bytes(record: Mapping[str, object], kind: Literal["game", "mod", "creator"] | str) -> bytes:
+def canonical_record_bytes(record: Mapping[str, object], kind: Literal["game", "mod", "creator", "project"] | str) -> bytes:
     """Return a registry record in the repository's canonical JSON form."""
     try:
         root_order = _ROOT_PROPERTY_ORDER[kind]
@@ -183,7 +202,7 @@ def canonical_record_bytes(record: Mapping[str, object], kind: Literal["game", "
     return (json.dumps(canonical, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 
-def canonical_format_pointer(record: Mapping[str, object], kind: Literal["game", "mod", "creator"] | str) -> str:
+def canonical_format_pointer(record: Mapping[str, object], kind: Literal["game", "mod", "creator", "project"] | str) -> str:
     """Return the pointer for a canonical-format mismatch."""
     root_order = _ROOT_PROPERTY_ORDER[kind]
     pointer = _first_nfd_pointer(record)
@@ -253,7 +272,9 @@ def snapshot_digest(snapshot: Snapshot) -> str:
     """Hash canonical registry files in a stable order."""
     digest = hashlib.sha256(b"blindgaming-registry-v1\0")
     for path, contents in sorted(snapshot.files, key=lambda item: item[0].encode("utf-8")):
-        if path.startswith(("registry/games/", "registry/mods/", "registry/creators/")) and path.endswith(".json"):
+        if path.startswith((
+            "registry/games/", "registry/mods/", "registry/creators/", "registry/projects/",
+        )) and path.endswith(".json"):
             digest.update(path.encode("utf-8"))
             digest.update(b"\0")
             digest.update(contents)

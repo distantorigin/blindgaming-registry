@@ -17,6 +17,22 @@ class StoreEntry:
     store: str
     store_key: str
     url: str
+    play_access: str | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class PlayLink:
+    name: str
+    url: str
+
+
+@dataclass(frozen=True, slots=True)
+class WayToPlay:
+    method: str
+    system: str
+    project_id: str | None = None
+    patch: PlayLink | None = None
+    mod_ids: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -85,6 +101,7 @@ class GameRecord:
     archive_reason: str | None = None
     replaced_by: str | None = None
     media: tuple[Media, ...] = ()
+    ways_to_play: tuple[WayToPlay, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -118,6 +135,21 @@ class ModRecord:
 
 
 @dataclass(frozen=True, slots=True)
+class ProjectRecord:
+    """An emulator or port that games are played in, shared between them."""
+
+    schema_version: int
+    id: str
+    status: str
+    name: str
+    kind: str
+    home_url: str
+    archived_at: str | None = None
+    archive_reason: str | None = None
+    replaced_by: str | None = None
+
+
+@dataclass(frozen=True, slots=True)
 class GuideRecord:
     id: str
     title: str
@@ -135,6 +167,7 @@ class Snapshot:
     files: tuple[tuple[str, bytes], ...]
     guides: tuple[GuideRecord, ...] = ()
     creators: tuple[CreatorRecord, ...] = ()
+    projects: tuple[ProjectRecord, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)

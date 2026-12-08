@@ -545,3 +545,123 @@ def test_media_rejects_identical_entries():
              "creatorProfileUrl": "https://example.com/profile", "mediaType": "video"}
     game["media"] = [entry, dict(entry)]
     assert validation_errors("game", game)
+
+
+def test_play_system_enum_matches_the_policy_table_in_display_order():
+    from blindgaming_registry_validator.policy import PLAY_SYSTEMS
+
+    schema = schema_for("game", 1)
+
+    assert schema["$defs"]["playSystem"]["enum"] == list(PLAY_SYSTEMS)
+    assert PLAY_SYSTEMS["n64"] == "Nintendo 64"
+    assert PLAY_SYSTEMS["game-boy-advance"] == "Game Boy Advance"
+
+
+def _emulated_game() -> dict[str, Any]:
+    game = load_fixture("game", "example-game")
+    game["stores"] = []
+    game["playMethods"] = [{
+        "method": "port",
+        "system": "n64",
+        "projectId": "example-port",
+        "patch": {"name": "Example Patch", "url": "https://example.com/patch"},
+        "modIds": ["example-accessibility-mod"],
+    }]
+    return game
+
+
+def test_game_schema_accepts_a_store_less_game_with_ways_to_play():
+    assert not validation_errors("game", _emulated_game())
+
+
+@pytest.mark.parametrize(
+    "mutation",
+    [
+        lambda way: way.pop("method"),
+        lambda way: way.pop("system"),
+        lambda way: way.update(method="remake"),
+        lambda way: way.update(system="amiga"),
+        lambda way: way.update(unknown="value"),
+        lambda way: way.update(projectId="Not An Id"),
+        lambda way: way.update(project={"name": "Port", "url": "https://example.com/port"}),
+        lambda way: way["patch"].update(extra="value"),
+        lambda way: way.update(modIds=[]),
+        lambda way: way.update(modIds=["a-mod", "a-mod"]),
+        lambda way: way.update(modIds=["Not An Id"]),
+    ],
+)
+def test_game_schema_rejects_malformed_ways_to_play(mutation):
+    game = _emulated_game()
+    mutation(game["playMethods"][0])
+
+    assert validation_errors("game", game)
+
+
+def test_game_schema_allows_up_to_eight_ways_to_play():
+    game = _emulated_game()
+    way = game["playMethods"][0]
+    game["playMethods"] = []
+    assert not validation_errors("game", game)
+    game["playMethods"] = [way] * 8
+    assert not validation_errors("game", game)
+    game["playMethods"] = [way] * 9
+    assert validation_errors("game", game)
+
+
+def test_game_schema_validates_play_access_values():
+    game = load_fixture("game", "example-game")
+    for value in ("as-sold", "files-only", "original-only"):
+        game["stores"][0]["playAccess"] = value
+        assert not validation_errors("game", game)
+    game["stores"][0]["playAccess"] = "yes"
+    assert validation_errors("game", game)
+
+
+def test_game_schema_requires_reserved_stores_only_for_archived_games_with_stores():
+    game = _emulated_game()
+    game.update(status="archived", archivedAt="2026-12-05", archiveReason="No longer maintained.")
+    assert not validation_errors("game", game)
+
+    game["stores"] = load_fixture("game", "example-game")["stores"]
+    assert validation_errors("game", game)
+
+
+def _project() -> dict[str, Any]:
+    return {
+        "schemaVersion": 1,
+        "id": "example-emulator",
+        "status": "active",
+        "name": "Example Emulator",
+        "kind": "emulator",
+        "homeUrl": "https://example.com/emulator",
+    }
+
+
+def test_project_schema_accepts_a_project():
+    assert not validation_errors("project", _project())
+
+
+@pytest.mark.parametrize(
+    "mutation",
+    [
+        lambda project: project.pop("kind"),
+        lambda project: project.pop("homeUrl"),
+        lambda project: project.update(kind="remake"),
+        lambda project: project.update(homeUrl="http://example.com/emulator"),
+        lambda project: project.update(gameIds=["example-game"]),
+        lambda project: project.update(status="archived"),
+        lambda project: project.update(archivedAt="2026-12-05"),
+    ],
+)
+def test_project_schema_rejects_malformed_projects(mutation):
+    project = _project()
+    mutation(project)
+
+    assert validation_errors("project", project)
+
+
+def test_project_schema_accepts_an_archived_project():
+    project = _project()
+    project.update(status="archived", archivedAt="2026-12-05", archiveReason="Abandoned.")
+
+    assert not validation_errors("project", project)
