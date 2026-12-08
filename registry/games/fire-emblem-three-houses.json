@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-three-houses",
+  "status": "active",
+  "name": "Fire Emblem: Three Houses",
+  "stores": [
+    {
+      "store": "switch",
+      "primary": true,
+      "url": "https://www.nintendo.com/us/store/products/fire-emblem-three-houses-switch/",
+      "playAccess": "original-only"
+    }
+  ],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "switch",
+      "projectId": "eden",
+      "modIds": [
+        "fe3h-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "FE3H Access is a Windows companion app that runs beside the Eden emulator. It reads the game and speaks through your screen reader, or through the Windows voice when none is running. It reads menus, shops, the Forge, Battle Prep, unit details, tutorials, and dialogue with the speaker's name. In battles it describes the square under the cursor, which units can reach it and how hard they hit, the battle forecast, results and the enemy phase. A pathfinder guides you to units, chests and goals. In the monastery it lists places, people and exits, and a beacon, automatic walking and wall sounds help you get around. It needs the US version with update 1.2.0 and is tested with Eden 0.2.1.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "fe3h-access"
+  },
+  "resources": [
+    {
+      "name": "FE3H Access discussion on AudioGames.net",
+      "url": "https://forum.audiogames.net/topic/60637/"
+    },
+    {
+      "name": "FE3H Access setup and keys",
+      "url": "https://heavenay.com/fe3h/"
+    }
+  ],
+  "releaseYear": "2019"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fe3h-access",
+  "status": "active",
+  "gameIds": [
+    "fire-emblem-three-houses"
+  ],
+  "name": "FE3H Access",
+  "framework": "Companion app for Eden",
+  "homeUrl": "https://heavenay.com/fe3h/",
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download page",
+      "url": "https://heavenay.com/fe3h/",
+      "requiresPayment": false
+    }
+  ]
+}

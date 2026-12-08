@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "rh-fever-access",
+  "status": "active",
+  "gameIds": [
+    "rhythm-heaven-fever"
+  ],
+  "name": "RH Fever Access",
+  "framework": "Python companion app for Dolphin",
+  "homeUrl": "https://molitvan.me/projects/rh-fever-access/",
+  "links": [
+    {
+      "kind": "download",
+      "label": "Source code on GitHub",
+      "url": "https://github.com/Molitvan/rh-fever-access",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Ko-fi",
+      "url": "https://ko-fi.com/C0C31Y1RUK",
+      "requiresPayment": false
+    }
+  ]
+}

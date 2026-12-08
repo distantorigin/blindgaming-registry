@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "rhythm-heaven-fever",
+  "status": "active",
+  "name": "Rhythm Heaven Fever",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "wii",
+      "projectId": "dolphin",
+      "modIds": [
+        "rh-fever-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "RH Fever Access is a Windows companion app that runs beside the Dolphin emulator. It reads menus and dialogue, along with your flow, medals and ranks. Its author says the game lacked only a screen reader, so the rhythm games themselves need no extra help. The main game can be completed. Two-player mode and extras such as the rhythm toys are still in progress, and the author warns of stability issues. It needs the US version. You install it from source with Git and uv.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "rh-fever-access"
+  },
+  "resources": [
+    {
+      "name": "RH Fever Access setup guide",
+      "url": "https://molitvan.me/projects/rh-fever-access/"
+    }
+  ],
+  "releaseYear": "2012"
+}

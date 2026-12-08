@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "bizhawk",
+  "status": "active",
+  "name": "BizHawk",
+  "kind": "emulator",
+  "homeUrl": "https://github.com/TASEmulators/BizHawk"
+}

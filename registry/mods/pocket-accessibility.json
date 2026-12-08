@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "pocket-accessibility",
+  "status": "active",
+  "gameIds": [
+    "pokemon-blue",
+    "pokemon-red",
+    "pokemon-yellow"
+  ],
+  "name": "Pocket Accessibility",
+  "framework": "Fork of the Gen1Recomp port, with Prism speech",
+  "homeUrl": "https://github.com/Lethal-Lawnmower/pocket-accessibility",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Lethal-Lawnmower/pocket-accessibility"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "Pocket Accessibility Discord",
+      "url": "https://discord.gg/8NNev6PsB6",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Lethal-Lawnmower/pocket-accessibility/releases",
+      "requiresPayment": false
+    }
+  ]
+}

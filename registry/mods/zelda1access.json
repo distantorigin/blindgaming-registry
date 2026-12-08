@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda1access",
+  "status": "active",
+  "gameIds": [
+    "the-legend-of-zelda"
+  ],
+  "name": "Zelda1Access",
+  "framework": "BizHawk Lua script",
+  "homeUrl": "https://github.com/GADeuvall2000/Zelda1Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/GADeuvall2000/Zelda1Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/GADeuvall2000/Zelda1Access/releases",
+      "requiresPayment": false
+    }
+  ]
+}

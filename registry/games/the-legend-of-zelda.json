@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "the-legend-of-zelda",
+  "status": "active",
+  "name": "The Legend of Zelda",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "nes",
+      "projectId": "bizhawk",
+      "modIds": [
+        "zelda1access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Zelda1Access is a Lua script for the BizHawk emulator on Windows. It speaks menus, dialogue, the file select and name entry screens, and the inventory through NVDA, JAWS or another screen reader that Tolk supports. On each screen it lists enemies, items, doors and caves, and gives step-by-step directions to the one you pick. Radar sounds place enemies and items around you, footstep and wall-bump sounds follow your movement, and you can mark your own waypoints. Hotkeys report your location, hearts, rupees, bombs, keys and items. An accessibility menu can freeze enemies or remove some hazards. The author says both quests can be played to completion. You need your own ROM, and the setup guide asks for a specific accessibility build of BizHawk.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "zelda1access"
+  },
+  "resources": [
+    {
+      "name": "Zelda1Access getting started guide",
+      "url": "https://github.com/GADeuvall2000/Zelda1Access/blob/main/Getting%20Started.txt"
+    },
+    {
+      "name": "Accessible BizHawk build used by Zelda1Access",
+      "url": "https://github.com/Lethal-Lawnmower/BizHawk/releases/tag/v1.0.0-accessibility"
+    }
+  ],
+  "releaseYear": "1987"
+}

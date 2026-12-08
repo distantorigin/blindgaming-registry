@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "retroarch",
+  "status": "active",
+  "name": "RetroArch",
+  "kind": "emulator",
+  "homeUrl": "https://www.retroarch.com/"
+}

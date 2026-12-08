@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-tcg-access",
+  "status": "active",
+  "gameIds": [
+    "pokemon-trading-card-game"
+  ],
+  "name": "Pokemon TCG Access",
+  "framework": "Lua script for accessible BizHawk",
+  "homeUrl": "https://github.com/Spacefrag5000/pokemon-tcg-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Spacefrag5000/pokemon-tcg-access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Spacefrag5000/pokemon-tcg-access/releases",
+      "requiresPayment": false
+    }
+  ]
+}

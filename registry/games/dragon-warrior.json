@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-warrior",
+  "status": "active",
+  "name": "Dragon Warrior",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "nes",
+      "projectId": "bizhawk",
+      "modIds": [
+        "dragon-warrior-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Dragon Warrior Access is a Lua script for the BizHawk emulator on Windows. It speaks menus and dialogue through NVDA or another screen reader that Tolk supports. It sorts what is on the current map into categories and speaks directions to the one you pick. Hotkeys report your gold, hit points, magic points and experience. In towns and castles, moving characters can block a route, and spoken dialogue is sometimes delayed or mispronounced. You need your own ROM.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "dragon-warrior-access"
+  },
+  "resources": [
+    {
+      "name": "Dragon Warrior Access discussion on AudioGames.net",
+      "url": "https://forum.audiogames.net/topic/59218/"
+    },
+    {
+      "name": "Dragon Warrior Access documentation",
+      "url": "https://github.com/GADeuvall2000/DragonWarriorAccess"
+    }
+  ],
+  "releaseYear": "1989"
+}

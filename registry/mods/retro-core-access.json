@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "retro-core-access",
+  "status": "active",
+  "gameIds": [
+    "digimon-world-2"
+  ],
+  "name": "Retro Core Access",
+  "framework": "RetroArch and Beetle PSX fork",
+  "homeUrl": "https://github.com/buu420/RetroArch",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/buu420/RetroArch"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "Bug reports",
+      "url": "https://github.com/buu420/RetroArch/issues",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Windows installer",
+      "url": "https://github.com/buu420/RetroArch/releases",
+      "requiresPayment": false
+    }
+  ]
+}

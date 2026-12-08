@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "dolphin",
+  "status": "active",
+  "name": "Dolphin",
+  "kind": "emulator",
+  "homeUrl": "https://dolphin-emu.org/"
+}

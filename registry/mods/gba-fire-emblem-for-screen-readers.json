@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "gba-fire-emblem-for-screen-readers",
+  "status": "active",
+  "gameIds": [
+    "fire-emblem-the-sacred-stones"
+  ],
+  "name": "GBA Fire Emblem for Screen Readers",
+  "framework": "VBA-ReRecording Lua script",
+  "homeUrl": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers/releases",
+      "requiresPayment": false
+    }
+  ]
+}

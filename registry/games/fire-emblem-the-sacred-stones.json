@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-the-sacred-stones",
+  "status": "active",
+  "name": "Fire Emblem: The Sacred Stones",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "game-boy-advance",
+      "projectId": "vba-rerecording",
+      "modIds": [
+        "gba-fire-emblem-for-screen-readers"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "GBA Fire Emblem for Screen Readers is a set of Lua scripts for the VBA-ReRecording emulator on Windows, and its download includes the emulator. Hotkeys read the cursor's position on the map as chess-style coordinates, the terrain, and a unit's name, class, hit points and items. Other keys read menu items and targets, the battle forecast, dialogue, the current screen and basic world map locations. Holding Shift with most of these keys makes them read automatically as the cursor moves. It is a work in progress and supports only the North American release, though most mods of that release also work. You need your own ROM.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "gba-fire-emblem-for-screen-readers"
+  },
+  "resources": [
+    {
+      "name": "GBA Fire Emblem for Screen Readers documentation",
+      "url": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers"
+    }
+  ],
+  "releaseYear": "2005"
+}

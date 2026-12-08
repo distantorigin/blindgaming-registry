@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-access",
+  "status": "active",
+  "gameIds": [
+    "pokemon-blue",
+    "pokemon-red",
+    "pokemon-yellow"
+  ],
+  "name": "Pokémon Access",
+  "framework": "VBA-ReRecording Lua scripts",
+  "homeUrl": "https://github.com/nuive/pokemon-access",
+  "links": [
+    {
+      "kind": "download",
+      "label": "Scripts as a zip from GitHub",
+      "url": "https://github.com/nuive/pokemon-access/archive/refs/heads/master.zip",
+      "requiresPayment": false
+    }
+  ]
+}

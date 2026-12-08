@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-blue",
+  "status": "active",
+  "name": "Pokémon Blue",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "game-boy",
+      "projectId": "vba-rerecording",
+      "modIds": [
+        "pokemon-access"
+      ]
+    },
+    {
+      "method": "port",
+      "system": "game-boy",
+      "projectId": "gen1recomp",
+      "modIds": [
+        "pocket-accessibility"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Pokémon Access is a set of Lua scripts for the VBA-ReRecording emulator on Windows. It reads the text on screen, the map name, your position and the health of both Pokémon in a battle. It lists the objects on the map and finds a path to the one you choose, and the path can use HMs such as Cut and Surf. It works with the English, French, German, Italian and Spanish releases. Pocket Accessibility is a fork of the Gen1Recomp PC port for Windows, Android and iPhone. It speaks menus, dialogue, the Pokémon screens and battles through your screen reader. A list of warps, signs, people and objects on the map gives spoken directions to each one, or walks you there. Walking can also solve boulder and switch puzzles and use Cut and Surf when the route needs them. The port accepts only the US English game. Its developer has played Red through but not Blue, which shares most of its code with Red. The project is at an early stage, and the developer expects bugs.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "pokemon-access"
+  },
+  "resources": [
+    {
+      "name": "Pokemon Access Plus discussion on AudioGames.net",
+      "url": "https://forum.audiogames.net/topic/60864/"
+    },
+    {
+      "name": "Pocket Accessibility discussion on AudioGames.net",
+      "url": "https://forum.audiogames.net/topic/60908/"
+    }
+  ],
+  "releaseYear": "1998"
+}

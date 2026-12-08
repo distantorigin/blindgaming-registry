@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "digimon-world-2",
+  "status": "active",
+  "name": "Digimon World 2",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "ps1",
+      "projectId": "retroarch",
+      "modIds": [
+        "retro-core-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Retro Core Access is a Windows build of RetroArch with a modified Beetle PSX core. It speaks menus, dialogue, battle details, floor announcements and story objectives through NVDA, or through Windows speech when NVDA is not running. A navigation mode lists the characters, enemies, objects and portals on the current floor and guides you to them, from the keyboard or a controller. You need the US release of the game and a PlayStation BIOS of your own. It is an early test build, and no one has yet confirmed a complete playthrough.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "retro-core-access"
+  },
+  "resources": [
+    {
+      "name": "Retro Core Access release notes and setup",
+      "url": "https://github.com/buu420/RetroArch/releases"
+    },
+    {
+      "name": "Digimon World 2 accessibility notes",
+      "url": "https://github.com/buu420/beetle-psx-libretro/blob/dw2-accessibility/ACCESSIBILITY.md"
+    }
+  ],
+  "releaseYear": "2001"
+}

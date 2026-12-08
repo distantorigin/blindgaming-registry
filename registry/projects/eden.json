@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "eden",
+  "status": "active",
+  "name": "Eden",
+  "kind": "emulator",
+  "homeUrl": "https://eden-emu.dev/"
+}

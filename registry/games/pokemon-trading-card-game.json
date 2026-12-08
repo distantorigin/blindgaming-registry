@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-trading-card-game",
+  "status": "active",
+  "name": "Pokémon Trading Card Game",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "game-boy-color",
+      "projectId": "bizhawk",
+      "modIds": [
+        "pokemon-tcg-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Pokemon TCG Access is a Lua script for the BizHawk emulator on Windows. Standard BizHawk has no speech, so the mod needs Amethyst's accessible BizHawk build. It reads menus, text boxes, card lists and coin tosses. In a duel, hotkeys report how many cards are in each hand, deck, discard pile and prize pile, the Active Pokémon, and the whole play area for you or your opponent. In rooms and on the island map, it gives walking directions to people, exits, objects and places. It needs the US release of the game and has only been tested with NVDA. Card Pop and the other infrared features may not work in an emulator.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "pokemon-tcg-access"
+  },
+  "resources": [
+    {
+      "name": "Amethyst's accessible BizHawk, release 1.1",
+      "url": "https://github.com/RealAmethyst/BizHawk/releases/tag/v1.1"
+    }
+  ],
+  "releaseYear": "2000"
+}

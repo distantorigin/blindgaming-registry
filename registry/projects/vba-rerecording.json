@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "vba-rerecording",
+  "status": "active",
+  "name": "VBA-ReRecording",
+  "kind": "emulator",
+  "homeUrl": "https://github.com/TASEmulators/vba-rerecording"
+}

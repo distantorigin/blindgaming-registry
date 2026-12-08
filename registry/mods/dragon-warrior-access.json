@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-warrior-access",
+  "status": "active",
+  "gameIds": [
+    "dragon-warrior"
+  ],
+  "name": "Dragon Warrior Access",
+  "framework": "BizHawk Lua script",
+  "homeUrl": "https://github.com/GADeuvall2000/DragonWarriorAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/GADeuvall2000/DragonWarriorAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Mod zip in the repository",
+      "url": "https://github.com/GADeuvall2000/DragonWarriorAccess/blob/main/DragonWarriorAccess%20v1.0.zip",
+      "requiresPayment": false
+    }
+  ]
+}
