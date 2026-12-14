@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "elden-ring",
+  "status": "active",
+  "name": "Elden Ring",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1245620/ELDEN_RING/"
+    }
+  ],
+  "accessibility": {
+    "description": "Grace Kindred adds speech and spatial audio cues for combat, lock-on, nearby targets, walls and open space, plus spoken character status. It is a public test focused on combat, and it runs offline.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "grace-kindred"
+  },
+  "resources": [
+    {
+      "name": "Grace Kindred audio demo",
+      "url": "https://drive.google.com/file/d/1ZPAG2QWsXGt1aQEKnZL-6rVJyZxjS00k/view"
+    },
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61084/elden-ring-public-combat-focus-test/"
+    }
+  ],
+  "releaseYear": "2022"
+}

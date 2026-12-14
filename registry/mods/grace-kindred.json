@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "grace-kindred",
+  "status": "active",
+  "gameIds": [
+    "elden-ring"
+  ],
+  "name": "Grace Kindred",
+  "homeUrl": "https://drive.google.com/drive/folders/1KweHxt3Mw6tvYYqUzxgaEKIcoW3iZ8XY",
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61084/elden-ring-public-combat-focus-test/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Download from Google Drive",
+      "url": "https://drive.google.com/drive/folders/1KweHxt3Mw6tvYYqUzxgaEKIcoW3iZ8XY",
+      "requiresPayment": false
+    }
+  ]
+}
