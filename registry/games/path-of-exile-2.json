@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "path-of-exile-2",
+  "status": "active",
+  "name": "Path of Exile 2",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+    }
+  ],
+  "accessibility": {
+    "description": "Path of Exile 2 Access adds speech for menus, inventory, skills, quests and combat status, plus navigation aids and audio cues for enemies, hazards and boss mechanics. Requires a controller. This is a test version and parts of it have not been played through yet.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "poe2-access"
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61269/path-of-exile-2-access-play-path-of-exile-2-with-a-screen-reader/"
+    }
+  ],
+  "releaseYear": "2026"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "poe2-access",
+  "status": "active",
+  "gameIds": [
+    "path-of-exile-2"
+  ],
+  "name": "Path of Exile 2 Access",
+  "homeUrl": "https://github.com/Ali-Bueno/poe2-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Ali-Bueno/poe2-access"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "Sightless Slayers Discord",
+      "url": "https://discord.gg/mrFkV6SVYw",
+      "requiresPayment": false
+    },
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61269/path-of-exile-2-access-play-path-of-exile-2-with-a-screen-reader/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Latest release",
+      "url": "https://github.com/Ali-Bueno/poe2-access/releases/latest",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Support Ali Bueno on Ko-fi",
+      "url": "https://ko-fi.com/alibueno",
+      "requiresPayment": false
+    }
+  ]
+}
