@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "The accessibility mod is in active development. Play without the mod has also been reported.",
+    "description": "The accessibility mod is in active development. Play without the mod has also been reported. Audio description for the main opening and post-tutorial movies is in the mod's source code but not yet in a released download.",
     "accessVia": "mod",
     "tags": [
       "blind"

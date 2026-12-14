@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "My Singing Monsters Access adds keyboard navigation and speech for menus, buttons, dialogs, island objects and grid placement. It runs on Windows 10 or 11 and is tested with NVDA; Windows speech is available without a screen reader. The mod is experimental. Some screens lack labels, announcements can be wrong, and the game can crash. Incorrect button presses may spend diamonds or real money. The author also warns that using mods may lead to account penalties. Run the installer again after game updates.",
+    "description": "My Singing Monsters Access adds keyboard navigation and speech for menus, buttons, dialogs, island objects and grid placement. It runs on Windows 10 or 11 and is tested with NVDA; Windows speech is available without a screen reader. The mod is experimental. Some screens lack labels, announcements can be wrong, and the game can crash. Incorrect button presses may spend diamonds or real money. The author also warns that using mods may lead to account penalties. Run the installer again after game updates. Audio description is minimal: hatching and island-purchase celebrations are described, as are the Breeding Guide pictures and, on request, some monsters' appearance.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "my-singing-monsters-access"

@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible.",
+    "description": "Fully accessible. All chapter intro and outro cutscenes have audio description.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/Melatonin/Blind",

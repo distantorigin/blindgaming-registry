@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible.",
+    "description": "Fully accessible. The screen reader offers descriptions of settings and characters, though how complete they are has not been stated.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "native",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/Firebird/Blind"

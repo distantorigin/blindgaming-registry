@@ -15,11 +15,12 @@
     }
   ],
   "accessibility": {
-    "description": "Sally Face Access reads dialogue, menus, items and goals through a screen reader or the Windows voice, and describes rooms, cutscenes and pictures. A room scan gives the direction and distance of each object, and minigames and fights have audio cues. Puzzles and fights the mod can't make accessible can be skipped or autoplayed.",
+    "description": "Sally Face Access reads dialogue, menus, items and goals through a screen reader or the Windows voice, and describes rooms and pictures. Audio description covers cutscenes in all five episodes. A room scan gives the direction and distance of each object, and minigames and fights have audio cues. Puzzles and fights the mod can't make accessible can be skipped or autoplayed.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "sally-face-access"

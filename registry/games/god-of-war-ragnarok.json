@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "Partially accessible. Screen-reader support leaves much of the game unread, and some accessibility features are incomplete or do not work as expected. A linked guide describes workarounds for blind players. Audio description is available, though grammatical errors have been reported.",
+    "description": "Partially accessible. Screen-reader support leaves much of the game unread, and some accessibility features are incomplete or do not work as expected. A linked guide describes workarounds for blind players. Cinematic cutscenes have full audio description, but scripted action scenes do not; grammatical errors have been reported.",
     "accessVia": "native",
     "tags": [
       "audio-description",

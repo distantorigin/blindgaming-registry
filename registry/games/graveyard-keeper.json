@@ -21,11 +21,12 @@
     }
   ],
   "accessibility": {
-    "description": "The Graveyard Keeper Accessibility Mod adds screen-reader or Windows speech output and keyboard controls for menus and gameplay. Use the Windows Steam build or the separate 32-bit GOG bundle; GOG is tested less thoroughly. The opening intro subtitles and manual fishing are not accessible, but automatic fishing is available. The mod configuration manager is not accessible. Linux and macOS support is unverified.",
+    "description": "The Graveyard Keeper Accessibility Mod adds screen-reader or Windows speech output and keyboard controls for menus and gameplay. Use the Windows Steam build or the separate 32-bit GOG bundle; GOG is tested less thoroughly. The opening intro subtitles and manual fishing are not accessible, but automatic fishing is available. The mod configuration manager is not accessible. Linux and macOS support is unverified. Partial audio description covers the opening, storybook pictures and mimed cutscene moments, fully translated in English and German.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "graveyard-keeper-accessibility"

@@ -15,11 +15,12 @@
     }
   ],
   "accessibility": {
-    "description": "Fallout 3 Access speaks through Prism (NVDA, JAWS and other screen readers, with Windows voices as a fallback) and covers menus and character creation, the Pip-Boy, dialogue, barter, containers, keyboard-driven VATS with aim tones, terminals and the hacking minigame, lockpicking with audio cues, a status readout, the world map with fast travel, and the console. World navigation offers an object and quest-object scanner, audio beacons and auto-walk that routes through doors across cells, including the five DLCs. The opening film and Vault 101 prologue are audio described. The mod speaks English, Polish or Russian and requires patch 1.7.0.3. It is in progress: DLC support has been tested mostly offline, and auto-walk can get stuck on difficult terrain.",
+    "description": "Fallout 3 Access speaks through Prism (NVDA, JAWS and other screen readers, with Windows voices as a fallback) and covers menus and character creation, the Pip-Boy, dialogue, barter, containers, keyboard-driven VATS with aim tones, terminals and the hacking minigame, lockpicking with audio cues, a status readout, the world map with fast travel, and the console. World navigation offers an object and quest-object scanner, audio beacons and auto-walk that routes through doors across cells, including the five DLCs. Audio description is partial: the opening film, year cards and Vault 101 prologue are described, and in other scripted scenes the mod announces basic actions of nearby people, such as sitting down or drawing a weapon. The mod speaks English, Polish or Russian and requires patch 1.7.0.3. It is in progress: DLC support has been tested mostly offline, and auto-walk can get stuck on difficult terrain.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "fallout-3-access"

@@ -19,7 +19,7 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible, but the PS5 and PC versions have more features like audio description and higher quality TTS with support for all game languages.",
+    "description": "Fully accessible, but the PS5 and PC versions have more features like higher quality TTS with support for all game languages, and audio description. On PS5 and PC, pre-rendered cinematics have audio description, but most in-engine scenes, including the final one, and No Return mode are not described.",
     "tags": [
       "audio-description",
       "blind"

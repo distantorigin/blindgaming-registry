@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "The iOS version has native VoiceOver support for clan management, story choices, and exploration. An alternative exploration interface avoids manipulating the visual hex map, and contextual help explains the screens. This record covers the iOS build.",
+    "description": "The iOS version has native VoiceOver support for clan management, story choices, and exploration. An alternative exploration interface avoids manipulating the visual hex map, and contextual help explains the screens. This record covers the iOS build. Audio description is partial: VoiceOver reads descriptions of some scene artwork.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "native",
     "tags": [
+      "audio-description",
       "blind"
     ]
   },

@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "D2R Access speaks menus, character creation, towns, shops, dungeons, quest puzzles and act cinematics through NVDA, JAWS or the Windows voice. Spatial sounds convey walls, passages, loot, exits, chests, doors and monsters. A scanner lists nearby things by category, nearest first, a beacon can follow its target, and a route can be spoken to it. It plays with a controller or keyboard and speaks the game's thirteen languages. Testers have reported finishing the whole game, Act I to Act V. Windows 10 or 11 only. It needs D2RLoader, included in the package, and starts through its own launcher.",
+    "description": "D2R Access speaks menus, character creation, towns, shops, dungeons, quest puzzles and act cinematics through NVDA, JAWS or the Windows voice. Spatial sounds convey walls, passages, loot, exits, chests, doors and monsters. A scanner lists nearby things by category, nearest first, a beacon can follow its target, and a route can be spoken to it. It plays with a controller or keyboard and speaks the game's thirteen languages. Testers have reported finishing the whole game, Act I to Act V. Windows 10 or 11 only. It needs D2RLoader, included in the package, and starts through its own launcher. All seven act cinematics, in both the 2021 and classic versions, have audio description.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "d2r-access"

@@ -23,7 +23,7 @@
     }
   ],
   "accessibility": {
-    "description": "Partially accessible. Includes audio description and accessible gameplay, but no menu narration. On PC, the Stray Gods Access mod (alpha) adds screen reader support.",
+    "description": "Partially accessible. Includes accessible gameplay, but no menu narration. Audio description is partial, covering some on-screen action; most locations and much visual information are not described. On PC, the Stray Gods Access mod (alpha) adds screen reader support.",
     "tags": [
       "audio-description",
       "blind"

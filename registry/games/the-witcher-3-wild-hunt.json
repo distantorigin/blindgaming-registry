@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "The developer estimates about 80% playable, including expansions. Boats and some quest-specific interactions are not covered; test builds are currently paid Patreon access.",
+    "description": "The developer estimates about 80% playable, including expansions. Boats and some quest-specific interactions are not covered; test builds are currently paid Patreon access. The developer reports full audio description of the whole game in nine languages.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "witcher-access"

@@ -19,10 +19,11 @@
     }
   ],
   "accessibility": {
-    "description": "Mostly accessible.",
+    "description": "Mostly accessible. Audio description is partial, in English and Spanish: every room, major characters and monsters are described, along with selected silent story moments.",
     "coverage": "mostly",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "undertale-nvda-access"

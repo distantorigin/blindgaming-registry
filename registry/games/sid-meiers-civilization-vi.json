@@ -15,11 +15,12 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible.",
+    "description": "Fully accessible. Audio description is partial: on request the mod describes wonder movies, leaders' diplomacy scenes and great works.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "civ-vi-accessibility-integration"

@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "Arcana reads menus and game text aloud and adds navigation sounds, automatic walking and audio description. It supports English in the current full Steam release on Windows 10 or 11. The demo and older versions have reduced support, and name entry requires a keyboard. The mod is in alpha. Its author reports that most of the game is accessible, but nobody has completed a full playthrough with it. Late-game content and Episode Aigis have had limited testing.",
+    "description": "Arcana reads menus and game text aloud and adds navigation sounds and automatic walking. It supports English in the current full Steam release on Windows 10 or 11. The demo and older versions have reduced support, and name entry requires a keyboard. The mod is in alpha. Its author reports that most of the game is accessible, but nobody has completed a full playthrough with it. Late-game content and Episode Aigis have had limited testing. Full audio description covers animated movies and 3D story scenes, including Episode Aigis, though the recorded narrator for movies is English only.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",

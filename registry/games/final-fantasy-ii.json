@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Mostly accessible. See the linked mod documentation for details.",
+    "description": "Mostly accessible. See the linked mod documentation for details. The linked mod's successor, Final Fantasy Pixel Master Core Screen Reader, has audio description for some story scenes, but many automatic cues are missing or have not played in testing.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/FinalFantasyII/Blind",

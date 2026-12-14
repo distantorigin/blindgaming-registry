@@ -23,7 +23,7 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible with audio description.",
+    "description": "Fully accessible. Full audio description covers story cutscenes, Fatalities and Fatal Blows.",
     "accessVia": "native",
     "tags": [
       "audio-description",

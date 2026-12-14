@@ -15,11 +15,12 @@
     }
   ],
   "accessibility": {
-    "description": "The Longest Journey Access, a modified ScummVM build, makes the whole game playable with the keyboard and speaks subtitles, dialogue choices, hotspots, actions, inventory, menus, save slots, April's diary and the conversation log through NVDA, JAWS, System Access or Windows SAPI. Every clickable hotspot can be reached and filtered from the keyboard, locations, characters and objects have written descriptions, visual puzzles get spoken positions and hints, and all cutscenes have timed audio descriptions. The bonus Book of Secrets, including its concept art, is described too. Accessibility text covers all 13 of the game's languages, but the Steam edition itself is English only. It requires 64-bit Windows 10 or 11.",
+    "description": "The Longest Journey Access, a modified ScummVM build, makes the whole game playable with the keyboard and speaks subtitles, dialogue choices, hotspots, actions, inventory, menus, save slots, April's diary and the conversation log through NVDA, JAWS, System Access or Windows SAPI. Every clickable hotspot can be reached and filtered from the keyboard, locations, characters and objects have written descriptions, and visual puzzles get spoken positions and hints. All cutscenes have timed audio description. The bonus Book of Secrets, including its concept art, is described too. Accessibility text covers all 13 of the game's languages, but the Steam edition itself is English only. It requires 64-bit Windows 10 or 11.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "the-longest-journey-access"

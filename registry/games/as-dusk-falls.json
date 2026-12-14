@@ -23,7 +23,7 @@
     }
   ],
   "accessibility": {
-    "description": "Supports text-to-speech and audio description, except on PS4.",
+    "description": "Supports text-to-speech. Audio description covers key silent moments, character introductions and on-screen messages, though complete coverage has not been stated.",
     "accessVia": "native",
     "tags": [
       "audio-description",

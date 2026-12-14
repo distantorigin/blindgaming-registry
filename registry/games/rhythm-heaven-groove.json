@@ -11,9 +11,10 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible with audio description.",
+    "description": "Fully accessible. The Read and Describe setting gives partial audio description: it lightly describes on-screen action and omits many visual details.",
     "accessVia": "native",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/RhythmHeaven%E2%84%A2Groove/Blind"

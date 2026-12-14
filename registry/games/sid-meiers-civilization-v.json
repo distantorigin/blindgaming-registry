@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible. Requires the Brave New World expansion.",
+    "description": "Fully accessible. Requires the Brave New World expansion. Audio description is partial: the opening movie is described in seven languages, and on request the mod reads AI-generated descriptions of leader scenes, great works, wonder screens and the end-of-game screen.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "civ-v-access"

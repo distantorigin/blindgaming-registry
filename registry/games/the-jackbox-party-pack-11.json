@@ -31,11 +31,12 @@
     }
   ],
   "accessibility": {
-    "description": "The player web controllers support screen readers in selected games. Jackbox lists Suspectives as compatible; Hear Say has accessibility settings and received video alt text improvements. Doominate and Legends of Trivia have qualifications, including image questions needing description, and Cookie Haus is an inaccessible drawing game. Host menus and setup are not established as independently accessible, so sighted hosting may be needed. This is not full coverage of all five games.",
+    "description": "The player web controllers support screen readers in selected games. Jackbox lists Suspectives as compatible; Hear Say has accessibility settings and received video alt text improvements. Doominate and Legends of Trivia have qualifications, including image questions needing description, and Cookie Haus is an inaccessible drawing game. Host menus and setup are not established as independently accessible, so sighted hosting may be needed. This is not full coverage of all five games. Audio description is minimal: only Hear Say videos are described, as alt text.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "native",
     "tags": [
+      "audio-description",
       "blind"
     ]
   },

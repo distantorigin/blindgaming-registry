@@ -11,9 +11,10 @@
     }
   ],
   "accessibility": {
-    "description": "An accessibility mod has been announced on AudioGames.net. Accessibility coverage has not yet been assessed.",
+    "description": "The linked mod reads menus. A recorded narrator gives full audio description of story cutscenes, tower endings, fatal blows and fatalities, but not brutalities, intros or victory poses.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "mortal-kombat-11-accessibility-mod"

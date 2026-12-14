@@ -19,6 +19,7 @@
     }
   ],
   "accessibility": {
+    "description": "Partial audio description, in English only, covers main cinematics and some other scenes, but not gameplay.",
     "tags": [
       "audio-description"
     ]

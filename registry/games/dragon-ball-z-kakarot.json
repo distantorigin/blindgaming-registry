@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Accessibility support is in active development.",
+    "description": "Accessibility support is in active development. Audio description is partial: it covers the opening, much of the Saiyan saga and a number of Frieza saga movies, but about 16 in-engine Saiyan saga cutscenes are not described.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "dbz-kakarot-access"

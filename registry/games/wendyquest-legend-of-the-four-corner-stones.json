@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "Wendy Quest Screen Reader reads menus, dialogue, items, shops and battles through NVDA, with destination browsing, directions, optional autowalk and spatial sound cues for getting around. Optional helpers cover battle timing and some puzzles. It needs the English Steam version and NVDA in focus mode. Some scenes and routes are still unconfirmed, and autowalk occasionally loses game input.",
+    "description": "Wendy Quest Screen Reader reads menus, dialogue, items, shops and battles through NVDA, with destination browsing, directions, optional autowalk and spatial sound cues for getting around. Optional helpers cover battle timing and some puzzles. It needs the English Steam version and NVDA in focus mode. Some scenes and routes are still unconfirmed, and autowalk occasionally loses game input. Optional audio description of many cutscenes and scripted actions is available in English, using a recorded voice or NVDA. Complete coverage has not been confirmed.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "wendy-quest-screen-reader"

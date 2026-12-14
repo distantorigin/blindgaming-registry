@@ -19,9 +19,10 @@
     }
   ],
   "accessibility": {
-    "description": "Accessibility support is in active development.",
+    "description": "Accessibility support is in active development. Partial audio description, in English and Spanish, covers short scenes such as the intro, run start and end, and boss moments.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/MonsterTrain/Blind",

@@ -15,6 +15,7 @@
     }
   ],
   "accessibility": {
+    "description": "With screen narration on, Story Mode levels have full audio description in English.",
     "accessVia": "native",
     "tags": [
       "audio-description",

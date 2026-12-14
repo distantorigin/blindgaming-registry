@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "Broad menu, tutorial, store, customization, guild, and reward reading; the control-remapping grid and some tutorial popups remain incomplete or inconsistent.",
+    "description": "Broad menu, tutorial, store, customization, guild, and reward reading; the control-remapping grid and some tutorial popups remain incomplete or inconsistent. A recorded narrator describes the story cutscenes, character endings and super moves. Intros, victory poses, some premier-skin super moves and the fights are not described.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "injustice-2-access-kit"

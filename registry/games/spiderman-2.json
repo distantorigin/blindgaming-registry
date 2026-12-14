@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "Mostly accessible, with audio description. Brief sighted assistance is required at certain points.",
+    "description": "Mostly accessible. Brief sighted assistance is required at certain points. Full audio description covers cinematics and quick-time events.",
     "accessVia": "native",
     "tags": [
       "audio-description",

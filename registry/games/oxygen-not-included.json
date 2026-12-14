@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible.",
+    "description": "Fully accessible. The mod gives full audio description of the in-game videos, including tutorials.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/OxygenNotIncluded/Blind",

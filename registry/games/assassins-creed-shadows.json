@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "Has many accessibility features, but not fully accessible for blind gamers.",
+    "description": "Has many accessibility features, but not fully accessible for blind gamers. Partial audio description covers cinematics, in English only.",
     "tags": [
       "audio-description"
     ]

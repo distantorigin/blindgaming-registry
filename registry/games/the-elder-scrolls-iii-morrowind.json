@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Mostly accessible with Project Hortator, an OpenMW fork focused on blind and visually impaired players.",
+    "description": "Mostly accessible with Project Hortator, an OpenMW fork focused on blind and visually impaired players. Partial audio description, in English, covers the opening movie and both Bloodmoon ending movies.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "project-hortator"

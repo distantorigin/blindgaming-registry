@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "Castle Crashers Access adds speech for menus, character selection, the world map, shops, equipment, and level results. Enemy radar, boss health and attack announcements, terrain sounds, and a walking guide assist navigation and combat. It supports the Steam version on Windows, keyboard and controller input, and screen readers through Prism, with Windows speech as a fallback. This is a test build: the author reports playing through the Cyclops' Fortress, with later levels not yet checked.",
+    "description": "Castle Crashers Access adds speech for menus, character selection, the world map, shops, equipment, and level results. Enemy radar, boss health and attack announcements, terrain sounds, and a walking guide assist navigation and combat. It supports the Steam version on Windows, keyboard and controller input, and screen readers through Prism, with Windows speech as a fallback. This is a test build: the author reports playing through the Cyclops' Fortress, with later levels not yet checked. Audio description is partial, with short descriptions for some cutscenes.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "castle-crashers-access"

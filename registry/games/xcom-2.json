@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Accessibility support via the linked mod is a work in progress and under active development; coverage has not been established.",
+    "description": "Accessibility support via the linked mod is a work in progress and under active development; coverage has not been established. Partial audio description, in English, covers twelve early-campaign story movies. War of the Chosen is required.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "x2access"

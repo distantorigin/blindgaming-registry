@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "This iOS interactive horror story supports VoiceOver navigation and provides descriptions of its illustrations. AppleVis documents pronunciation options for character and place names, accessible page navigation and an optional sound cue replacing repeated descriptive prefixes. Requires iOS 26 or later.",
+    "description": "This iOS interactive horror story supports VoiceOver navigation. VoiceOver provides full audio description of the story's illustrations. AppleVis documents pronunciation options for character and place names, accessible page navigation and an optional sound cue replacing repeated descriptive prefixes. Requires iOS 26 or later.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "native",
     "tags": [
+      "audio-description",
       "blind"
     ]
   },

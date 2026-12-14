@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Accessibility support via the linked mod is a work in progress and under active development; coverage has not been established.",
+    "description": "Accessibility support via the linked mod is a work in progress and under active development; coverage has not been established. The mod describes pictures, scenery and many story events, including the endings, though how complete this is has not been stated.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "bdc-access"

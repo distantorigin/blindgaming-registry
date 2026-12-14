@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "FFC Access reads the book shelf, menus and book sections through NVDA, JAWS or SAPI, with navigation by sentence, paragraph, word or letter. It announces choices, dice rolls, combat, Stamina changes, stats, inventory and trading, and lets you navigate maps by compass direction and distance. The free Bloodbones book has been tested; other books have not, and picture descriptions exist only for The Warlock of Firetop Mountain.",
+    "description": "FFC Access reads the book shelf, menus and book sections through NVDA, JAWS or SAPI, with navigation by sentence, paragraph, word or letter. It announces choices, dice rolls, combat, Stamina changes, stats, inventory and trading, and lets you navigate maps by compass direction and distance. The free Bloodbones book has been tested; other books have not. Audio description is minimal: book illustrations are described only in The Warlock of Firetop Mountain, plus the selectable character portraits.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "ffc-access"

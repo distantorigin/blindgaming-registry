@@ -19,11 +19,12 @@
     }
   ],
   "accessibility": {
-    "description": "The Eliza Access mod reads dialogue, menus, the phone and its apps, Eliza therapy sessions, the minigames including solitaire, and end screens through a screen reader or Windows speech, with braille output. It describes the backgrounds and characters in each scene and announces location changes and character arrivals. It can be played with a keyboard or a controller, and the mod is translated into all of the game's languages. The installer is made for the Windows Steam version.",
+    "description": "The Eliza Access mod reads dialogue, menus, the phone and its apps, Eliza therapy sessions, the minigames including solitaire, and end screens through a screen reader or Windows speech, with braille output. Full audio description covers the backgrounds and characters in each scene, and the mod announces location changes and character arrivals. It can be played with a keyboard or a controller, and the mod is translated into all of the game's languages. The installer is made for the Windows Steam version.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "eliza-access"

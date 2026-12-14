@@ -15,9 +15,10 @@
     }
   ],
   "accessibility": {
-    "description": "Accessibility support is in active development.",
+    "description": "Accessibility support is in active development. Audio description is partial: every anime cutscene is described in English, but in-engine scenes are not.",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/Persona4Golden/Blind",

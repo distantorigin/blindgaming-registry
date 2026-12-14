@@ -15,11 +15,12 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible.",
+    "description": "Fully accessible. All ten photographs and the ending have audio description.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "iron-lung-accessibility-mod"

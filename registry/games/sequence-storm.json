@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible.",
+    "description": "Fully accessible. With text-to-speech on, Story Mode cutscenes have spoken visual descriptions.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "native",

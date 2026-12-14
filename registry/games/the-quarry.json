@@ -11,11 +11,12 @@
     }
   ],
   "accessibility": {
-    "description": "The Quarry Access adds screen-reader speech and audio cues on Windows for menus, settings, the pause menu with clues, evidence, tarot cards and paths, subtitles, scene captions, choices, quick-time events, button mashing, Don't Breathe, exploration with a sound beacon and automatic walking, aiming in fights, and looking around with the phone camera and binoculars. It also covers notes, letters, tarot card visions, epilogue fates, couch co-op, Movie Mode and Wolf Pack screens. It works with NVDA, JAWS, Narrator, SAPI and braille, supports keyboard and gamepad, and speaks in the game's language. The game's own accessibility settings can ease timing and mash mechanics.",
+    "description": "The Quarry Access adds screen-reader speech and audio cues on Windows for menus, settings, the pause menu with clues, evidence, tarot cards and paths, subtitles, scene captions, choices, quick-time events, button mashing, Don't Breathe, exploration with a sound beacon and automatic walking, aiming in fights, and looking around with the phone camera and binoculars. It also covers notes, letters, tarot card visions, epilogue fates, couch co-op, Movie Mode and Wolf Pack screens. It works with NVDA, JAWS, Narrator, SAPI and braille, supports keyboard and gamepad, and speaks in the game's language. The game's own accessibility settings can ease timing and mash mechanics. Audio description is minimal: only the tarot card visions are described, not the story cutscenes.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "primaryModId": "the-quarry-access"

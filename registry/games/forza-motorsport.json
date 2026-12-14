@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible, with audio description. Learning the controls and audio cues takes practice.",
+    "description": "Fully accessible. Learning the controls and audio cues takes practice. In-game cinematics have audio description, though descriptions elsewhere are less consistent.",
     "coverage": "full",
     "confidence": "verified",
     "accessVia": "native",

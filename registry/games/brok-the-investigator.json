@@ -39,7 +39,7 @@
     }
   ],
   "accessibility": {
-    "description": "Built-in narration, descriptions of characters and scenes, adapted puzzles and positional combat audio support blind play, including on iOS and Android. Puzzles and fights can be skipped, and spoken instructions can be repeated. The mobile download includes the first chapter; the full adventure requires an in-app unlock.",
+    "description": "Adapted puzzles and positional combat audio support blind play, including on iOS and Android. Puzzles and fights can be skipped, and spoken instructions can be repeated. The mobile download includes the first chapter; the full adventure requires an in-app unlock. Built-in narration gives full descriptions of characters, locations and scenes. Accessibility speech is in English, with a clipboard option for other languages on Windows.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "native",

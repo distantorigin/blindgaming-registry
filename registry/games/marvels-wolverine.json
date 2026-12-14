@@ -11,9 +11,10 @@
     }
   ],
   "accessibility": {
-    "description": "Accessibility details are not yet documented in this record.",
+    "description": "Full audio description covers cinematics and some other moments.",
     "accessVia": "native",
     "tags": [
+      "audio-description",
       "blind"
     ],
     "wikiRatingUrl": "https://accessiblegaming.wiki/AccessibilityRating/Marvel%27sWolverine/Blind"

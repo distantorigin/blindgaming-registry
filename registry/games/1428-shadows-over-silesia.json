@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "Fully accessible with audio description.",
+    "description": "Fully accessible. Audio description is partial: most important locations have descriptions read aloud, but descriptions of cutscene visuals are not documented.",
     "accessVia": "native",
     "tags": [
       "audio-description",
