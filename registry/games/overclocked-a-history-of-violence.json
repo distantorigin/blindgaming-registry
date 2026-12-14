@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "overclocked-a-history-of-violence",
+  "status": "active",
+  "name": "Overclocked: A History of Violence",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/339850/Overclocked_A_History_of_Violence/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/overclocked_a_history_of_violence"
+    }
+  ],
+  "accessibility": {
+    "description": "Overclocked Access makes the whole game playable with the keyboard and a screen reader, including its puzzles. It adds audio description of videos and wordless scenes, plus descriptions of camera views and characters.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "overclocked-access"
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61296/overclocked-a-history-of-violence-access/"
+    }
+  ],
+  "releaseYear": "2007"
+}

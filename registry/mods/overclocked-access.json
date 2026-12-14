@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "overclocked-access",
+  "status": "active",
+  "gameIds": [
+    "overclocked-a-history-of-violence"
+  ],
+  "name": "Overclocked Access",
+  "homeUrl": "https://github.com/Lirin111/OverclockedAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Lirin111/OverclockedAccess"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61296/overclocked-a-history-of-violence-access/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/Lirin111/OverclockedAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}
