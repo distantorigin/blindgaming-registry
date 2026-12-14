@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "lenguard",
-  "status": "active",
+  "status": "archived",
   "name": "Lenguard",
   "stores": [
     {
@@ -10,6 +10,11 @@
       "url": "https://apps.apple.com/us/app/lenguard/id6747782520"
     }
   ],
+  "reservedStores": {
+    "appstore": [
+      "id6747782520"
+    ]
+  },
   "accessibility": {
     "description": "This iOS interactive horror story supports VoiceOver navigation. VoiceOver provides full audio description of the story's illustrations. AppleVis documents pronunciation options for character and place names, accessible page navigation and an optional sound cue replacing repeated descriptive prefixes. Requires iOS 26 or later.",
     "coverage": "full",
@@ -25,5 +30,7 @@
       "name": "AppleVis: Lenguard accessibility report",
       "url": "https://www.applevis.com/apps/ios/books/lenguard"
     }
-  ]
+  ],
+  "archivedAt": "2026-12-13",
+  "archiveReason": "Removed from the App Store"
 }

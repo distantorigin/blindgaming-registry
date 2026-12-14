@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "According to its author, Resident Access HD lets blind players complete the Steam HD remaster as Jill or Chris. It reads menus, subtitles, inventory, files and puzzles aloud. Room object lists, automatic navigation, directional audio beacons and aiming cues help with exploration and combat. The mod requires Windows 10 or 11 and an Xbox-compatible controller. Speech comes from a supported screen reader or Windows voices. A recorded voice gives full audio description of the videos and cutscenes.",
+    "description": "According to its author, Resident Access HD lets blind players complete the Steam HD remaster as Jill or Chris. It reads menus, subtitles, inventory, files and puzzles aloud. Room object lists, automatic navigation, directional audio beacons and aiming cues help with exploration and combat. The mod requires Windows 10 or 11 and works with an Xbox or PlayStation controller or the keyboard. Speech comes from a supported screen reader or Windows voices. A recorded voice gives full audio description of the videos and cutscenes.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",

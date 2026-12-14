@@ -5,12 +5,12 @@
   "gameIds": [
     "final-fantasy-ii"
   ],
-  "name": "FF2 Screen Reader",
-  "framework": "MelonLoader (C#)",
-  "homeUrl": "https://github.com/bladestorm360/FF2-Screen-Reader",
+  "name": "Final Fantasy Pixel Master Core Screen Reader",
+  "framework": "Native C++ mod",
+  "homeUrl": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
   "releaseSource": {
     "kind": "github",
-    "repositoryUrl": "https://github.com/bladestorm360/FF2-Screen-Reader"
+    "repositoryUrl": "https://github.com/bladestorm360/FFPRCore-Screen-Reader"
   },
   "links": []
 }
