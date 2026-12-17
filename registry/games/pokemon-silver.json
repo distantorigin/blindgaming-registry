@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-silver",
+  "status": "active",
+  "name": "Pokémon Silver",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "game-boy-color",
+      "projectId": "vba-rerecording",
+      "modIds": [
+        "pokemon-access"
+      ]
+    },
+    {
+      "method": "port",
+      "system": "game-boy-color",
+      "projectId": "gen1recomp",
+      "modIds": [
+        "pocket-accessibility"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Pokémon Access, a set of Lua scripts for the VBA-ReRecording emulator on Windows, reads the text on screen, the map name, your position and the health of both Pokémon in a battle. It lists what's on the map and finds a path to whatever you pick, using HMs if you want. Pokémon Access works with the English, French, Italian and Spanish releases. Pocket Accessibility, built on the Gen1Recomp port for Windows, Android and iPhone, speaks menus, dialogue, battles and the Pokémon screens through your screen reader. It can give directions to anything on the map or walk you there, and it solves boulder and switch puzzles on the way. The port only accepts the US English game. The port's developer has finished Crystal but hasn't played through Silver yet; Silver uses mostly the same code. Gen1Recomp's own Gen 2 support is still under construction, and Pocket Accessibility is at an early stage, so expect bugs.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "pokemon-access"
+  },
+  "resources": [
+    {
+      "name": "Gold and Silver shop lists on the Accessible Gaming Wiki",
+      "url": "https://accessiblegaming.wiki/index.php/Pokemon/GoldSilver"
+    },
+    {
+      "name": "Pokémon Access discussion on AudioGames.net",
+      "url": "https://forum.audiogames.net/topic/37774/pokemon-access/"
+    },
+    {
+      "name": "Pocket Accessibility discussion on AudioGames.net",
+      "url": "https://forum.audiogames.net/topic/60908/"
+    }
+  ],
+  "releaseYear": "2000"
+}

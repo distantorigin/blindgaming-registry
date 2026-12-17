@@ -4,7 +4,13 @@
   "status": "active",
   "gameIds": [
     "pokemon-blue",
+    "pokemon-crystal",
+    "pokemon-emerald",
+    "pokemon-firered",
+    "pokemon-gold",
+    "pokemon-leafgreen",
     "pokemon-red",
+    "pokemon-silver",
     "pokemon-yellow"
   ],
   "name": "Pokémon Access",

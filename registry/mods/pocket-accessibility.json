@@ -4,7 +4,15 @@
   "status": "active",
   "gameIds": [
     "pokemon-blue",
+    "pokemon-crystal",
+    "pokemon-emerald",
+    "pokemon-firered",
+    "pokemon-gold",
+    "pokemon-leafgreen",
     "pokemon-red",
+    "pokemon-ruby",
+    "pokemon-sapphire",
+    "pokemon-silver",
     "pokemon-yellow"
   ],
   "name": "Pocket Accessibility",
