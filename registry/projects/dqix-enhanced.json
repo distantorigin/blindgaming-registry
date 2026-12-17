@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "dqix-enhanced",
+  "status": "active",
+  "name": "DQIX Enhanced",
+  "kind": "port",
+  "homeUrl": "https://github.com/sackchief/dqix-enhanced"
+}

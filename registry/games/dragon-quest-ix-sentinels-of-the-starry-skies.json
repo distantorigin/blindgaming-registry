@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-quest-ix-sentinels-of-the-starry-skies",
+  "status": "active",
+  "name": "Dragon Quest IX: Sentinels of the Starry Skies",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "port",
+      "system": "ds",
+      "projectId": "dqix-enhanced",
+      "modIds": [
+        "dragon-quest-9-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Dragon Quest 9 Access adds screen reader support to the DQIX Enhanced PC port, which you build on your computer from your own US or European DS ROM. It speaks menus, dialogue with the speaker's name, shops, battles and status screens. It lists nearby people, monsters, items, doors and exits, and can walk you to any of them, with a 3D audio beacon, a story guide and walkthroughs for some dungeons. It runs on Windows with a keyboard or an Xbox controller. Whenever you update DQIX Enhanced, you have to run the mod's installer again.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "dragon-quest-9-access"
+  },
+  "releaseYear": "2010"
+}
