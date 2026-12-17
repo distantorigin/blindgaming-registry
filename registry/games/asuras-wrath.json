@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "asuras-wrath",
+  "status": "active",
+  "name": "Asura's Wrath",
+  "stores": [
+    {
+      "store": "xbox",
+      "primary": true,
+      "url": "https://www.xbox.com/en-US/games/store/asuras-wrath/BPN103KDBX2H",
+      "playAccess": "original-only"
+    }
+  ],
+  "playMethods": [
+    {
+      "method": "port",
+      "system": "xbox-360",
+      "projectId": "asuras-wrath-pc",
+      "modIds": [
+        "blind-rage"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Blind Rage is a mod for the Asura's Wrath PC version, which installs the game from your own Xbox 360 disc image. It sets the game up from a spoken console window, reads menus, subtitles and tutorials, and reads every quick-time event, with a count-in of beeps for the timed ones. It warns you when your health is low or Burst is ready, and stereo and pitch beacons guide your aim in the shooting sections and lead you to enemies and through the walking parts. A controller is recommended, because keyboard support isn't finished. The mod only works with certain builds of the port, so the port's own updater can break it.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "blind-rage"
+  },
+  "releaseYear": "2012"
+}

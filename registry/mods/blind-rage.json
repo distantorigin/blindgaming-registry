@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "blind-rage",
+  "status": "active",
+  "gameIds": [
+    "asuras-wrath"
+  ],
+  "name": "Blind Rage",
+  "framework": "Mod for the Asura's Wrath PC version",
+  "homeUrl": "https://github.com/Shadowcat42/blind-rage",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Shadowcat42/blind-rage"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Shadowcat42/blind-rage/releases",
+      "requiresPayment": false
+    }
+  ]
+}
