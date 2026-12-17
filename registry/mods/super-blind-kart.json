@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "super-blind-kart",
+  "status": "active",
+  "gameIds": [
+    "mario-kart-64"
+  ],
+  "name": "Super Blind Kart",
+  "framework": "Fork of the SpaghettiKart port",
+  "homeUrl": "https://github.com/Ali-Bueno/SpaghettiKart",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Ali-Bueno/SpaghettiKart"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Ali-Bueno/SpaghettiKart/releases",
+      "requiresPayment": false
+    }
+  ]
+}

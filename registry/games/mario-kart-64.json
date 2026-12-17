@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mario-kart-64",
+  "status": "active",
+  "name": "Mario Kart 64",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "port",
+      "system": "n64",
+      "projectId": "spaghettikart",
+      "modIds": [
+        "super-blind-kart"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Super Blind Kart is an accessible fork of the SpaghettiKart PC port. It takes the game's data from your own US Mario Kart 64 ROM. Your screen reader reads the menus. While racing, your engine sound pans to keep you on the racing line, beeps mark each corner, and sounds warn you at the track edge, off the road and before you hit traffic, trains or rocks. A blip points you toward the nearest item box. Your lap, item, position, Grand Prix standings and Time Trial times are announced. Battle mode has no guidance, and the fork hasn't been updated since June 2026.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "super-blind-kart"
+  },
+  "releaseYear": "1997"
+}

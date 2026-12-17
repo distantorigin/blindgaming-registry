@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "spaghettikart",
+  "status": "active",
+  "name": "SpaghettiKart",
+  "kind": "port",
+  "homeUrl": "https://github.com/HarbourMasters/SpaghettiKart"
+}
