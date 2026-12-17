@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "soulcalibur-ii-recomp",
+  "status": "active",
+  "name": "Soulcalibur II Recomp",
+  "kind": "port",
+  "homeUrl": "https://github.com/tmcleroy/soulcalibur2-recomp"
+}

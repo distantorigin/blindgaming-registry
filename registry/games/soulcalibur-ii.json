@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "soulcalibur-ii",
+  "status": "active",
+  "name": "Soulcalibur II",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "port",
+      "system": "xbox",
+      "projectId": "soulcalibur-ii-recomp",
+      "modIds": [
+        "soulcalibur-ii-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Soulcalibur Access is a mod for Soulcalibur II Recomp, a PC recompilation that runs from your own US or European Xbox disc image. The mod downloads and sets up the recompilation for you. It reads every menu, missions and shops, and the fighter and weapon descriptions. In fights, a beacon tracks your opponent's side and distance, sounds mark the ring edge and walls, and beeps tell you the height and direction of your opponent's attacks. It also reads the online lobby and chat. The stage icons on Weapon Master maps aren't read.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "soulcalibur-ii-access"
+  },
+  "releaseYear": "2003"
+}

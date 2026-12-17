@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "soulcalibur-ii-access",
+  "status": "active",
+  "gameIds": [
+    "soulcalibur-ii"
+  ],
+  "name": "Soulcalibur Access",
+  "framework": "Mod for Soulcalibur II Recomp",
+  "homeUrl": "https://github.com/BlindChallengerX/SoulcaliburIIAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/BlindChallengerX/SoulcaliburIIAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}
