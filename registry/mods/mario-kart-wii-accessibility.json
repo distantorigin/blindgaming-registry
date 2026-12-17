@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mario-kart-wii-accessibility",
+  "status": "active",
+  "gameIds": [
+    "mario-kart-wii"
+  ],
+  "name": "Mario Kart Wii Accessibility",
+  "framework": "Fork of the WiiCompiled recompilation",
+  "homeUrl": "https://github.com/Ali-Bueno/Wiicompiled/tree/accessibility",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Ali-Bueno/Wiicompiled"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Ali-Bueno/Wiicompiled/releases",
+      "requiresPayment": false
+    }
+  ]
+}

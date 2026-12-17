@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "wiicompiled",
+  "status": "active",
+  "name": "WiiCompiled",
+  "kind": "port",
+  "homeUrl": "https://github.com/patchzyy/Wiicompiled"
+}

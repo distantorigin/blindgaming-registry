@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mario-kart-wii",
+  "status": "active",
+  "name": "Mario Kart Wii",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "port",
+      "system": "wii",
+      "projectId": "wiicompiled",
+      "modIds": [
+        "mario-kart-wii-accessibility"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Mario Kart Wii Accessibility is a version of the WiiCompiled PC recompilation that you build on your computer from your own disc image. Only the European disc works. It reads every menu, including character and kart stats. While racing, the engine sound leans to the side you need to steer away from, corners come with drift and brake cues, and beacons point to item boxes and ramps. Your item, lap and position are announced. You need a controller, because steering doesn't work from the keyboard, and split-screen only follows player one. The build needs about 21 GB free and takes anywhere from 20 minutes to well over an hour.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "mario-kart-wii-accessibility"
+  },
+  "releaseYear": "2008"
+}
