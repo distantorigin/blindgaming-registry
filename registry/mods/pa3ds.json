@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "pa3ds",
+  "status": "active",
+  "gameIds": [
+    "pokemon-alpha-sapphire",
+    "pokemon-moon",
+    "pokemon-omega-ruby",
+    "pokemon-sun",
+    "pokemon-ultra-moon",
+    "pokemon-ultra-sun",
+    "pokemon-x",
+    "pokemon-y"
+  ],
+  "name": "PA3DS",
+  "framework": "Companion app for Azahar",
+  "homeUrl": "https://github.com/pa3ds/rust-pokemon-access-3ds",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/pa3ds/rust-pokemon-access-3ds"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "Bug reports",
+      "url": "https://github.com/pa3ds/rust-pokemon-access-3ds/issues",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/pa3ds/rust-pokemon-access-3ds/releases",
+      "requiresPayment": false
+    }
+  ]
+}

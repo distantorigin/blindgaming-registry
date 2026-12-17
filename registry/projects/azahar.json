@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "azahar",
+  "status": "active",
+  "name": "Azahar",
+  "kind": "emulator",
+  "homeUrl": "https://azahar-emu.org/"
+}

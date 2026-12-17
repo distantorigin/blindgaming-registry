@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-x",
+  "status": "active",
+  "name": "Pokémon X",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "emulator",
+      "system": "3ds",
+      "projectId": "azahar",
+      "modIds": [
+        "pa3ds"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "PA3DS is a Windows app that runs beside the Azahar emulator, version 2127.0 or later. It speaks through your screen reader, or through the Windows voice when none is running. It reads dialogue, menus, battles, your party, the Bag, the PC Box and the Pokédex, and it lists the doors, people and items on the map with directions and a path to each. You can press the touch-screen buttons from the keyboard. Support is nearly as full as in Omega Ruby and Alpha Sapphire, but some screens are still silent, and Super Training and the Player Search System are only partly read. PA3DS is still pre-alpha, so expect bugs. Use a dump of your own game. An encrypted dump still plays, but places and the people on the map go unnamed.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "pa3ds"
+  },
+  "resources": [
+    {
+      "name": "PA3DS keys and map navigation",
+      "url": "https://github.com/pa3ds/rust-pokemon-access-3ds/blob/main/manual/keys.md"
+    },
+    {
+      "name": "PA3DS known issues",
+      "url": "https://github.com/pa3ds/rust-pokemon-access-3ds/blob/main/manual/known-issues.md"
+    }
+  ],
+  "releaseYear": "2013"
+}
