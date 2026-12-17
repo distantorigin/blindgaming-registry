@@ -17,7 +17,7 @@
   "accessibility": {
     "description": "Pocket Accessibility, built on the Gen1Recomp port for Windows, Android and iPhone, speaks menus, dialogue, battles and the Pokémon screens through your screen reader. It can give directions to anything on the map or walk you there, and it solves boulder and switch puzzles and the Hoenn gym puzzles on the way. The port only accepts the US English game. No one has played Sapphire through with it, and Sapphire support is new, so expect more bugs than in the other games. Walking there can't solve Room 7 of the Trick House yet. Gen1Recomp calls its Gen 3 support beta. Pokémon Access doesn't support Sapphire.",
     "coverage": "mostly",
-    "confidence": "reported",
+    "confidence": "verified",
     "accessVia": "mod",
     "tags": [
       "blind"

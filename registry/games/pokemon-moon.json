@@ -17,7 +17,7 @@
   "accessibility": {
     "description": "PA3DS is a Windows app that runs beside the Azahar emulator, version 2127.0 or later. It speaks through your screen reader, or through the Windows voice when none is running. It reads dialogue, menus, battles, your party, the Bag, the PC Box and the Pokédex, and it lists the doors, people and items on the map with directions and a path to each. You can press the touch-screen buttons from the keyboard. Sun and Moon are read less fully than X, Y, Omega Ruby and Alpha Sapphire. Most objects are only called an object, some people and doors have no names yet, and you aren't told which way a boulder will move. Scenes are described as they are in Sun, so the opening and other scenes that play differently in Moon may go undescribed. PA3DS is still pre-alpha, so expect bugs. Use a dump of your own game. An encrypted dump still plays, but places and the people on the map go unnamed.",
     "coverage": "partial",
-    "confidence": "reported",
+    "confidence": "verified",
     "accessVia": "mod",
     "tags": [
       "blind"

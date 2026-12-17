@@ -25,7 +25,7 @@
   "accessibility": {
     "description": "Pokémon Access, a set of Lua scripts for the VBA-ReRecording emulator on Windows, reads the text on screen, the map name, your position and the health of both Pokémon in a battle. It lists what's on the map and finds a path to whatever you pick, using HMs if you want. Pokémon Access works with the English, French, Italian, Spanish and Brazilian Portuguese releases. Pocket Accessibility, built on the Gen1Recomp port for Windows, Android and iPhone, speaks menus, dialogue, battles and the Pokémon screens through your screen reader. It can give directions to anything on the map or walk you there, and it solves boulder and switch puzzles on the way. The port only accepts the US English game. The port's developer has played Crystal through the Elite Four. Gen1Recomp's own Gen 2 support is still under construction, and Pocket Accessibility is at an early stage, so expect bugs.",
     "coverage": "mostly",
-    "confidence": "reported",
+    "confidence": "verified",
     "accessVia": "mod",
     "tags": [
       "blind"

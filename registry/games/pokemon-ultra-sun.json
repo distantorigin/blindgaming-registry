@@ -17,7 +17,7 @@
   "accessibility": {
     "description": "PA3DS is a Windows app that runs beside the Azahar emulator, version 2127.0 or later. It speaks through your screen reader, or through the Windows voice when none is running. It reads dialogue, menus, battles, your party, the Bag, the PC Box and the Pokédex, and it lists the doors, people and items on the map with directions and a path to each. Ultra Sun uses the Sun and Moon support and has only been tested up to the first Pokémon Center. Rotom's questions on the field can't be answered yet, because only the touch screen answers them. PA3DS is still pre-alpha, so expect bugs. Use a dump of your own game. An encrypted dump still plays, but places and the people on the map go unnamed.",
     "coverage": "partial",
-    "confidence": "reported",
+    "confidence": "verified",
     "accessVia": "mod",
     "tags": [
       "blind"

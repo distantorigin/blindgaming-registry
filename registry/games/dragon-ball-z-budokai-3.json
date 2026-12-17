@@ -17,7 +17,7 @@
   "accessibility": {
     "description": "Budokai Access is a mod for NovaPowers' PC port of Budokai 3, which runs from your own US Xbox 360 HD Collection disc image. It reads menus, character and stage select, story and tutorial text, and fight messages. In fights, a hum from your opponent's side gets louder as they get closer, with chirps when they're above or below you. In Dragon Universe, a guide beep and spoken markers help you fly to places. You can play on the keyboard. The Dragon Radar and the map screen aren't read yet, and speech is English only. The mod is tested with an older version of the port, which one of its downloads includes.",
     "coverage": "mostly",
-    "confidence": "reported",
+    "confidence": "verified",
     "accessVia": "mod",
     "tags": [
       "blind"

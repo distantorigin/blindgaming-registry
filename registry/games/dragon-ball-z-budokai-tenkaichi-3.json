@@ -14,7 +14,7 @@
   "accessibility": {
     "description": "Tenkaichi3Decomp is a PC port that runs from your own US PlayStation 2 disc image, and it has screen reader support built in. It speaks the menus, character, team and stage select, the story mode lists, the shop and the settings. In fights, keys read each fighter's gauges, and a sound plays when a transformation or Ultimate Blast is ready. Nothing tells you where your opponent is, so fights are hard to follow. For speech, you need to download a separate file, prism.dll, from the Prism speech library and put it in the game's folder.",
     "coverage": "partial",
-    "confidence": "reported",
+    "confidence": "verified",
     "accessVia": "native",
     "tags": [
       "blind"
