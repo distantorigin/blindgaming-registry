@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "budokai-access",
+  "status": "active",
+  "gameIds": [
+    "dragon-ball-z-budokai",
+    "dragon-ball-z-budokai-3"
+  ],
+  "name": "Budokai Access",
+  "framework": "Mod for the Budokai HD Collection PC ports",
+  "homeUrl": "https://github.com/BlindChallengerX/BudokaiAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/BlindChallengerX/BudokaiAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/BlindChallengerX/BudokaiAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}

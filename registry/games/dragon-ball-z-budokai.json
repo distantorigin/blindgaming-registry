@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-ball-z-budokai",
+  "status": "active",
+  "name": "Dragon Ball Z: Budokai",
+  "stores": [],
+  "playMethods": [
+    {
+      "method": "port",
+      "system": "xbox-360",
+      "projectId": "dbz-budokai-1-hd-collection",
+      "modIds": [
+        "budokai-access"
+      ]
+    }
+  ],
+  "accessibility": {
+    "description": "Budokai Access supports the first Budokai through NovaPowers' PC port of the HD Collection release, which uses your own Xbox 360 disc image. It reads menus, story text and subtitles. In fights, a steady tone changes pitch with distance and sounds different depending on which side your opponent is on, and wind warns you at the ring edge. The World Tournament and the Legend of Hercule are covered. It needs version 0.5.1 of the port, not the latest one.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "budokai-access"
+  },
+  "releaseYear": "2002"
+}
