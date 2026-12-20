@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "grey-hack",
+  "status": "active",
+  "name": "Grey Hack",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/605230/Grey_Hack/"
+    }
+  ],
+  "accessibility": {
+    "description": "GreyHaccess is a beta screen reader mod for the Windows version of Grey Hack. It reads the desktop, windows and terminal through your screen reader and braille display, and adds keyboard controls for everything that otherwise needs the mouse. It covers setup and game modes, the File Explorer, Notepad and code editor, mail, the browser, shops, bank and router pages, network and LAN maps, records, the tutorial and manual, and chat, guilds and markets. The terminal reads new output as it arrives and lets you review it by line, word or character. Security and traffic camera views only read what is large enough in the picture. Speech is in English only.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "greyhaccess"
+  },
+  "releaseYear": "2017"
+}

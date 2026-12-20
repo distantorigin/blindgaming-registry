@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "greyhaccess",
+  "status": "active",
+  "gameIds": [
+    "grey-hack"
+  ],
+  "name": "GreyHaccess",
+  "framework": "MelonLoader (C#)",
+  "homeUrl": "https://github.com/zersiax/GreyHaccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/zersiax/GreyHaccess"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net discussion",
+      "url": "https://forum.audiogames.net/topic/61338/",
+      "requiresPayment": false
+    }
+  ]
+}
