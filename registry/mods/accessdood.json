@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "accessdood",
+  "status": "active",
+  "gameIds": [
+    "disgaea-5-complete"
+  ],
+  "name": "AccessDood",
+  "framework": "Native DLL (Rust) with Prism",
+  "homeUrl": "https://github.com/zersiax/AccessDood",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/zersiax/AccessDood"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net discussion",
+      "url": "https://forum.audiogames.net/topic/61398/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Patreon",
+      "url": "https://www.patreon.com/zersiax",
+      "requiresPayment": false
+    }
+  ]
+}

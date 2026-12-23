@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "disgaea-5-complete",
+  "status": "active",
+  "name": "Disgaea 5 Complete",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/803600/Disgaea_5_Complete/"
+    }
+  ],
+  "accessibility": {
+    "description": "AccessDood is a screen reader mod for the Steam version. It reads menus, dialogue, shops and battles, and before you attack it tells you the hit chance, the expected damage and which tiles will be hit. In the hub, you can jump straight to a shop or character, or be told which keys to hold to walk there. It's an early release, so some screens are silent or only partly read, and you can't place objects in the Netherworld Editor with it.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "accessdood"
+  },
+  "releaseYear": "2018"
+}
