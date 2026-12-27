@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "911-operator",
+  "status": "active",
+  "name": "911 Operator",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/503560/911_Operator/"
+    }
+  ],
+  "accessibility": {
+    "description": "Accessible Operator makes the Steam version playable by keyboard with speech. You can answer calls and pick numbered replies, repeat the caller's last line or the whole call, review incidents, send the closest unit, handle support requests, use the shop, and pause or change the game speed. Reading the voiced lines aloud is optional. City search only partly works, but you can jump through the city list by first letter. The random city and city of the day features don't work. Some scenarios, such as the earthquake, haven't been fully tested, and the add-ons haven't been tested at all. Turn off the Steam overlay before playing.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "accessible-operator"
+  },
+  "releaseYear": "2017"
+}

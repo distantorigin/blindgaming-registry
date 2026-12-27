@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "accessible-operator",
+  "status": "active",
+  "gameIds": [
+    "911-operator"
+  ],
+  "name": "Accessible Operator",
+  "homeUrl": "https://store.arctic-labs.com/store/accessible-operator",
+  "links": []
+}
