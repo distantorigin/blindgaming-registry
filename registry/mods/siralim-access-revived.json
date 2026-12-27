@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "siralim-access-revived",
+  "status": "active",
+  "gameIds": [
+    "siralim-ultimate"
+  ],
+  "name": "Siralim Access Revived",
+  "framework": "Windows DLL (version.dll proxy)",
+  "homeUrl": "https://github.com/Destranis/siralim_access_revived",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Destranis/siralim_access_revived"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net discussion",
+      "url": "https://forum.audiogames.net/topic/61463/",
+      "requiresPayment": false
+    }
+  ]
+}

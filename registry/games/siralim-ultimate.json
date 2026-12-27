@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "siralim-ultimate",
+  "status": "active",
+  "name": "Siralim Ultimate",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1289810/Siralim_Ultimate/"
+    }
+  ],
+  "accessibility": {
+    "description": "Siralim Access Revived is a screen reader mod for the Steam version on 64-bit Windows. It needs NVDA. It reads menus, dialogue, quests, tutorials, battles, creature sheets, inventory, crafting, fusion, the teleporter and endgame screens, without OCR. In the castle and in realms, you can choose a point of interest, such as a chest, shrine, portal or NPC, and follow a stereo audio beacon that leads you around walls and obstacles. Keys read your party's stats, the current quest and active realm effects. The mod speaks 15 of the game's languages.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "siralim-access-revived"
+  },
+  "releaseYear": "2021"
+}
