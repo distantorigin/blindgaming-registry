@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "gibbous-access",
+  "status": "active",
+  "gameIds": [
+    "gibbous-a-cthulhu-adventure"
+  ],
+  "name": "Gibbous Access",
+  "homeUrl": "https://github.com/Lirin111/GibbousAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Lirin111/GibbousAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Lirin111/GibbousAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}

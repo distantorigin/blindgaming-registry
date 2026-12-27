@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "gibbous-a-cthulhu-adventure",
+  "status": "active",
+  "name": "Gibbous - A Cthulhu Adventure",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/914020/Gibbous_A_Cthulhu_Adventure/"
+    }
+  ],
+  "accessibility": {
+    "description": "Gibbous Access makes the whole Steam version playable by keyboard with a screen reader, or with Windows voices if none is running. Left and Right move between things, people and exits with spoken directions, and Up and Down choose the action. It covers the inventory, conversations, the diary, documents and every puzzle screen, without giving away solutions. Videos and animated scenes have audio description, and you can hear descriptions of locations and characters. It works in all 14 of the game's languages. Turn on both subtitles and movie subtitles, because video lines are only read when their subtitles are showing.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "gibbous-access"
+  },
+  "releaseYear": "2019"
+}
