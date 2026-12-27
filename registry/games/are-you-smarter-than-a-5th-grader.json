@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "are-you-smarter-than-a-5th-grader",
+  "status": "active",
+  "name": "Are You Smarter Than A 5th Grader",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1521160/Are_You_Smarter_Than_A_5th_Grader/"
+    }
+  ],
+  "accessibility": {
+    "description": "Trivia TVI makes the Steam version playable by keyboard with speech. It reads the menus, subjects, questions and answers, and tells you your score, grade and remaining cheats. Number line questions speak each value, and map questions name what is under the pin, with small steps for precise placement. The hosts and classmates are voiced, so reading subtitles is off by default. Games with more than two players probably aren't covered, and controllers haven't been tested.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "trivia-tvi"
+  },
+  "releaseYear": "2022"
+}

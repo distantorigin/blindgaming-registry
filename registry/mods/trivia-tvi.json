@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "trivia-tvi",
+  "status": "active",
+  "gameIds": [
+    "are-you-smarter-than-a-5th-grader"
+  ],
+  "name": "Trivia TVI",
+  "homeUrl": "https://store.arctic-labs.com/store/trivia-tvi",
+  "links": []
+}
