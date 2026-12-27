@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sunless-skies",
+  "status": "active",
+  "name": "Sunless Skies: Sovereign Edition",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/596970/Sunless_Skies_Sovereign_Edition/"
+    }
+  ],
+  "accessibility": {
+    "description": "Darkest Skies is an early mod that makes the Steam version playable by keyboard with speech. It reads stories, choices and their requirements, ports, shops, the bazaar, the hold, officers and the journal. While flying, you can browse nearby ports, discoveries and ships with their distance and direction, then steer by audio tones and spoken directions or let the autopilot take you around obstacles to the dock. In combat you can lock on to a ship, which keeps your locomotive aimed at it, and hear range, hits and engine heat.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "darkest-skies"
+  },
+  "releaseYear": "2019"
+}

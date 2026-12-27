@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "darkest-skies",
+  "status": "active",
+  "gameIds": [
+    "sunless-skies"
+  ],
+  "name": "Darkest Skies",
+  "homeUrl": "https://store.arctic-labs.com/store/darkest-skies",
+  "links": []
+}
