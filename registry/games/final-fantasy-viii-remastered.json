@@ -8,6 +8,10 @@
       "store": "steam",
       "primary": true,
       "url": "https://store.steampowered.com/app/1026680/FINAL_FANTASY_VIII_REMASTERED/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/final_fantasy_viii_remastered"
     }
   ],
   "accessibility": {

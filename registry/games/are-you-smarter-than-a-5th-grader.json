@@ -8,6 +8,10 @@
       "store": "steam",
       "primary": true,
       "url": "https://store.steampowered.com/app/1521160/Are_You_Smarter_Than_A_5th_Grader/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/are_you_smarter_than_a_5th_grader"
     }
   ],
   "accessibility": {

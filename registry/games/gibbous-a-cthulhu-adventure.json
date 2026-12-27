@@ -8,6 +8,10 @@
       "store": "steam",
       "primary": true,
       "url": "https://store.steampowered.com/app/914020/Gibbous_A_Cthulhu_Adventure/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/gibbous_a_cthulhu_adventure"
     }
   ],
   "accessibility": {

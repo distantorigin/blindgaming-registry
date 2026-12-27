@@ -8,6 +8,10 @@
       "store": "steam",
       "primary": true,
       "url": "https://store.steampowered.com/app/596970/Sunless_Skies_Sovereign_Edition/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/sunless_skies"
     }
   ],
   "accessibility": {
