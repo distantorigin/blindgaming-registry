@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "thousand-hells-the-underworld-heists",
+  "status": "active",
+  "name": "Thousand Hells: The Underworld Heists",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/3794210/Thousand_Hells_The_Underworld_Heists/"
+    }
+  ],
+  "accessibility": {
+    "description": "Darkest Underworlds makes the Steam version playable by keyboard with speech. It reads the story and numbered responses as they appear, and covers mission selection, hero creation, recruiting, the inventory, team profiles, help and options. In challenges it reads the situations, your tiles, the bags, dice results, score and odds. You can go back through everything it has said and list the keys for each screen. Run the mod's installer again after every game update.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "darkest-underworlds"
+  },
+  "releaseYear": "2026"
+}
