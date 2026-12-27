@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cyber-quest-blind-accessibility-mod",
+  "status": "active",
+  "gameIds": [
+    "cyber-quest"
+  ],
+  "name": "Cyber Quest Blind Accessibility Mod",
+  "framework": "BepInEx 5",
+  "homeUrl": "https://github.com/DanialDGaming/Cyber-Quest-Blind-Accessibility-Mod-Release",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/DanialDGaming/Cyber-Quest-Blind-Accessibility-Mod-Release"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/DanialDGaming/Cyber-Quest-Blind-Accessibility-Mod-Release/releases",
+      "requiresPayment": false
+    }
+  ]
+}

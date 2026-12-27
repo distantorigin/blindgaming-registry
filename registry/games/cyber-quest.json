@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "cyber-quest",
+  "status": "active",
+  "name": "Cyber Quest",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/3197540/Cyber_Quest/"
+    },
+    {
+      "store": "appstore",
+      "url": "https://apps.apple.com/us/app/cyber-quest/id6738668652"
+    }
+  ],
+  "accessibility": {
+    "description": "Cyber Quest has its own screen reader mode, which is off by default. On PC, press F8 or Alt+L to turn it on. On iPhone, turn VoiceOver off, then triple-tap with three fingers. It reads the menus, cards and city map. Some players report that the battle screen takes time to learn, and that the Leave button after a battle can stay unavailable and block progress. On PC, the optional Cyber Quest Blind Accessibility Mod adds direct NVDA and JAWS speech, arrow-key map navigation, battle status keys and clearer shop labels, and fixes focus problems and a bug that could lock the game after a victory.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "Invi Ocean accessibility overview",
+      "url": "https://inviocean.com/games-catalog/cyber-quest/"
+    }
+  ],
+  "releaseYear": "2024"
+}
