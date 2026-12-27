@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "clair-obscur-expedition-33",
+  "status": "active",
+  "name": "Clair Obscur: Expedition 33",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/clair_obscur_expedition_33"
+    }
+  ],
+  "accessibility": {
+    "description": "E33 Visual Accessibility reads menus, battles, tutorials, prompts, items, shops, objectives and unvoiced lines through NVDA, or a Windows voice if NVDA isn't running. A sound plays before each enemy hit so you can parry, dodge or jump by ear, with different sounds for normal, jump and gradient attacks. An audio glossary in the mod's menu explains every sound. For the whole main story, one button turns the camera toward the next objective, and the mod tells you about ropes, grapple points, climbing walls and Expedition Flags. You walk there yourself, with an optional directional sound to follow. Away from the story path, you can mark nearby places such as chests, people and flags and be guided to them. It works with keyboard or controller, and the keys, buttons and sound volumes can be changed.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "e33-visual-accessibility"
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61449/mod-for-expedition-33/"
+    }
+  ],
+  "releaseYear": "2025"
+}

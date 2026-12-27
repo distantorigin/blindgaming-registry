@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "e33-visual-accessibility",
+  "status": "active",
+  "gameIds": [
+    "clair-obscur-expedition-33"
+  ],
+  "name": "E33 Visual Accessibility",
+  "homeUrl": "https://www.nexusmods.com/clairobscurexpedition33/mods/1064",
+  "releaseSource": {
+    "kind": "nexus",
+    "repositoryUrl": "https://www.nexusmods.com/clairobscurexpedition33/mods/1064"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61449/mod-for-expedition-33/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "Nexus Mods",
+      "url": "https://www.nexusmods.com/clairobscurexpedition33/mods/1064",
+      "requiresPayment": false
+    }
+  ]
+}
