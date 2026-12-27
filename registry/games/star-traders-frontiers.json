@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "star-traders-frontiers",
+  "status": "active",
+  "name": "Star Traders: Frontiers",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/335620/Star_Traders_Frontiers/"
+    }
+  ],
+  "accessibility": {
+    "description": "Voice of the Frontiers makes the Steam version playable by keyboard with speech. It arranges each screen into groups you can open and close, or one flat list, with first-letter navigation and the game's tooltips. It covers trading amounts, the Star Atlas search, landing zone tasks, ship combat and crew combat, and can summarize range, reactor points and both ships' condition in battle. The game is large, so some screens and features may not be covered, and parts can feel clunky. It runs as a separate app that must be open while you play and keeps running after you close the game.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "voice-of-the-frontiers"
+  },
+  "releaseYear": "2018"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "voice-of-the-frontiers",
+  "status": "active",
+  "gameIds": [
+    "star-traders-frontiers"
+  ],
+  "name": "Voice of the Frontiers",
+  "framework": "External companion app",
+  "homeUrl": "https://store.arctic-labs.com/store/voice-of-the-frontiers",
+  "links": []
+}
