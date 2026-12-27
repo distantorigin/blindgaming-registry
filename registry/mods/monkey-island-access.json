@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "monkey-island-access",
+  "status": "active",
+  "gameIds": [
+    "the-secret-of-monkey-island-special-edition"
+  ],
+  "name": "Monkey Island Access",
+  "homeUrl": "https://github.com/Lirin111/MonkeyIslandAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Lirin111/MonkeyIslandAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Lirin111/MonkeyIslandAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}
