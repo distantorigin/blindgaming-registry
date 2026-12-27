@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "broken-sword-shadow-of-the-templars-reforged",
+  "status": "active",
+  "name": "Broken Sword - Shadow of the Templars: Reforged",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2544110/Broken_Sword_Shadow_of_the_Templars_Reforged/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/broken_sword_shadow_of_the_templars_reforged"
+    }
+  ],
+  "accessibility": {
+    "description": "Broken Sword Reforged Access makes the whole game playable by keyboard or controller with a screen reader, or with Windows voices if none is running. Arrow keys move between the places, people and exits in each room, with spoken directions. It reads dialogue, documents, menus and hints, and names the inventory items and conversation topics that the game shows only as pictures. Timed dangers have spoken warnings. Movies, cutscenes, places and people have audio description. It works in all 12 of the game's languages, but only with Steam version 1.1.11 or GOG version 1.1.8; on any other version it stays switched off.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "broken-sword-reforged-access"
+  },
+  "releaseYear": "2024"
+}
