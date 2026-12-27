@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "ftl-access-plus",
+  "status": "active",
+  "gameIds": [
+    "ftl-faster-than-light"
+  ],
+  "name": "FTL Access Plus",
+  "homeUrl": "https://store.arctic-labs.com/store/ftl-access-plus",
+  "links": []
+}

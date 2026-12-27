@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "Full core-game access is reported only for the exact supported unmodified English GOG Windows 1.6.22 build; Steam, other GOG executables, Hyperspace, and Multiverse are not supported yet.",
+    "description": "Full core-game access is reported only for the exact supported unmodified English GOG Windows 1.6.22 build; Steam, other GOG executables, Hyperspace, and Multiverse are not supported yet. FTL Access Plus is an optional add-on that needs FtlAccess installed first. It adds first-letter navigation in menus and lets weapon hotkeys open their firing dialogs.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "mod",
