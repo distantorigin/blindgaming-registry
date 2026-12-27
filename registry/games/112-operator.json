@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "112-operator",
+  "status": "active",
+  "name": "112 Operator",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/793460/112_Operator/"
+    }
+  ],
+  "accessibility": {
+    "description": "Accessible Operator II makes the Steam version playable by keyboard with speech. You can answer calls and pick numbered replies, repeat the caller's last line or the whole call, follow the location trace, review incidents, send the closest unit, move units to districts, stations or search sectors, handle support requests, and pause or change the game speed. Reading the voiced lines aloud is optional. Some incidents that need several things handled at once may not fully work, and the add-ons haven't been tested. Turn off the Steam overlay before playing.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "accessible-operator-ii"
+  },
+  "releaseYear": "2020"
+}
