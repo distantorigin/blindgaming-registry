@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "caves-of-qud",
+  "status": "active",
+  "name": "Caves of Qud",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/333640/Caves_of_Qud/"
+    }
+  ],
+  "accessibility": {
+    "description": "Occular Mutation is a beta screen reader mod for the Steam version, with speech and braille. It reads menus, character creation, the tutorial, messages, conversations, inventory, trading and the character sheet. A locator lists creatures, items, exits and other points of interest, and can guide you to them or walk you there. You can also check the squares around you, hear what you're aiming at, and get warnings about hostile creatures and low health. Footstep and wall sounds play as you move. Some screens may still be silent. The mod is mainly tested with NVDA on Windows. Linux support is experimental and needs the Linux version of the game, not Proton.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "occular-mutation"
+  },
+  "releaseYear": "2024"
+}

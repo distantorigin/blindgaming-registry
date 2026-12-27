@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "occular-mutation",
+  "status": "active",
+  "gameIds": [
+    "caves-of-qud"
+  ],
+  "name": "Occular Mutation",
+  "framework": "Harmony (C#)",
+  "homeUrl": "https://github.com/zersiax/occular-mutation",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/zersiax/occular-mutation"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net discussion",
+      "url": "https://forum.audiogames.net/topic/61435/",
+      "requiresPayment": false
+    }
+  ]
+}
