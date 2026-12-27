@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "elite-dangerous",
+  "status": "active",
+  "name": "Elite Dangerous",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/359320/Elite_Dangerous/"
+    }
+  ],
+  "accessibility": {
+    "description": "Elite Dangerous Access makes ship gameplay playable by keyboard with NVDA speech and braille and 3D audio cues. It covers menus, cockpit panels, station services, the galaxy and system maps, supercruise and hyperspace, trading, missions, scanning with the Full Spectrum Scanner, laser mining, salvage and combat. On-foot play, driving surface vehicles, surface mapping, deep-core mining and Powerplay aren't supported, and the built-in tutorials don't work reliably with it. You need a docking computer to enter enclosed stations. Large battles and landings away from ports are still being refined. Choose the live Horizons version even if you own Odyssey. After a game update, menu reading and 3D cues stop until the mod is updated. Other screen readers aren't officially supported.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "elite-dangerous-access"
+  },
+  "releaseYear": "2014"
+}

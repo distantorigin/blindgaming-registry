@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "elite-dangerous-access",
+  "status": "active",
+  "gameIds": [
+    "elite-dangerous"
+  ],
+  "name": "Elite Dangerous Access",
+  "homeUrl": "https://github.com/sheldon-im/elite-dangerous-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/sheldon-im/elite-dangerous-access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/sheldon-im/elite-dangerous-access/releases",
+      "requiresPayment": false
+    }
+  ]
+}
