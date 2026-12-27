@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cloverpit-access",
+  "status": "active",
+  "gameIds": [
+    "cloverpit"
+  ],
+  "name": "CloverPit Access",
+  "framework": "BepInEx 5 (C#)",
+  "homeUrl": "https://github.com/gomods1/accessible_clover",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/gomods1/accessible_clover"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net discussion",
+      "url": "https://forum.audiogames.net/topic/61469/",
+      "requiresPayment": false
+    }
+  ]
+}

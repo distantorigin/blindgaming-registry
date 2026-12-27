@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "cloverpit",
+  "status": "active",
+  "name": "CloverPit",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/3314790/CloverPit/"
+    }
+  ],
+  "accessibility": {
+    "description": "CloverPit Access makes the Steam version playable by keyboard and screen reader, with Windows voices as a fallback. It covers the slot machine, store, charms, drawers, phone, terminal, memory cards, statistics and the Unholy Fusion add-on. After each spin you hear the best wins, the total and the spins left. The room, animations, endings and credits are described. It speaks all ten of the game's languages. It's an early version: the author tried every screen, mostly with test commands, but hasn't tested a full run from start to finish. Gamepad support is untested, and Twitch chat votes aren't covered.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "cloverpit-access"
+  },
+  "media": [
+    {
+      "name": "CloverPit recording",
+      "url": "https://gomsen.com/files/clover.mp3",
+      "creatorId": "ogomez",
+      "creatorProfileUrl": "https://gomsen.com/",
+      "mediaType": "audio"
+    }
+  ],
+  "releaseYear": "2025"
+}
