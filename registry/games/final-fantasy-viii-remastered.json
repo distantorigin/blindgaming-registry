@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-viii-remastered",
+  "status": "active",
+  "name": "FINAL FANTASY VIII - REMASTERED",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1026680/FINAL_FANTASY_VIII_REMASTERED/"
+    }
+  ],
+  "accessibility": {
+    "description": "Whispers of Balamb is a beta mod for the Steam version. It reads the launcher, menus, dialogue, battles, shops, saves and Triple Triad. On foot and on the world map you can browse people, objects, exits and story targets, then follow an audio beacon or walk there automatically. Movies and credits have audio description, along with a few rooms and enemies. Sound cues cover gunblade timing and timed sequences such as the Dollet escape and the Timber train mission. Story guidance is documented as far as Timber, early in the game, and many later rooms, battles, routes and menus still need testing. Some menus in languages other than English have gaps. The Japanese version of the game isn't supported.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "whispers-of-balamb"
+  },
+  "releaseYear": "2019"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "whispers-of-balamb",
+  "status": "active",
+  "gameIds": [
+    "final-fantasy-viii-remastered"
+  ],
+  "name": "Whispers of Balamb",
+  "homeUrl": "https://github.com/buu420/whispers-of-balamb",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/buu420/whispers-of-balamb"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/buu420/whispers-of-balamb/releases",
+      "requiresPayment": false
+    }
+  ]
+}
