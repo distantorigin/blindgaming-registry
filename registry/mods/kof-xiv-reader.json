@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "kof-xiv-reader",
+  "status": "active",
+  "gameIds": [
+    "the-king-of-fighters-xiv"
+  ],
+  "name": "KOF XIV Reader",
+  "framework": "Windows DLL (winmm.dll proxy)",
+  "homeUrl": "https://github.com/BrunoBroiero/kof-xiv-reader",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/BrunoBroiero/kof-xiv-reader"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "BJ Manager installer",
+      "url": "https://github.com/BrunoBroiero/bj-manager/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/BrunoBroiero/kof-xiv-reader/releases",
+      "requiresPayment": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "the-king-of-fighters-xiv",
+  "status": "active",
+  "name": "THE KING OF FIGHTERS XIV STEAM EDITION",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/571260/THE_KING_OF_FIGHTERS_XIV_STEAM_EDITION/"
+    }
+  ],
+  "accessibility": {
+    "description": "KOF XIV Reader reads the Steam version through NVDA, JAWS and other screen readers, in the game's language. It covers menus, controls, story dialogue, command lists, trials, the tutorial, character select and replays, and describes fighters and stages. In fights you can ask for each player's life and power, and for the time in Time Attack.",
+    "coverage": "mostly",
+    "confidence": "verified",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "kof-xiv-reader"
+  },
+  "releaseYear": "2016"
+}
