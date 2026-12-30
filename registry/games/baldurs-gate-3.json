@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "baldurs-gate-3",
+  "status": "active",
+  "name": "Baldur's Gate 3",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/game/baldurs_gate_iii"
+    }
+  ],
+  "accessibility": {
+    "description": "BG3 Access reads the Steam and GOG versions through a screen reader, including menus, character creation, dialogue, dice rolls, the inventory, trade and the journal. You explore with a cursor, a scanner and stereo sounds. In fights, an action bar gives each action's cost and range, and aiming gives hit chance and damage. It is a test release: Act 1 has been played the most, and Acts 2 and 3 much less. The alchemy page is not read yet. You can use a controller, but it has no action bar page, and spell slots, reactions and fleeing are easier with a keyboard.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "bg3-access"
+  },
+  "releaseYear": "2023"
+}

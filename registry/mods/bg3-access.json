@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bg3-access",
+  "status": "active",
+  "gameIds": [
+    "baldurs-gate-3"
+  ],
+  "name": "BG3 Access",
+  "framework": "BG3 Script Extender",
+  "homeUrl": "https://github.com/blindadventurer/BG3Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/blindadventurer/BG3Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/blindadventurer/BG3Access/releases",
+      "requiresPayment": false
+    }
+  ]
+}
