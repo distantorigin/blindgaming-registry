@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cfc2-access",
+  "status": "active",
+  "gameIds": [
+    "capcom-fighting-collection-2"
+  ],
+  "name": "CFC2 Access",
+  "framework": "Windows DLL (dinput8.dll proxy)",
+  "homeUrl": "https://github.com/ObjectInSpace/cfc2-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ObjectInSpace/cfc2-access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/ObjectInSpace/cfc2-access/releases",
+      "requiresPayment": false
+    }
+  ]
+}

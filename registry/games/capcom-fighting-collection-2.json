@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "capcom-fighting-collection-2",
+  "status": "active",
+  "name": "Capcom Fighting Collection 2",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2400430/Capcom_Fighting_Collection_2/"
+    }
+  ],
+  "accessibility": {
+    "description": "CFC2 Access reads the collection's menus, options and move lists through a screen reader or a Windows voice, and supports all eight games. In the six fighting games, matches use sound instead of speech, with tones for health and super meter and a beacon that follows each fighter across the screen. In Power Stone and Power Stone 2, items make sounds from where they are, and pickups are spoken. In Capcom vs. SNK, the power gauge tone and clock ticks have not been confirmed in play.",
+    "coverage": "mostly",
+    "confidence": "verified",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "cfc2-access"
+  },
+  "releaseYear": "2025"
+}
