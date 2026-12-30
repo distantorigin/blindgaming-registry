@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "samsho-reader",
+  "status": "active",
+  "gameIds": [
+    "samurai-shodown"
+  ],
+  "name": "SamSho Reader",
+  "framework": "UE4SS",
+  "homeUrl": "https://github.com/BrunoBroiero/samsho-reader",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/BrunoBroiero/samsho-reader"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "BJ Manager installer",
+      "url": "https://github.com/BrunoBroiero/bj-manager/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/BrunoBroiero/samsho-reader/releases",
+      "requiresPayment": false
+    }
+  ]
+}

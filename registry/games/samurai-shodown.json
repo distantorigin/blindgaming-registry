@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "samurai-shodown",
+  "status": "active",
+  "name": "SAMURAI SHODOWN",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1342260/SAMURAI_SHODOWN/"
+    }
+  ],
+  "accessibility": {
+    "description": "SamSho Reader reads the Steam version of the 2019 game through NVDA or JAWS, in the game's language. It covers menus, character and stage select, story dialogue, the tutorial, command lists and results, and describes fighters and stages. Nothing is spoken automatically in fights, but you can ask for life, rage, rounds and the clock. The congratulations screen at the end of the story is not read. Online rooms and chat have not been tested with opponents.",
+    "coverage": "mostly",
+    "confidence": "verified",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "samsho-reader"
+  },
+  "releaseYear": "2019"
+}
