@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "shin-megami-tensei-iii-nocturne-hd-remaster",
+  "status": "active",
+  "name": "Shin Megami Tensei III Nocturne HD Remaster",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1413480/Shin_Megami_Tensei_III_Nocturne_HD_Remaster/"
+    }
+  ],
+  "accessibility": {
+    "description": "Nocturne Access reads the Steam version through NVDA, and its developer has completed the whole game with it. It covers dialogue, menus, battles, shops and demon fusion. You can walk automatically to nearby doors, people and items, or follow spoken directions. A few short parts that depend on sight or fast reactions are changed or skipped. The mod is tested in Chronicle mode, a free DLC that you download separately. It is in English only, and other screen readers are supported but untested.",
+    "coverage": "full",
+    "confidence": "verified",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "nocturne-access"
+  },
+  "releaseYear": "2020"
+}

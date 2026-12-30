@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nocturne-access",
+  "status": "active",
+  "gameIds": [
+    "shin-megami-tensei-iii-nocturne-hd-remaster"
+  ],
+  "name": "Nocturne Access",
+  "framework": "MelonLoader (C#)",
+  "homeUrl": "https://github.com/Artemis626/nocturne-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Artemis626/nocturne-access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Artemis626/nocturne-access/releases",
+      "requiresPayment": false
+    }
+  ]
+}
