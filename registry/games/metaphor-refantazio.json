@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "metaphor-refantazio",
+  "status": "active",
+  "name": "Metaphor: ReFantazio",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2679460/Metaphor_ReFantazio/"
+    }
+  ],
+  "accessibility": {
+    "description": "The Metaphor Accessibility mod is in early development and covers the first chapter, up to the arrival in Grand Trad. It reads dialogue and reply choices, and describes 15 early cutscenes. Sounds mark people, objects, exits and walls, and battles have spoken hits, commands and HP. Most menus and shops are not read yet. It works only with the Steam version and has been tested only with NVDA. A game update can stop it loading until the mod is updated. Expect more gaps on a keyboard than on a controller.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "metaphor-accessibility"
+  },
+  "releaseYear": "2024"
+}

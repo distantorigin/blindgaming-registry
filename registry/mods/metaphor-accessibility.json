@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "metaphor-accessibility",
+  "status": "active",
+  "gameIds": [
+    "metaphor-refantazio"
+  ],
+  "name": "Metaphor Accessibility",
+  "framework": "Reloaded-II",
+  "homeUrl": "https://github.com/Sour-Dev-Home/metaphor-accessibility",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Sour-Dev-Home/metaphor-accessibility"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases",
+      "requiresPayment": false
+    }
+  ]
+}
