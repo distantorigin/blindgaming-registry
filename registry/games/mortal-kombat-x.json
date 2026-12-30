@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "mortal-kombat-x",
+  "status": "active",
+  "name": "Mortal Kombat X",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/307780/Mortal_Kombat_X/"
+    }
+  ],
+  "accessibility": {
+    "description": "MKX Access reads menus, character select, move lists and tower results in the Steam version through a screen reader or a Windows voice. In fights, sounds cover low health, hit levels, crouching, distance and nearby walls. It can walk you to tombs and chests in the Krypt. Story mode has audio description in all twelve chapters, and fighters and costumes are described. Speech and descriptions are in English and Spanish. The developer says it is best used offline and should be kept out of ranked matches.",
+    "coverage": "mostly",
+    "confidence": "verified",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "mkx-access"
+  },
+  "releaseYear": "2015"
+}

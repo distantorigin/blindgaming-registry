@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mkx-access",
+  "status": "active",
+  "gameIds": [
+    "mortal-kombat-x"
+  ],
+  "name": "MKX Access",
+  "framework": "Windows DLL (dinput8.dll proxy)",
+  "homeUrl": "https://github.com/ItsTBlaze/MKX-accessibility",
+  "links": [
+    {
+      "kind": "download",
+      "label": "Direct download",
+      "url": "https://github.com/ItsTBlaze/MKX-accessibility/raw/main/download/MKXAccess.zip",
+      "requiresPayment": false
+    }
+  ]
+}
