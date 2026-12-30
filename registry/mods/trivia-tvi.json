@@ -7,5 +7,10 @@
   ],
   "name": "Trivia TVI",
   "homeUrl": "https://store.arctic-labs.com/store/trivia-tvi",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "trivia-tvi-*"
+  },
   "links": []
 }

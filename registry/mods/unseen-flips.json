@@ -7,5 +7,10 @@
   ],
   "name": "Unseen Flips",
   "homeUrl": "https://arctic-labs.com/unseen-flips",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "unseen-flips-*"
+  },
   "links": []
 }

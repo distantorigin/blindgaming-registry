@@ -7,5 +7,10 @@
   ],
   "name": "Pie Access",
   "homeUrl": "https://arctic-labs.com/p/pie-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "pie-access-*"
+  },
   "links": []
 }

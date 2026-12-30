@@ -7,5 +7,10 @@
   ],
   "name": "Darkest Skies",
   "homeUrl": "https://store.arctic-labs.com/store/darkest-skies",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "darkest-skies-*"
+  },
   "links": []
 }

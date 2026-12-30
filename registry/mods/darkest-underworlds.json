@@ -7,5 +7,10 @@
   ],
   "name": "Darkest Underworlds",
   "homeUrl": "https://store.arctic-labs.com/store/darkest-underworlds",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "darkest-underworlds-*"
+  },
   "links": []
 }

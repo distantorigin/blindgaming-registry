@@ -7,5 +7,10 @@
   ],
   "name": "Accessible Operator II",
   "homeUrl": "https://store.arctic-labs.com/store/accessible-operator-ii",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "accessible-operator-ii-*"
+  },
   "links": []
 }

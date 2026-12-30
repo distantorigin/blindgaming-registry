@@ -8,5 +8,10 @@
   "name": "Voice of the Frontiers",
   "framework": "External companion app",
   "homeUrl": "https://store.arctic-labs.com/store/voice-of-the-frontiers",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "voice-of-the-frontiers-*"
+  },
   "links": []
 }

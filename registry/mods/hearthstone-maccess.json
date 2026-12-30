@@ -8,6 +8,11 @@
   "name": "Hearthstone Maccess",
   "framework": "Mac and Windows keyboard and screen-reader patch",
   "homeUrl": "https://store.arctic-labs.com/store/hearthstone-maccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/ChristendomStrategist/Arctic-Labs-Public",
+    "tagFilter": "hearthstone-maccess-*"
+  },
   "links": [
     {
       "kind": "discussion",
