@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "hearthstone-maccess",
+  "status": "active",
+  "gameIds": [
+    "hearthstone"
+  ],
+  "name": "Hearthstone Maccess",
+  "framework": "Mac and Windows keyboard and screen-reader patch",
+  "homeUrl": "https://store.arctic-labs.com/store/hearthstone-maccess",
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "Arctic Labs Discord",
+      "url": "https://discord.gg/85F9tUFFwb",
+      "requiresPayment": false
+    },
+    {
+      "kind": "discussion",
+      "label": "AppleVis forum thread",
+      "url": "https://www.applevis.com/forum/gaming/hearthstone-can-now-be-played-mac",
+      "requiresPayment": false
+    }
+  ]
+}

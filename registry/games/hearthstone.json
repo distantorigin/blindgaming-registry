@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "Playable on Windows with the free, community-maintained Hearthstone Access mod, which adds keyboard controls and screen-reader support. Most game modes are supported, including traditional Hearthstone, Battlegrounds, and Arena. Mercenaries is unsupported, and some Tavern Brawls and older solo adventures have incomplete access. Reapply the mod after game updates; major patches may require waiting for a compatible mod update. This accessibility path does not cover macOS or mobile versions.",
+    "description": "Playable on Windows with the free, community-maintained Hearthstone Access mod, and on Mac with Hearthstone Maccess, a free unofficial version of it. Both add keyboard controls and speech for most game modes, including traditional Hearthstone, Battlegrounds, and Arena. With Hearthstone Access, Mercenaries is unsupported, and some Tavern Brawls and older solo adventures have incomplete access. Reapply it after game updates; major patches may require waiting for a compatible mod update. Hearthstone Maccess speaks through VoiceOver or the Mac system voice, adds support for Mercenaries and solo adventures, and is designed to reapply itself after game updates. It requires macOS 12 or later and has not been tested on Intel Macs. macOS may block the installer until you allow it in Privacy & Security settings. Its Windows version is experimental. Neither mod covers the mobile versions.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
@@ -36,6 +36,18 @@
     {
       "name": "Hearthstone Access FAQ and Windows requirements",
       "url": "https://hearthstoneaccess.com/faq.html"
+    },
+    {
+      "name": "Hearthstone Maccess changelog",
+      "url": "https://store.arctic-labs.com/hearthstone-maccess/changelog"
+    },
+    {
+      "name": "Hearthstone Maccess installation guide",
+      "url": "https://store.arctic-labs.com/hearthstone-maccess/getting-started"
+    },
+    {
+      "name": "Hearthstone Maccess keyboard commands",
+      "url": "https://store.arctic-labs.com/hearthstone-maccess/keybindings"
     }
   ],
   "media": [
