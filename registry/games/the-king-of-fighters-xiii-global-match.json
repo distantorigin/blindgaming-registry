@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "the-king-of-fighters-xiii-global-match",
+  "status": "active",
+  "name": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/3050220/THE_KING_OF_FIGHTERS_XIII_GLOBAL_MATCH/"
+    }
+  ],
+  "accessibility": {
+    "description": "The KOF XIII Accessibility Mod reads menus, character select, command lists, trials, story dialogue and online screens through a screen reader or Windows voices, in nine languages. In fights, only announcements such as rounds and K.O.s are spoken, and stereo sounds track your opponent, projectiles, walls, hits, health and gauges. Character portraits, stages and movies have audio description. It also works with the older Steam Edition, which is no longer sold.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "kof-xiii-accessibility-mod"
+  },
+  "releaseYear": "2023"
+}

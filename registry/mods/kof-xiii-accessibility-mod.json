@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "kof-xiii-accessibility-mod",
+  "status": "active",
+  "gameIds": [
+    "the-king-of-fighters-xiii-global-match"
+  ],
+  "name": "KOF XIII Accessibility Mod",
+  "framework": "Windows DLL (dinput8.dll proxy)",
+  "homeUrl": "https://github.com/Cyrax2001/kof13-accessibility-mod",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/Cyrax2001/kof13-accessibility-mod"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/Cyrax2001/kof13-accessibility-mod/releases",
+      "requiresPayment": false
+    }
+  ]
+}
