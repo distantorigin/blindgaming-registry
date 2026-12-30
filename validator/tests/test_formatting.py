@@ -315,3 +315,15 @@ def test_plain_resource_order_preserves_existing_canonical_bytes():
   ]
 }
 '''
+
+
+def test_canonical_record_bytes_puts_the_tag_filter_after_the_repository():
+    source = {
+        "tagFilter": "mod-*",
+        "repositoryUrl": "https://github.com/example/shared",
+        "kind": "github",
+    }
+
+    canonical = json.loads(canonical_record_bytes({"releaseSource": source}, "mod"))
+
+    assert list(canonical["releaseSource"]) == ["kind", "repositoryUrl", "tagFilter"]

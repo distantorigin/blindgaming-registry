@@ -544,6 +544,11 @@ Common optional fields:
 - `framework`: short implementation note, such as Python mod
 - `releaseSource`: a GitHub repository (kind github) or a Nexus Mods mod page
   (kind nexus); BlindGaming.net scans it for updates and new releases
+- `releaseSource.tagFilter`: only for a GitHub repository that holds releases
+  for several mods. Write the mod's tag with one `*` in place of the version,
+  such as `hearthstone-maccess-*` for `hearthstone-maccess-v37.2`. The version
+  must start with a digit, or `v` and a digit. Leave it out for a repository
+  with one mod.
 
 Every mod link has requiresPayment. Use true only when the linked download
 requires payment before someone can get the mod. Use false for free downloads,

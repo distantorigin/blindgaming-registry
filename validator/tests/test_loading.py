@@ -632,3 +632,14 @@ def test_legacy_positional_game_constructor_and_plain_bytes_remain_valid(tmp_pat
     for path, contents in snapshot.files:
         assert contents == (FIXTURE_ROOT / path).read_bytes()
     assert snapshot_digest(snapshot) == "e7d20905eb607af0d193de4f60de44995774f96506622f6e47f6d6a469935298"
+
+
+def test_load_snapshot_exposes_an_optional_release_tag_filter(tmp_path: Path):
+    root = registry_root(tmp_path)
+    assert load_snapshot(root).mods[0].release_source.tag_filter is None
+
+    record = read_record(root, "mod", "example-accessibility-mod")
+    record["releaseSource"]["tagFilter"] = "hearthstone-maccess-*"
+    write_record(root, "mod", "example-accessibility-mod", record)
+
+    assert load_snapshot(root).mods[0].release_source.tag_filter == "hearthstone-maccess-*"

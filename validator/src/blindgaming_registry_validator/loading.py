@@ -568,7 +568,9 @@ def _creator_record(source: Mapping[str, object]) -> CreatorRecord:
 def _release_source(value: object) -> ReleaseSource:
     source = _mapping(value)
     return ReleaseSource(
-        kind=_string(source["kind"]), repository_url=_string(source["repositoryUrl"])
+        kind=_string(source["kind"]),
+        repository_url=_string(source["repositoryUrl"]),
+        tag_filter=_string(source["tagFilter"]) if "tagFilter" in source else None,
     )
 
 

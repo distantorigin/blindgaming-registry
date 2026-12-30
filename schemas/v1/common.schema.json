@@ -405,6 +405,13 @@
         },
         "repositoryUrl": {
           "$ref": "https://blindgaming.net/schemas/v1/common.schema.json#/$defs/httpsUrl"
+        },
+        "tagFilter": {
+          "description": "Which of a shared repository's tags belong to this mod. The one * stands for the version.",
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "pattern": "^[A-Za-z0-9._/+@-]*\\*[A-Za-z0-9._/+@-]*(?!\\n)$"
         }
       },
       "required": [
@@ -441,7 +448,8 @@
             "properties": {
               "repositoryUrl": {
                 "pattern": "^https://(www\\.)?nexusmods\\.com/[a-z0-9]+/mods/[0-9]+$"
-              }
+              },
+              "tagFilter": false
             }
           }
         }

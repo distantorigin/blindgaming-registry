@@ -108,6 +108,7 @@ class GameRecord:
 class ReleaseSource:
     kind: str
     repository_url: str
+    tag_filter: str | None = None
 
 
 @dataclass(frozen=True, slots=True)

@@ -665,3 +665,36 @@ def test_project_schema_accepts_an_archived_project():
     project.update(status="archived", archivedAt="2026-12-05", archiveReason="Abandoned.")
 
     assert not validation_errors("project", project)
+
+
+@pytest.mark.parametrize(
+    "tag_filter",
+    ["hearthstone-maccess-*", "*-modname", "mods/a@*", "a" * 99 + "*"],
+)
+def test_mod_schema_accepts_a_github_tag_filter(tag_filter: str):
+    record = copy.deepcopy(load_fixture("mod", "example-accessibility-mod"))
+    record["releaseSource"]["tagFilter"] = tag_filter
+
+    assert validation_errors("mod", record) == []
+
+
+@pytest.mark.parametrize(
+    "tag_filter",
+    ["", "*", "a-", "a*b*", " a-*", "a?*", "a-*\n", "a" * 100 + "*", None, 1],
+)
+def test_mod_schema_rejects_a_malformed_tag_filter(tag_filter: object):
+    record = copy.deepcopy(load_fixture("mod", "example-accessibility-mod"))
+    record["releaseSource"]["tagFilter"] = tag_filter
+
+    assert validation_errors("mod", record) != []
+
+
+def test_mod_schema_rejects_a_tag_filter_on_nexus():
+    record = copy.deepcopy(load_fixture("mod", "example-accessibility-mod"))
+    record["releaseSource"] = {
+        "kind": "nexus",
+        "repositoryUrl": "https://www.nexusmods.com/stardewvalley/mods/16205",
+        "tagFilter": "a-*",
+    }
+
+    assert validation_errors("mod", record) != []

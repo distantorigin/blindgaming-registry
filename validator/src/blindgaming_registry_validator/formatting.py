@@ -81,7 +81,7 @@ _NESTED_PROPERTY_ORDER = {
         "name", "url", "creatorId", "creatorProfileUrl", "mediaType", "startUrl", "note",
     ),
     "creator-profile": ("platform", "url", "name"),
-    "release-source": ("kind", "repositoryUrl"),
+    "release-source": ("kind", "repositoryUrl", "tagFilter"),
     "link": ("kind", "label", "url", "requiresPayment"),
 }
 
