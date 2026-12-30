@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mgs-delta-accessibility-mod",
+  "status": "active",
+  "gameIds": [
+    "metal-gear-solid-delta-snake-eater"
+  ],
+  "name": "MGS Delta Accessibility Mod",
+  "framework": "UE4SS",
+  "homeUrl": "https://www.dropbox.com/scl/fi/u4r0m8pndkmrhfpzb9t7x/MGSDeltaA11y.zip?rlkey=6soj7t433smeg4bpfbah15hfz&dl=0",
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from Dropbox",
+      "url": "https://www.dropbox.com/scl/fi/u4r0m8pndkmrhfpzb9t7x/MGSDeltaA11y.zip?rlkey=6soj7t433smeg4bpfbah15hfz&dl=0",
+      "requiresPayment": false
+    }
+  ]
+}

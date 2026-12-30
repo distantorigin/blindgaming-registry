@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "metal-gear-solid-delta-snake-eater",
+  "status": "active",
+  "name": "Metal Gear Solid Delta: Snake Eater",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2417610/METAL_GEAR_SOLID_SNAKE_EATER/"
+    }
+  ],
+  "accessibility": {
+    "description": "The MGS Delta Accessibility Mod works with the Steam version and speaks through NVDA or Windows voices, in English or Japanese. Its developer says the whole story can be completed with it. It reads menus, prompts and the cure screen, lists nearby enemies, animals and items with distance and direction, and gives checkpoints to follow through each area. Auto-aim targets the object you select. If you use the keyboard, move the mouse to a corner of the screen, because menus select whatever is under the pointer. Do not start the online mode, FOX HUNT, with the mod installed.",
+    "coverage": "full",
+    "confidence": "verified",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "mgs-delta-accessibility-mod"
+  },
+  "releaseYear": "2025"
+}
