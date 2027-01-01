@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "MvCIAccess reads almost every screen through NVDA, including online menus, missions and command lists. In fights it announces knockouts, low health, meter and results, but only tells you where the opponent is when you press a key. Two pre-release mods add continuous opponent sounds and descriptions of the story movies: MvCInfiniteAccess, with a stereo tracking tone and Windows or screen reader speech in English and German, and Echo Stone, with a distance beep, screen reader speech in 15 languages and recorded English descriptions. Parts of both have not been tested in the game. Do not run those two together.",
+    "description": "MvCIAccess reads menus, character select, missions and command lists through NVDA. In fights it announces knockouts, low health, your meter and the result, but not the Infinity gauge, and tells you where the opponent is only when you press a key. MvCInfiniteAccess and Echo Stone are test versions that also read menus, and add a repeating opponent tone and audio descriptions of the story movies. Use only one of the three at a time.",
     "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",

@@ -11,8 +11,8 @@
     }
   ],
   "accessibility": {
-    "description": "Probably Accessible reads the whole game through NVDA, JAWS and other screen readers, or Windows speech, and gives every screen keyboard navigation. Customers, items and counterfeit checks are described in words, but the mod never says what is suspicious, so spotting it is still up to you. It speaks eight of the game's languages, and English when the game is set to Italian, Korean or Brazilian Portuguese. Turning on a game mod that asks for permissions needs a real left mouse click or your screen reader's left click key.",
-    "coverage": "full",
+    "description": "Probably Accessible adds keyboard navigation and speech through NVDA, JAWS and other screen readers, or Windows speech, in all eight languages listed on Steam. It reads menus, the store, trading, items, documents, machines and trips outside. Customers and counterfeit checks are described in words without pointing out what is wrong, so spotting it is up to you.",
+    "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [

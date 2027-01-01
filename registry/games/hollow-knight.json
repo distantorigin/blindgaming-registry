@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "HK-Access reads menus, dialogue, lore tablets and pop-ups through Windows voices or a screen reader, with its own announcements in English or German. Tones and speech point out exits, characters, items, enemies, walls, edges and traps, with a rescue teleport and optional assists. The mod is experimental: earlier versions were only played into the Forgotten Crossroads, so later areas may not be accessible. The current version's rewritten path finder, automatic walking and jumping, and cutscene descriptions haven't been tested in the running game.",
+    "description": "HK-Access reads menus, dialogue, lore tablets and pop-ups through Windows voices or a screen reader, with its own announcements in English or German. Tones and speech point out exits, characters, items, enemies, walls, edges and traps, with a path finder, automatic walking, a rescue teleport and optional assists. The map and bare numbers such as prices are not read, bosses have no attack warnings, and wall jumps, moving platforms and lifts are not covered by the path finder. The mod has only been played into the Forgotten Crossroads, so later areas may not be accessible.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

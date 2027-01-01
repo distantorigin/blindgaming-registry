@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "KOF2002Access speaks menus, challenge descriptions, fighter and order selection, move lists and fight results through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power. Win quotes and story text are drawn as pictures and not read. The mod is a pre-release for the 64-bit version: its author has tested menus, selection and fights, but move lists and projectile warnings have only been checked in a simulation, and a full run to the ending, versus, endless mode, a complete challenge and online fights are untested.",
+    "description": "KOF2002Access speaks menus, challenge descriptions, fighter and order selection, move lists and fight results through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power, and a key reads both fighters' health and power. Win quotes and story text are not read. The mod is an early test version, works only with the 64-bit version, and has not been tried in versus, endless mode or online.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

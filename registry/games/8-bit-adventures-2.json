@@ -15,7 +15,7 @@
     }
   ],
   "accessibility": {
-    "description": "8-Bit Adventures 2 Access reads menus, dialogue, battle text and tutorial pictures through NVDA, with keys for party status, enemy health and turn order. On maps, a scanner lists exits, people, enemies, chests and objects, then reads the path to them or walks you there, with footsteps, wall bumps and an optional beacon. The mod is a beta and its author says some parts are not finished yet. NVDA is the only screen reader the author lists.",
+    "description": "8-Bit Adventures 2 Access reads menus, dialogue, battle text and tutorial pictures, with keys for party status, enemy health and turn order. On maps, a scanner lists exits, people, enemies, chests and objects, then reads the path to them or walks you there, with footsteps, wall bumps and an optional beacon. The mod is a beta: airship battles and the Nexus mini-game have no audio guidance of their own. It speaks through NVDA, or Windows speech if NVDA is not running.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

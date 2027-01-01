@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "DDAccess reads menus, character select, story text, dialogue, shops and path choices in both Tower of Doom and Shadow over Mystara, using Windows voices. Tones give the direction and distance of the nearest enemy and warn of shots, and enemy groups, boss health, items and your own health are announced. The mod is a pre-release: shops, most bosses, path choices in Shadow over Mystara, the newest additions and speech through a screen reader have not been tried in the running game. Online play is also untested.",
+    "description": "DDAccess reads menus, character select, story text, dialogue and path choices in both Tower of Doom and Shadow over Mystara, through Windows voices or a screen reader, in English and German. Tones give the direction and distance of the nearest enemy and warn of shots, and enemy groups, boss health, items and your own health are announced. In shops, some prices and goods are not read. The mod is an early test version, and shops and most bosses have not been tried in the game.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

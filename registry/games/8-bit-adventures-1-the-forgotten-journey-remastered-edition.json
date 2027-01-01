@@ -15,8 +15,8 @@
     }
   ],
   "accessibility": {
-    "description": "8-Bit Adventures Access reads menus, dialogue and battles through NVDA, including enemy health and colours. On maps, a scanner lists exits, people, chests and objects, then reads the path to them or walks you there, and it also guides the airship. Footsteps, wall bumps and an optional beacon give audio cues. NVDA is the only screen reader the author lists.",
-    "coverage": "full",
+    "description": "8-Bit Adventures Access reads menus, dialogue and battles, including enemy health and colours. On maps, a scanner lists exits, people, chests and objects, then reads the path to them or walks you there, and it also guides the airship. Footsteps, wall bumps and an optional beacon give audio cues. Speech works only through NVDA.",
+    "coverage": "mostly",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [

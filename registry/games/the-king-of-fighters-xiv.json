@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "KOF XIV Reader reads menus, controls, story dialogue, command lists, trials, the tutorial, character select and replays through NVDA, JAWS and other screen readers, in the game's language. It also describes fighters and stages, and in fights it tells you each player's life and power when you ask. KOF14Access is an alternative that adds a stereo tone for the opponent's side, distance and health, and reads menus, subtitles and win quotes through Windows voices or a screen reader, in English or German only. It is an early test version that does not read power or command list inputs, and its fight help has only been tested in Versus against the computer.",
+    "description": "KOF XIV Reader reads menus, controls, story dialogue, command lists, trials, the tutorial, character select and replays through NVDA, JAWS and other screen readers, in the game's language. It also describes fighters and stages, and in fights it tells you each player's life and power when you ask. KOF14Access is an early alternative that adds a stereo tone for the opponent's side, distance and health, and reads menus, subtitles and win quotes through Windows voices or a screen reader. Its own announcements are in English or German only, and it does not read power or command list inputs.",
     "coverage": "mostly",
     "confidence": "verified",
     "accessVia": "mod",

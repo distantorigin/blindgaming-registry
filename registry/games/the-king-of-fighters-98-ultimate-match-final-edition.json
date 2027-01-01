@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "KOF98Access speaks menus, mode, fighter and order selection, fight results, and the menus and text of Neo Geo mode through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power. Win quotes and story text outside Neo Geo mode are drawn as pictures and not read. The mod is a pre-release for the 64-bit version: menus, selection and arcade fights were tested in the game, but a full arcade run to the ending, versus, challenges and online fights were not.",
+    "description": "KOF98Access speaks menus, mode, fighter and order selection, fight results, and the menus and text of Neo Geo mode through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power, and a key reads both fighters' health. Move lists, win quotes and story text outside Neo Geo mode are not read. The mod is an early test version, works only with the 64-bit version, and has not been tried in versus, challenges or online.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

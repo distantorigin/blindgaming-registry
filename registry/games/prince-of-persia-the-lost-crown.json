@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "PoPAccess reads menus, tutorials, quests, item texts and button prompts through Windows voices or a screen reader, with its own announcements in English or German. Beacon tones, spoken steps and a path finder lead to the next goal, with hints for walls, edges, traps and enemies, a rescue teleport and optional assists. The mod is experimental and has only been played from the prologue into the Lower City, so later areas may not be accessible. Its cutscene descriptions haven't been tested in the running game.",
+    "description": "PoPAccess reads menus, tutorials, quests, item texts and button prompts through Windows voices or a screen reader, with its own announcements in English or German. Beacon tones, spoken steps and a path finder lead to the next goal, with hints for walls, edges, traps and enemies, short cutscene descriptions, a rescue teleport and optional assists. Subtitles and the world map are not read, and enemy attacks have no warning sounds from the mod. It has only been played from the prologue into the Lower City, so later areas may not be accessible.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

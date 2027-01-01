@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "VHRAccess reads menus, options, the championship map, driver select and dialogue through NVDA, JAWS or Windows voices. In races, a steering tone comes from the side you should steer to, with spoken curve calls, brake hints, road edge warnings, and your place, laps and opponents; steering assist is optional. The mod is a pre-release: only the first championship race has been finished with it, and later tracks and special events have hardly been tested. The race helpers don't work in split screen, and the mod must be installed again after every game update.",
+    "description": "VHRAccess reads menus, options, the championship map, driver select and dialogue through Windows voices or JAWS; speech through NVDA does not work as supplied. In races, a tone comes from the side you should steer to, with spoken curve calls, brake hints, place and laps, sounds for the road edge and opponents, and optional steering assist. The race helpers don't work in split screen, and the mod installs only on the game version it was made for. It is an early test version, and only the first championship race has been finished with it.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

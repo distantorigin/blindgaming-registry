@@ -11,8 +11,8 @@
     }
   ],
   "accessibility": {
-    "description": "Fighting Chance reads menus, character select, command lists and subtitles through NVDA in all 13 game languages. In fights it speaks health, Ultra and Super gauges and which side you are on, and a beep speeds up as the opponent gets closer. USF4Access reads menus, settings and character select through Windows voices or a screen reader in English or German, and its stereo tone follows the opponent's direction, distance, height and health. Both are test versions, and you can only install one at a time. Many screens in Fighting Chance, including online play and subtitles, have not been checked in the game.",
-    "coverage": "mostly",
+    "description": "Fighting Chance reads menus, character select, command lists and subtitles through a screen reader in the game's language, with some gaps outside English. In fights it speaks both fighters' health, your Ultra and Super gauges and which side you are on, and a beep speeds up as the opponent gets closer. USF4Access reads menus and character select in English or German through Windows voices or a screen reader, and its stereo tone follows the opponent's direction, distance and health. Both are test versions, much of Fighting Chance has not been tried in the game, and only one can be installed at a time.",
+    "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",
     "tags": [

@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "Played entirely by sound: you press a single button to answer yes, or do nothing for no, with about one second to decide. The menus work with a screen reader (NVDA on Windows, VoiceOver on Mac), the arrow keys and Enter, and the journey map can be read aloud. A few short visual mini-games are skipped automatically for screen reader users.",
+    "description": "Played entirely by sound with a single button. The menus work with a screen reader (NVDA on Windows, VoiceOver on Mac), the arrow keys and Enter, and the journey map can be read aloud. A few short visual mini-games are skipped automatically for screen reader users.",
     "coverage": "full",
     "confidence": "reported",
     "accessVia": "native",

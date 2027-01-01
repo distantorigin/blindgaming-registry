@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "SNBAccess reads menus, dialogue, speech bubbles and button prompts through Windows voices or a screen reader. Tones track the nearest enemy, a navigator can guide or walk you through levels, and the computer can play the minigames for you. The mod is a pre-release: a blind player has played an earlier version as far as the broken bridge in the western level, while later levels and newer features have only been run in a test setup, without sound and protected from damage. Slaps And Beans 2 is not supported.",
+    "description": "SNBAccess reads menus, dialogue, speech bubbles and button prompts through Windows voices or a screen reader. Tones track the nearest enemy, a navigator can guide or walk you through levels, and the computer can play most minigames for you. The mod is an early test version that has only been played into the western level, so later levels may not be accessible. In co-op it helps only player 1, and Slaps And Beans 2 is not supported.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",

@@ -11,7 +11,7 @@
     }
   ],
   "accessibility": {
-    "description": "KOF97Access speaks menus, mode, fighter and order selection, move lists, story text and fight results through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power. The mod is a pre-release: the fight help was tested in the game, but story text and the latest menu reading fixes have only been checked in a simulation. Versus, training, the controls menu, the gallery and online fights are untested, and Japanese story text and text drawn as pictures are not read.",
+    "description": "KOF97Access speaks menus, mode, fighter and order selection, move lists, story text and fight results through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power, and a key reads both fighters' health. Japanese story text and text drawn as pictures are not read. The mod is an early test version that has not been tried in versus, training or online.",
     "coverage": "partial",
     "confidence": "reported",
     "accessVia": "mod",
