@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "the-king-of-fighters-97-global-match",
+  "status": "active",
+  "name": "THE KING OF FIGHTERS '97 GLOBAL MATCH",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/702120/THE_KING_OF_FIGHTERS_97_GLOBAL_MATCH/"
+    }
+  ],
+  "accessibility": {
+    "description": "KOF97Access speaks menus, mode, fighter and order selection, move lists, story text and fight results through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power. The mod is a pre-release: the fight help was tested in the game, but story text and the latest menu reading fixes have only been checked in a simulation. Versus, training, the controls menu, the gallery and online fights are untested, and Japanese story text and text drawn as pictures are not read.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "kof97access"
+  },
+  "resources": [
+    {
+      "name": "KOF97Access documentation",
+      "url": "https://github.com/grybyx/KOF97Access"
+    }
+  ],
+  "releaseYear": "2018"
+}
