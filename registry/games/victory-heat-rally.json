@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "victory-heat-rally",
+  "status": "active",
+  "name": "Victory Heat Rally",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1594060/Victory_Heat_Rally/"
+    }
+  ],
+  "accessibility": {
+    "description": "VHRAccess reads menus, options, the championship map, driver select and dialogue through NVDA, JAWS or Windows voices. In races, a steering tone comes from the side you should steer to, with spoken curve calls, brake hints, road edge warnings, and your place, laps and opponents; steering assist is optional. The mod is a pre-release: only the first championship race has been finished with it, and later tracks and special events have hardly been tested. The race helpers don't work in split screen, and the mod must be installed again after every game update.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "vhr-access"
+  },
+  "resources": [
+    {
+      "name": "VHRAccess documentation",
+      "url": "https://github.com/grybyx/VHR-Access"
+    }
+  ],
+  "releaseYear": "2024"
+}
