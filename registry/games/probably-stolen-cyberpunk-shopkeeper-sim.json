@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "probably-stolen-cyberpunk-shopkeeper-sim",
+  "status": "active",
+  "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/4348910/Probably_Stolen_Cyberpunk_Shopkeeper_Sim/"
+    }
+  ],
+  "accessibility": {
+    "description": "Probably Accessible reads the whole game through NVDA, JAWS and other screen readers, or Windows speech, and gives every screen keyboard navigation. Customers, items and counterfeit checks are described in words, but the mod never says what is suspicious, so spotting it is still up to you. It speaks eight of the game's languages, and English when the game is set to Italian, Korean or Brazilian Portuguese. Turning on a game mod that asks for permissions needs a real left mouse click or your screen reader's left click key.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "probably-accessible"
+  },
+  "releaseYear": "2026"
+}

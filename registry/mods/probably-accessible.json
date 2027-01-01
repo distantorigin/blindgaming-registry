@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "probably-accessible",
+  "status": "active",
+  "gameIds": [
+    "probably-stolen-cyberpunk-shopkeeper-sim"
+  ],
+  "name": "Probably Accessible",
+  "framework": "BepInEx 5 with Prism",
+  "homeUrl": "https://github.com/gomods1/probably_accessible",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/gomods1/probably_accessible"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/gomods1/probably_accessible/releases",
+      "requiresPayment": false
+    }
+  ]
+}
