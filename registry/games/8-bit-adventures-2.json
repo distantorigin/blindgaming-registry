@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "8-bit-adventures-2",
+  "status": "active",
+  "name": "8-Bit Adventures 2",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/733110/8Bit_Adventures_2/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/8bit_adventures_2"
+    }
+  ],
+  "accessibility": {
+    "description": "8-Bit Adventures 2 Access reads menus, dialogue, battle text and tutorial pictures through NVDA, with keys for party status, enemy health and turn order. On maps, a scanner lists exits, people, enemies, chests and objects, then reads the path to them or walks you there, with footsteps, wall bumps and an optional beacon. The mod is a beta and its author says some parts are not finished yet. NVDA is the only screen reader the author lists.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "8-bit-adventures-2-access"
+  },
+  "resources": [
+    {
+      "name": "8-Bit Adventures 2 Access key list",
+      "url": "https://www.howlingwolfgameworks.com/mods/8-bit-adventures-2/keys.html"
+    }
+  ],
+  "releaseYear": "2023"
+}

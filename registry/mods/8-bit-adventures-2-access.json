@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "8-bit-adventures-2-access",
+  "status": "active",
+  "gameIds": [
+    "8-bit-adventures-2"
+  ],
+  "name": "8-Bit Adventures 2 Access",
+  "homeUrl": "https://www.howlingwolfgameworks.com/mods.html",
+  "links": [
+    {
+      "kind": "download",
+      "label": "8-Bit Adventures 2 Access beta on the Howling Wolf mods page",
+      "url": "https://www.howlingwolfgameworks.com/mods.html",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "PayPal",
+      "url": "https://www.paypal.com/donate/?hosted_button_id=QUPHHBUXNL7XY",
+      "requiresPayment": false
+    }
+  ]
+}
