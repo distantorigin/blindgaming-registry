@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "asterix-obelix-slap-them-all",
+  "status": "active",
+  "name": "Asterix & Obelix: Slap them All!",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/1492310/Asterix_Obelix_Slap_them_All/"
+    }
+  ],
+  "accessibility": {
+    "description": "AOSTA-Access reads menus, comic dialogue, mission titles and results through Windows voices or a screen reader. Tones track the nearest enemy, and the hero can walk to the next fight automatically or follow a guide tone. The mod is a pre-release: earlier versions were tested in the game for menus, dialogue and fights, but automatic walking, boss tones, races, boar hunts, destruction missions and the optional assists have not been played through. Slap Them All! 2 is not supported.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "aosta-access"
+  },
+  "resources": [
+    {
+      "name": "AOSTA-Access documentation",
+      "url": "https://github.com/grybyx/AOSTA-Access"
+    }
+  ],
+  "releaseYear": "2021"
+}
