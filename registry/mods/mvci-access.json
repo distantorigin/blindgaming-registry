@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mvci-access",
+  "status": "active",
+  "gameIds": [
+    "marvel-vs-capcom-infinite"
+  ],
+  "name": "MvCInfiniteAccess",
+  "framework": "Windows DLL (xinput1_3.dll proxy)",
+  "homeUrl": "https://github.com/grybyx/MVCI-Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/grybyx/MVCI-Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/grybyx/MVCI-Access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/blindretrogamer",
+      "requiresPayment": false
+    }
+  ]
+}

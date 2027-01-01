@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "marvel-vs-capcom-infinite",
+  "status": "active",
+  "name": "Marvel vs. Capcom: Infinite",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/493840/Marvel_vs_Capcom_Infinite/"
+    }
+  ],
+  "accessibility": {
+    "description": "MvCIAccess reads almost every screen through NVDA, including online menus, missions and command lists. In fights it announces knockouts, low health, meter and results, but only tells you where the opponent is when you press a key. Two pre-release mods add continuous opponent sounds and descriptions of the story movies: MvCInfiniteAccess, with a stereo tracking tone and Windows or screen reader speech in English and German, and Echo Stone, with a distance beep, screen reader speech in 15 languages and recorded English descriptions. Parts of both have not been tested in the game. Do not run those two together.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "audio-description",
+      "blind"
+    ],
+    "primaryModId": "mvciaccess-nvda"
+  },
+  "resources": [
+    {
+      "name": "MvCIAccess documentation",
+      "url": "https://github.com/MuhammadHajjar/MvCIAccess"
+    },
+    {
+      "name": "Echo Stone documentation",
+      "url": "https://github.com/buu420/echo-stone"
+    },
+    {
+      "name": "Echo Stone screen coverage and known gaps",
+      "url": "https://github.com/buu420/echo-stone/blob/main/docs/coverage.md"
+    },
+    {
+      "name": "MvCInfiniteAccess documentation",
+      "url": "https://github.com/grybyx/MVCI-Access"
+    }
+  ],
+  "releaseYear": "2017"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mvciaccess-nvda",
+  "status": "active",
+  "gameIds": [
+    "marvel-vs-capcom-infinite"
+  ],
+  "name": "MvCIAccess",
+  "framework": "UE4SS Lua mod with NVDA speech helper",
+  "homeUrl": "https://github.com/MuhammadHajjar/MvCIAccess",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/MuhammadHajjar/MvCIAccess"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Windows installer",
+      "url": "https://github.com/MuhammadHajjar/MvCIAccess/releases",
+      "requiresPayment": false
+    }
+  ]
+}
