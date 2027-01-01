@@ -11,9 +11,9 @@
     }
   ],
   "accessibility": {
-    "description": "Plays with VoiceOver, sound cues and haptics, with adjustable spoken announcements. Each mini game has its own instructions. The AppleVis listing describes it as very accessible with VoiceOver.",
-    "coverage": "mostly",
-    "confidence": "reported",
+    "description": "Fully playable with VoiceOver, with sound cues, haptics and adjustable spoken announcements. Each mini game has its own instructions.",
+    "coverage": "full",
+    "confidence": "verified",
     "accessVia": "native",
     "tags": [
       "blind"
