@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "tunelings",
+  "status": "active",
+  "name": "Tunelings",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/tunelings/id6833195757"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer, who is blind, reports that every screen works with VoiceOver and every creature is described in words. The AppleVis listing notes hints and rotor actions throughout.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "Tunelings website",
+      "url": "https://musicmyxtress.github.io/tunelings-site/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/tunelings"
+    }
+  ],
+  "releaseYear": "2026"
+}

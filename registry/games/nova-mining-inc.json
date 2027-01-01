@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nova-mining-inc",
+  "status": "active",
+  "name": "Nova Mining Inc.",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/nova-mining-inc/id6837509611"
+    }
+  ],
+  "accessibility": {
+    "description": "Plays with VoiceOver, sound cues and haptics, with adjustable spoken announcements. Each mini game has its own instructions. The AppleVis listing describes it as very accessible with VoiceOver.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/nova-mining-inc"
+    }
+  ],
+  "releaseYear": "2026"
+}

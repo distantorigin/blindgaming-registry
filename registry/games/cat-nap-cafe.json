@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "cat-nap-cafe",
+  "status": "active",
+  "name": "Cat Nap Cafe",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/cat-nap-cafe/id6821312521"
+    }
+  ],
+  "accessibility": {
+    "description": "Tables, cats, drinks and pastries are described by VoiceOver and have their own sounds, and the stories are narrated. App Store reviewers report that it works well with VoiceOver.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/cat-nap-cafe"
+    }
+  ],
+  "releaseYear": "2026"
+}

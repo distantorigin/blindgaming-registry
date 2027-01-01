@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "thrum-play-by-touch",
+  "status": "active",
+  "name": "Thrum: Play by Touch",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/thrum-play-by-touch/id6821600560"
+    }
+  ],
+  "accessibility": {
+    "description": "Played by dragging a finger across a black screen, guided by vibration, matching sound and spoken cues. The developer reports that the board accepts dragging directly with VoiceOver on and that menus, results and settings are labelled. Requires an iPhone with haptics.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/thrum-play-touch-maze-you-play-feel-sound"
+    }
+  ],
+  "releaseYear": "2026"
+}

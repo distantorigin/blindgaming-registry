@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "six-shooter-poker",
+  "status": "active",
+  "name": "Six-Shooter Poker",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/six-shooter-poker/id6824933169"
+    }
+  ],
+  "accessibility": {
+    "description": "VoiceOver support includes hints for buttons and actions. To use the Fan the Hammer power, choose both cards with the rotor's Actions, then double-tap the Fan button. AppleVis picked it as its December 2026 App Pick of the Month and reports full VoiceOver accessibility.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61341/sixshooter-poker/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/six-shooter-poker"
+    }
+  ],
+  "releaseYear": "2026"
+}

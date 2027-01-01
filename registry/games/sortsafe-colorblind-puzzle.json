@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sortsafe-colorblind-puzzle",
+  "status": "active",
+  "name": "SortSafe: Colorblind Puzzle",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/sortsafe-colorblind-puzzle/id6816088815"
+    }
+  ],
+  "accessibility": {
+    "description": "VoiceOver reads each bottle's contents and explains why a pour is not possible. The rotor can move between valid bottles only. AppleVis players disagree on ease of use: one calls it fully accessible and another found it very difficult.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/sortsafe-water-sort-puzzle"
+    }
+  ],
+  "releaseYear": "2026"
+}

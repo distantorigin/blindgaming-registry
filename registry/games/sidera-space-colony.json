@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "sidera-space-colony",
+  "status": "active",
+  "name": "Sidera: Space Colony",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/sidera-space-colony/id6790919004"
+    },
+    {
+      "store": "googleplay",
+      "url": "https://play.google.com/store/apps/details?id=com.ulisesmonge.sidera"
+    }
+  ],
+  "accessibility": {
+    "description": "Screens, reports and battles are presented as text, and the map is a grid explored by touch. A blind App Store reviewer reports that the iOS version is fully accessible. TalkBack support on Android is developer-reported.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61323/sidera-now-available/"
+    },
+    {
+      "name": "Developer accessibility information",
+      "url": "https://sidera.ulisesm.com/"
+    }
+  ],
+  "releaseYear": "2026"
+}

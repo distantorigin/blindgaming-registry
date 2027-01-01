@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "one-catch-football-coach",
+  "status": "active",
+  "name": "One Catch: Football Coach",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/one-catch-football-coach/id6821184578"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports that every play, result and score is announced with VoiceOver. A Situation button speaks the quarter, clock, score, down and distance, and the play clock is longer while VoiceOver is on.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "Developer accessibility information",
+      "url": "https://doxie.media/games"
+    },
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61344/one-catch-a-football-coaching-game-built-voiceoverfirst-ios/"
+    }
+  ],
+  "releaseYear": "2026"
+}

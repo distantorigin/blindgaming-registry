@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "localist-geography-quiz",
+  "status": "active",
+  "name": "Localist: Geography Quiz",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/localist-geography-quiz/id6834910984"
+    }
+  ],
+  "accessibility": {
+    "description": "Capitals rounds, menus, hints and results work with VoiceOver, according to the developer. Accounts of the Flags and Outlines games conflict: the developer's forum post says VoiceOver reads a description of every flag and outline, but the accessibility statement says those rounds cannot be fully played with VoiceOver.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61189/localist-geography-quiz-for-iphone-playable-with-voiceover/"
+    },
+    {
+      "name": "Localist accessibility statement",
+      "url": "https://playlocalist.com/accessibility-statement/"
+    }
+  ],
+  "releaseYear": "2026"
+}

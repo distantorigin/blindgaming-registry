@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "fettle-number-card-game",
+  "status": "active",
+  "name": "Fettle: Number Card Game",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/fettle-number-card-game/id6828152597"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports full VoiceOver support with every move announced, along with sound cues, untimed practice, high contrast and large number options.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "Developer accessibility information",
+      "url": "https://doxie.media/games"
+    }
+  ],
+  "releaseYear": "2026"
+}

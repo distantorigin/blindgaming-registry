@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "friday-to-sunday-football-sim",
+  "status": "active",
+  "name": "Friday to Sunday, Football Sim",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/friday-to-sunday-football-sim/id6835535305"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer, a screen reader user, reports that every screen, play call and result can be read with VoiceOver.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/friday-sunday-free-football-coaching-career-game-high-school-pros"
+    }
+  ],
+  "releaseYear": "2026"
+}

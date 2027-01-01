@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "beat-rage",
+  "status": "active",
+  "name": "Beat Rage",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/beat-rage/id6839916929"
+    }
+  ],
+  "accessibility": {
+    "description": "Sounds call each move, and the AppleVis listing describes it as fully accessible with VoiceOver. Keyboard play is supported, and gestures other than swipes can be turned off. An App Store reviewer reports that the memory game did not respond in version 2.0.0, with or without VoiceOver.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61329/beat-rage-for-ios-is-here/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/beat-rage"
+    }
+  ],
+  "releaseYear": "2026"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "dewfield-calm-farm-market",
+  "status": "active",
+  "name": "Dewfield: Calm Farm & Market",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/dewfield-calm-farm-market/id6850759082"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports full VoiceOver play. Every field, animal and order reads its name and state, further actions are in the rotor, and a two-finger double tap says what can be done now. Crops have their own sounds, with three speech levels and a message history. In long lists such as recipes, a swipe can skip a row.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61505/dewfield-a-calm-farm-and-market-game-made-for-voiceover/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/dewfield-calm-farm-market"
+    }
+  ],
+  "releaseYear": "2026"
+}

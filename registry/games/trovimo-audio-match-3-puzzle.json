@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "trovimo-audio-match-3-puzzle",
+  "status": "active",
+  "name": "Trovimo: Audio Match-3 Puzzle",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/trovimo-audio-match-3-puzzle/id6838161337"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports full VoiceOver play. Each square reads its grid position and contents, and gestures read rows, columns, goals and remaining moves. The board gestures need Direct Touch, which is turned on from the VoiceOver rotor; standard VoiceOver navigation is also available.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/trovimo-new-matching-game-iphone-ipad"
+    }
+  ],
+  "releaseYear": "2026"
+}

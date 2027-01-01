@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "corner-keys-hotel-simulation",
+  "status": "active",
+  "name": "Corner Keys: Hotel Simulation",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/corner-keys-hotel-simulation/id6850393944"
+    }
+  ],
+  "accessibility": {
+    "description": "Playable with VoiceOver using double taps, with no dragging. A Next task button names and opens the next job, and an audio guide button says where you are. The clock moves only when you act. An AppleVis player reports that VoiceOver support is well implemented.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61460/corner-keys-run-a-small-hotel-on-iphone-and-ipad-with-voiceover/"
+    },
+    {
+      "name": "AppleVis player discussion",
+      "url": "https://www.applevis.com/forum/gaming/corner-keys-new-accessible-hotel-game-birkin-apps-let-s-figure-it-out-together"
+    }
+  ],
+  "releaseYear": "2026"
+}

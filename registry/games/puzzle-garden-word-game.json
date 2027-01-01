@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "puzzle-garden-word-game",
+  "status": "active",
+  "name": "Puzzle Garden: Word Game",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/puzzle-garden-word-game/id6795156992"
+    }
+  ],
+  "accessibility": {
+    "description": "With VoiceOver, letters are buttons that are double-tapped to build and submit words. The grid is read one word at a time. App Store reviewers report that it works very well with VoiceOver.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61252/puzzle-garden-a-voiceoverplayable-word-game-for-ios/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/puzzle-garden-word-game"
+    }
+  ],
+  "releaseYear": "2026"
+}

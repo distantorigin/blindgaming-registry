@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "galleonaire",
+  "status": "active",
+  "name": "Galleonaire",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/galleonaire/id6811170867"
+    }
+  ],
+  "accessibility": {
+    "description": "Uses native controls with VoiceOver support and adjustable text on iPhone and Apple Watch. The AppleVis listing reports that VoiceOver reads all page elements. N.E.W.T. exams can be taken without a time limit.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/galleonaire"
+    },
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/galleonaire-accessible-harry-potter-quiz-iphone-apple-watch-developer"
+    }
+  ],
+  "releaseYear": "2026"
+}

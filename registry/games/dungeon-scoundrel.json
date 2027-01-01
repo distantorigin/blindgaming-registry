@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeon-scoundrel",
+  "status": "active",
+  "name": "Dungeon Scoundrel",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/dungeon-scoundrel/id6756222423"
+    }
+  ],
+  "accessibility": {
+    "description": "VoiceOver announces cards, slots, attacks and results. App Store reviewers report that it is accessible to blind players; those reviews cover versions before the 2.1 redesign.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/dungeon-scoundrel-21-endless-mode-still-fully-playable-voiceover"
+    }
+  ],
+  "releaseYear": "2025"
+}

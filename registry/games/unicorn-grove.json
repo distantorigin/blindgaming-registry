@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "unicorn-grove",
+  "status": "active",
+  "name": "Unicorn Grove",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/unicorn-grove/id6827416486"
+    }
+  ],
+  "accessibility": {
+    "description": "Works with VoiceOver, which announces region colours. An App Store reviewer reports that it is very accessible.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/unicorn-grove"
+    }
+  ],
+  "releaseYear": "2026"
+}

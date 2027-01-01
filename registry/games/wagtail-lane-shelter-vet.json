@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "wagtail-lane-shelter-vet",
+  "status": "active",
+  "name": "Wagtail Lane: Shelter & Vet",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/wagtail-lane-shelter-vet/id6842561250"
+    }
+  ],
+  "accessibility": {
+    "description": "Buttons, mini games and room items have VoiceOver labels, and dragging mini games can be played by tapping. A button on each game screen says what to do next, and care actions are in the rotor. App Store reviewers report that it is accessible with VoiceOver. Version 1.0.0 could not be played past the first patient with VoiceOver; the developer says 1.0.1 fixed this.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61290/wagtail-lane-a-calm-vet-and-animal-shelter-game-with-voiceover/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/wagtail-lane-shelter-vet"
+    }
+  ],
+  "releaseYear": "2026"
+}

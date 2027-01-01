@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "the-bigr-show",
+  "status": "active",
+  "name": "The Bigr Show",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/the-bigr-show/id1082146031"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports full VoiceOver support. VoiceOver waits for the recorded host to finish speaking, and a two-finger double tap repeats the question. Timed play is optional.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61432/the-bigr-show-a-trivia-game-show-built-voiceoverfirst-ios-and-tvos/"
+    },
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/bigr-show"
+    }
+  ],
+  "releaseYear": "2026"
+}

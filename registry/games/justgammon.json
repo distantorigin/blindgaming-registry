@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "justgammon",
+  "status": "active",
+  "name": "JustGammon",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/justgammon/id6781405244"
+    },
+    {
+      "store": "googleplay",
+      "url": "https://play.google.com/store/apps/details?id=com.justgammon.game"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer, who is blind, reports that the board can be explored by touch with VoiceOver or TalkBack, reading points, checkers, dice and possible destinations. Keyboard play is supported.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "Developer accessibility information",
+      "url": "https://docs.justgammon.com/accessibility/overview/"
+    },
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/justgammon-accessible-online-backgammon-iphone-ipad"
+    }
+  ],
+  "releaseYear": "2026"
+}

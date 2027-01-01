@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "word-curator-daily-puzzles",
+  "status": "active",
+  "name": "Word Curator: Daily Puzzles",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/word-curator-daily-puzzles/id6826704282"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports full VoiceOver compatibility.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/word-curator-daily-puzzles"
+    },
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/word-curator-7-little-words-style-puzzle-creator-boba-sort"
+    }
+  ],
+  "releaseYear": "2026"
+}

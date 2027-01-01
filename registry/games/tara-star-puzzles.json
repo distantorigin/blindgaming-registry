@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "tara-star-puzzles",
+  "status": "active",
+  "name": "Tara: Star Puzzles",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/tara-star-puzzles/id6815260529"
+    }
+  ],
+  "accessibility": {
+    "description": "A dedicated List layout presents the same puzzles for VoiceOver, with spoken feedback for exploring stars, checking connections and managing threads. VoiceOver support is developer-reported.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "Tara website",
+      "url": "https://tarapuzzle.com/"
+    },
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/introducing-tara-star-puzzles-calm-iphone-puzzle-game-voiceover"
+    }
+  ],
+  "releaseYear": "2026"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "boba-sort-tea-color-puzzle",
+  "status": "active",
+  "name": "Boba Sort: Tea Color Puzzle",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/boba-sort-tea-color-puzzle/id6785170877"
+    }
+  ],
+  "accessibility": {
+    "description": "Works with VoiceOver. Several blind players report in App Store reviews that it is fully accessible.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing and player comments",
+      "url": "https://www.applevis.com/apps/ios/games/boba-sort-tea-color-puzzle"
+    }
+  ],
+  "releaseYear": "2026"
+}

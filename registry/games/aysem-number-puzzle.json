@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "aysem-number-puzzle",
+  "status": "active",
+  "name": "Aysem: Number Puzzle",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/aysem-number-puzzle/id6842047956"
+    }
+  ],
+  "accessibility": {
+    "description": "The developer reports full VoiceOver play. Operations are chosen from the actions rotor, each result is announced, and a two-finger double tap summarizes the table.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/aysem-four-operations-one-target-many-paths-which-one-will-you-find"
+    }
+  ],
+  "releaseYear": "2026"
+}

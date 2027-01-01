@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "midway-season",
+  "status": "active",
+  "name": "Midway Season",
+  "stores": [
+    {
+      "store": "appstore",
+      "primary": true,
+      "url": "https://apps.apple.com/us/app/midway-season/id6834780867"
+    }
+  ],
+  "accessibility": {
+    "description": "Audio mode turns on automatically with VoiceOver, and all 26 mini games use audio cues. A park navigator allows swiping between stops on the map, and a Listening Room explains each sound. An AppleVis player reports that VoiceOver works well throughout the game.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "native",
+    "tags": [
+      "blind"
+    ]
+  },
+  "resources": [
+    {
+      "name": "AppleVis listing",
+      "url": "https://www.applevis.com/apps/ios/games/midway-season"
+    },
+    {
+      "name": "AppleVis developer announcement",
+      "url": "https://www.applevis.com/forum/developer-announcements/midway-season-fairground-game-iphone-you-play-sound-developer-post"
+    }
+  ],
+  "releaseYear": "2026"
+}
