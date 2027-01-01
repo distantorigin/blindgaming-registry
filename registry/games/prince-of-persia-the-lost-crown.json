@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "prince-of-persia-the-lost-crown",
+  "status": "active",
+  "name": "Prince of Persia: The Lost Crown",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/2751000/Prince_of_Persia_The_Lost_Crown/"
+    }
+  ],
+  "accessibility": {
+    "description": "PoPAccess reads menus, tutorials, quests, item texts and button prompts through Windows voices or a screen reader, with its own announcements in English or German. Beacon tones, spoken steps and a path finder lead to the next goal, with hints for walls, edges, traps and enemies, a rescue teleport and optional assists. The mod is experimental and has only been played from the prologue into the Lower City, so later areas may not be accessible. Its cutscene descriptions haven't been tested in the running game.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "poptlc-access"
+  },
+  "resources": [
+    {
+      "name": "PoPAccess documentation",
+      "url": "https://github.com/grybyx/POPTLC-Access"
+    }
+  ],
+  "releaseYear": "2024"
+}
