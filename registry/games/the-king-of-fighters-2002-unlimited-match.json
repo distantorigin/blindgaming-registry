@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "the-king-of-fighters-2002-unlimited-match",
+  "status": "active",
+  "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/222440/THE_KING_OF_FIGHTERS_2002_UNLIMITED_MATCH/"
+    }
+  ],
+  "accessibility": {
+    "description": "KOF2002Access speaks menus, challenge descriptions, fighter and order selection, move lists and fight results through Windows voices or a screen reader. In fights, a stereo tone tracks the opponent's side, distance, health and jumps, with more tones for side switches, low health and power. Win quotes and story text are drawn as pictures and not read. The mod is a pre-release for the 64-bit version: its author has tested menus, selection and fights, but move lists and projectile warnings have only been checked in a simulation, and a full run to the ending, versus, endless mode, a complete challenge and online fights are untested.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "kof2002access"
+  },
+  "resources": [
+    {
+      "name": "KOF2002Access documentation",
+      "url": "https://github.com/grybyx/KOF2002Access"
+    }
+  ],
+  "releaseYear": "2015"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "kof2002access",
+  "status": "active",
+  "gameIds": [
+    "the-king-of-fighters-2002-unlimited-match"
+  ],
+  "name": "KOF2002Access",
+  "framework": "Windows DLL (XInput1_4.dll proxy)",
+  "homeUrl": "https://github.com/grybyx/KOF2002Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/grybyx/KOF2002Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/grybyx/KOF2002Access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/blindretrogamer",
+      "requiresPayment": false
+    }
+  ]
+}
