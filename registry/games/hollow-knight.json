@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "hollow-knight",
+  "status": "active",
+  "name": "Hollow Knight",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+    }
+  ],
+  "accessibility": {
+    "description": "HK-Access reads menus, dialogue, lore tablets and pop-ups through Windows voices or a screen reader, with its own announcements in English or German. Tones and speech point out exits, characters, items, enemies, walls, edges and traps, with a rescue teleport and optional assists. The mod is experimental: earlier versions were only played into the Forgotten Crossroads, so later areas may not be accessible. The current version's rewritten path finder, automatic walking and jumping, and cutscene descriptions haven't been tested in the running game.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "hk-access"
+  },
+  "resources": [
+    {
+      "name": "HK-Access documentation",
+      "url": "https://github.com/grybyx/HK-Access"
+    }
+  ],
+  "releaseYear": "2017"
+}
