@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "drunken-goddess-reflux",
+  "status": "active",
+  "name": "Drunken Goddess Reflux",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/"
+    }
+  ],
+  "accessibility": {
+    "description": "Pukey Access adds keyboard controls and speech through NVDA, in all 15 of the game's languages. It reads menus, dialogue, cards and drinks in duels, and the score, and in exploration a radar with positional sounds and automatic walking lead you to objects. It needs 64-bit Windows and NVDA; other screen readers are not listed as supported.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "pukey-access"
+  },
+  "releaseYear": "2026"
+}

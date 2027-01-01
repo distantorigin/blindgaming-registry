@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pukey-access",
+  "status": "active",
+  "gameIds": [
+    "drunken-goddess-reflux"
+  ],
+  "name": "Pukey Access",
+  "framework": "UE4SS (Lua)",
+  "homeUrl": "https://github.com/EoTutts/pukey-access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/EoTutts/pukey-access"
+  },
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61510/pukey-access-drink-against-a-demon/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "GitHub releases",
+      "url": "https://github.com/EoTutts/pukey-access/releases",
+      "requiresPayment": false
+    }
+  ]
+}
