@@ -29,5 +29,14 @@
       "url": "https://inviocean.com/games-catalog/cyber-quest/"
     }
   ],
+  "media": [
+    {
+      "name": "iOS Accessible Game Spotlight - Cyber Quest",
+      "url": "https://www.youtube.com/watch?v=u9rRr2k0xVY",
+      "creatorId": "illegallysighted",
+      "creatorProfileUrl": "https://www.youtube.com/channel/UC0ZrgEzJQeZgEo5A2ERu0NA",
+      "mediaType": "video"
+    }
+  ],
   "releaseYear": "2024"
 }

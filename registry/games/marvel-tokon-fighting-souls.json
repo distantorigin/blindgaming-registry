@@ -25,5 +25,22 @@
       "url": "https://forum.audiogames.net/topic/59975/"
     }
   ],
+  "media": [
+    {
+      "name": "Is Marvel Tokon Fighting Souls accessible?",
+      "url": "https://www.youtube.com/watch?v=XfOyvr1CHnA",
+      "creatorId": "steve-saylor",
+      "creatorProfileUrl": "https://www.youtube.com/channel/UCtWREyqj2spI0KiWHp09Fvg",
+      "mediaType": "video"
+    },
+    {
+      "name": "Marvel Tokon Fighting Souls accessibility analysis",
+      "url": "https://www.youtube.com/watch?v=XjaC4SYB57E",
+      "creatorId": "sightlesskombat",
+      "creatorProfileUrl": "https://www.youtube.com/channel/UCTYyCwuvR_3FPvtUDOmz_1Q",
+      "mediaType": "video",
+      "note": "Open beta recording; features may differ from the full release."
+    }
+  ],
   "releaseYear": "2026"
 }

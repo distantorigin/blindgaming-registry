@@ -29,5 +29,14 @@
       "url": "https://www.applevis.com/apps/ios/games/pixel-bowling"
     }
   ],
+  "media": [
+    {
+      "name": "iOS Accessible Game Spotlight - Pixel Bowling",
+      "url": "https://www.youtube.com/watch?v=pddq_bd0mHc",
+      "creatorId": "illegallysighted",
+      "creatorProfileUrl": "https://www.youtube.com/channel/UC0ZrgEzJQeZgEo5A2ERu0NA",
+      "mediaType": "video"
+    }
+  ],
   "releaseYear": "2026"
 }

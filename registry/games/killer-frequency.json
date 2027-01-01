@@ -26,5 +26,15 @@
       "url": "https://github.com/ObjectInSpace/killer-frequency-access"
     }
   ],
+  "media": [
+    {
+      "name": "Killer Frequency gameplay",
+      "url": "https://audiopub.site/listen/152c19e6-e192-4bcf-9463-b759a0aa2306",
+      "creatorId": "object-inspace",
+      "creatorProfileUrl": "https://audiopub.site/user/@prism",
+      "mediaType": "audio",
+      "note": "First of six recordings; the rest are on the creator's profile."
+    }
+  ],
   "releaseYear": "2023"
 }

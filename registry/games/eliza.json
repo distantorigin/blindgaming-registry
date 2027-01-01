@@ -39,5 +39,14 @@
       "url": "https://github.com/shaysters/Eliza-Access"
     }
   ],
+  "media": [
+    {
+      "name": "Eliza gameplay",
+      "url": "https://audiopub.site/listen/396bbcd2-934a-46d0-b1a4-5501f9dbb0f4",
+      "creatorId": "object-inspace",
+      "creatorProfileUrl": "https://audiopub.site/user/@prism",
+      "mediaType": "audio"
+    }
+  ],
   "releaseYear": "2019"
 }

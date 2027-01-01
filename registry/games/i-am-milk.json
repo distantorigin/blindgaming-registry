@@ -25,5 +25,14 @@
       "url": "https://www.noproscenium.com/now-playing-i-am-milk/"
     }
   ],
+  "media": [
+    {
+      "name": "PC Accessible Game Spotlight - I Am Milk",
+      "url": "https://www.youtube.com/watch?v=MVvnXa_S1yU",
+      "creatorId": "illegallysighted",
+      "creatorProfileUrl": "https://www.youtube.com/channel/UC0ZrgEzJQeZgEo5A2ERu0NA",
+      "mediaType": "video"
+    }
+  ],
   "releaseYear": "2026"
 }

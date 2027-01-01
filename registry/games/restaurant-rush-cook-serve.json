@@ -33,5 +33,14 @@
       "url": "https://www.applevis.com/apps/ios/games/restaurant-rush-cook-serve"
     }
   ],
+  "media": [
+    {
+      "name": "iOS Accessible Game Spotlight - Restaurant Rush: Cook & Serve",
+      "url": "https://www.youtube.com/watch?v=2gq9669bGq4",
+      "creatorId": "illegallysighted",
+      "creatorProfileUrl": "https://www.youtube.com/channel/UC0ZrgEzJQeZgEo5A2ERu0NA",
+      "mediaType": "video"
+    }
+  ],
   "releaseYear": "2026"
 }

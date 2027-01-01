@@ -26,5 +26,15 @@
       "url": "https://forum.audiogames.net/topic/60819/vaudville-access-mod/"
     }
   ],
+  "media": [
+    {
+      "name": "Eliza and Vaudeville: mixed stream audio",
+      "url": "https://audiopub.site/listen/0ffb0f85-fb2d-43d4-a67a-4e61e52d39c4",
+      "creatorId": "object-inspace",
+      "creatorProfileUrl": "https://audiopub.site/user/@prism",
+      "mediaType": "audio",
+      "note": "Mixed stream with Eliza; no game-specific segment timestamp established."
+    }
+  ],
   "releaseYear": "2025"
 }

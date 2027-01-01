@@ -26,5 +26,14 @@
       "url": "https://github.com/derbruedi/ff14-accessibility/blob/main/README.en.md"
     }
   ],
+  "media": [
+    {
+      "name": "Final Fantasy XIV: first look",
+      "url": "https://audiopub.site/listen/c1c3a86d-97cb-446a-81b0-f6aeb55d5372",
+      "creatorId": "zersiax",
+      "creatorProfileUrl": "https://audiopub.site/user/@zersiax",
+      "mediaType": "audio"
+    }
+  ],
   "releaseYear": "2014"
 }
