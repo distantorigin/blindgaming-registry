@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "fighting-chance",
+  "status": "active",
+  "gameIds": [
+    "ultra-street-fighter-iv"
+  ],
+  "name": "Fighting Chance",
+  "framework": "Native ASI plugin with Prism speech",
+  "homeUrl": "https://github.com/buu420/fighting-chance",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/buu420/fighting-chance"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/buu420/fighting-chance/releases",
+      "requiresPayment": false
+    }
+  ]
+}

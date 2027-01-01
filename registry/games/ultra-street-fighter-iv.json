@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "ultra-street-fighter-iv",
+  "status": "active",
+  "name": "Ultra Street Fighter IV",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/45760/Ultra_Street_Fighter_IV/"
+    }
+  ],
+  "accessibility": {
+    "description": "Fighting Chance reads menus, character select, command lists and subtitles through NVDA in all 13 game languages. In fights it speaks health, Ultra and Super gauges and which side you are on, and a beep speeds up as the opponent gets closer. USF4Access reads menus, settings and character select through Windows voices or a screen reader in English or German, and its stereo tone follows the opponent's direction, distance, height and health. Both are test versions, and you can only install one at a time. Many screens in Fighting Chance, including online play and subtitles, have not been checked in the game.",
+    "coverage": "mostly",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "fighting-chance"
+  },
+  "resources": [
+    {
+      "name": "Fighting Chance documentation",
+      "url": "https://github.com/buu420/fighting-chance"
+    },
+    {
+      "name": "Fighting Chance screen coverage and known gaps",
+      "url": "https://github.com/buu420/fighting-chance/blob/main/docs/coverage.md"
+    },
+    {
+      "name": "USF4Access documentation",
+      "url": "https://github.com/grybyx/USF4-Access"
+    }
+  ],
+  "releaseYear": "2014"
+}
