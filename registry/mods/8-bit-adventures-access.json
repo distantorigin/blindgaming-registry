@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "8-bit-adventures-access",
+  "status": "active",
+  "gameIds": [
+    "8-bit-adventures-1-the-forgotten-journey-remastered-edition"
+  ],
+  "name": "8-Bit Adventures Access",
+  "homeUrl": "https://www.howlingwolfgameworks.com/mods.html",
+  "links": [
+    {
+      "kind": "discussion",
+      "label": "AudioGames.net forum thread",
+      "url": "https://forum.audiogames.net/topic/61129/8bit-adventures-1-the-forgotten-journey-remastered-access-v10/",
+      "requiresPayment": false
+    },
+    {
+      "kind": "download",
+      "label": "8-Bit Adventures Access on the Howling Wolf mods page",
+      "url": "https://www.howlingwolfgameworks.com/mods.html",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "PayPal",
+      "url": "https://www.paypal.com/donate/?hosted_button_id=QUPHHBUXNL7XY",
+      "requiresPayment": false
+    }
+  ]
+}

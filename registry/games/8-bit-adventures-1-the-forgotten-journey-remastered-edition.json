@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "8-bit-adventures-1-the-forgotten-journey-remastered-edition",
+  "status": "active",
+  "name": "8-Bit Adventures 1: The Forgotten Journey Remastered Edition",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/370300/8Bit_Adventures_1_The_Forgotten_Journey_Remastered_Edition/"
+    },
+    {
+      "store": "gog",
+      "url": "https://www.gog.com/en/game/8bit_adventures_1_the_forgotten_journey_remastered_edition"
+    }
+  ],
+  "accessibility": {
+    "description": "8-Bit Adventures Access reads menus, dialogue and battles through NVDA, including enemy health and colours. On maps, a scanner lists exits, people, chests and objects, then reads the path to them or walks you there, and it also guides the airship. Footsteps, wall bumps and an optional beacon give audio cues. NVDA is the only screen reader the author lists.",
+    "coverage": "full",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "8-bit-adventures-access"
+  },
+  "resources": [
+    {
+      "name": "8-Bit Adventures Access key list",
+      "url": "https://www.howlingwolfgameworks.com/mods/8-bit-adventures/keys.html"
+    }
+  ],
+  "releaseYear": "2015"
+}
