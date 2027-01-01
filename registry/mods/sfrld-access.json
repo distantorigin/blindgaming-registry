@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sfrld-access",
+  "status": "active",
+  "gameIds": [
+    "sky-force-reloaded"
+  ],
+  "name": "SFRLD-Access",
+  "framework": "BepInEx 5 (C#)",
+  "homeUrl": "https://github.com/grybyx/SFRLD-Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/grybyx/SFRLD-Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/grybyx/SFRLD-Access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/blindretrogamer",
+      "requiresPayment": false
+    }
+  ]
+}

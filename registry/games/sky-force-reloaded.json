@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "sky-force-reloaded",
+  "status": "active",
+  "name": "Sky Force Reloaded",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/667600/Sky_Force_Reloaded/"
+    }
+  ],
+  "accessibility": {
+    "description": "SFRLD-Access reads every menu, including the hangar shop and stage selection, plus hints and radio messages through a Windows SAPI voice, in English and German; it doesn't use a screen reader. Stereo tones guide you to power-ups, astronauts, glowing planes and bosses, and an optional autopilot can fly to a chosen target. Ordinary enemies and their shots have no tone of their own, but optional assists include invulnerability, half damage and a slower game speed. The mod is a pre-release, and the author says the current version is only partly tested and hasn't been played through.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "sfrld-access"
+  },
+  "resources": [
+    {
+      "name": "SFRLD-Access documentation",
+      "url": "https://github.com/grybyx/SFRLD-Access"
+    }
+  ],
+  "releaseYear": "2017"
+}
