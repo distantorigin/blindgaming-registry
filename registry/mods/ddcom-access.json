@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ddcom-access",
+  "status": "active",
+  "gameIds": [
+    "dungeons-dragons-chronicles-of-mystara"
+  ],
+  "name": "DDAccess",
+  "framework": "Windows DLL (xinput1_3.dll proxy)",
+  "homeUrl": "https://github.com/grybyx/DDCOM-Access",
+  "releaseSource": {
+    "kind": "github",
+    "repositoryUrl": "https://github.com/grybyx/DDCOM-Access"
+  },
+  "links": [
+    {
+      "kind": "download",
+      "label": "Download from GitHub releases",
+      "url": "https://github.com/grybyx/DDCOM-Access/releases",
+      "requiresPayment": false
+    },
+    {
+      "kind": "funding",
+      "label": "Buy Me a Coffee",
+      "url": "https://buymeacoffee.com/blindretrogamer",
+      "requiresPayment": false
+    }
+  ]
+}

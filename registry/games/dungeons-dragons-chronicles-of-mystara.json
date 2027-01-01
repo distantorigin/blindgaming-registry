@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeons-dragons-chronicles-of-mystara",
+  "status": "active",
+  "name": "Dungeons & Dragons: Chronicles of Mystara",
+  "stores": [
+    {
+      "store": "steam",
+      "primary": true,
+      "url": "https://store.steampowered.com/app/229480/Dungeons_Dragons_Chronicles_of_Mystara/"
+    }
+  ],
+  "accessibility": {
+    "description": "DDAccess reads menus, character select, story text, dialogue, shops and path choices in both Tower of Doom and Shadow over Mystara, using Windows voices. Tones give the direction and distance of the nearest enemy and warn of shots, and enemy groups, boss health, items and your own health are announced. The mod is a pre-release: shops, most bosses, path choices in Shadow over Mystara, the newest additions and speech through a screen reader have not been tried in the running game. Online play is also untested.",
+    "coverage": "partial",
+    "confidence": "reported",
+    "accessVia": "mod",
+    "tags": [
+      "blind"
+    ],
+    "primaryModId": "ddcom-access"
+  },
+  "resources": [
+    {
+      "name": "DDAccess documentation",
+      "url": "https://github.com/grybyx/DDCOM-Access"
+    }
+  ],
+  "releaseYear": "2013"
+}
